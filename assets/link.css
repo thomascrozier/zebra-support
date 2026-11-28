@@ -1,0 +1,119 @@
+/* Pages de repli des liens universels (/challenge/, /group/, /lesson/).
+   Mêmes couleurs que index.html : la nuit brune, l'orange et l'ambre Zebra. */
+:root {
+  --orange: #FF5E00;
+  --amber:  #FFA600;
+  --bg:     #14100d;
+  --card:   #221c17;
+  --line:   rgba(255, 166, 0, 0.14);
+  --text:   #f4ede6;
+  --muted:  #b6a99b;
+  --grad:   linear-gradient(135deg, var(--amber), var(--orange));
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { min-height: 100%; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: -35%; left: 50%;
+  transform: translateX(-50%);
+  width: 900px; height: 900px; max-width: 220vw;
+  background: radial-gradient(circle, rgba(255,94,0,0.22), transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+a { color: var(--amber); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+main.link {
+  position: relative; z-index: 1;
+  flex: 1;
+  width: 100%; max-width: 460px;
+  margin: 0 auto;
+  padding: max(48px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 32px max(16px, env(safe-area-inset-left));
+  display: flex; flex-direction: column; align-items: center;
+  gap: 18px;
+  text-align: center;
+}
+.link .logo {
+  width: 96px; height: 96px; border-radius: 22px;
+  box-shadow: 0 16px 50px rgba(255,94,0,0.35);
+}
+.link h1 {
+  font-size: 30px; font-weight: 800; letter-spacing: -0.6px;
+  line-height: 1.15; margin: 4px 0 0;
+  text-wrap: balance;
+}
+.link p { margin: 0; color: var(--muted); font-size: 17px; text-wrap: pretty; }
+
+/* La boîte : le score à battre, ou le nom du groupe et son niveau. */
+.box {
+  background: var(--card);
+  border: 1px solid rgba(255,166,0,0.25);
+  border-radius: 18px;
+  padding: 14px 26px;
+  display: grid; gap: 2px;
+  min-width: 200px;
+}
+.box[hidden] { display: none; }
+.box .label { font-size: 14px; color: var(--muted); }
+.box .value {
+  font-size: 34px; font-weight: 800; line-height: 1.15; letter-spacing: -0.5px;
+  background: var(--grad); -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.box .value.name { font-size: 24px; }
+
+/* Le bouton App Store, le même que sur la page d'accueil. */
+.appstore {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: #000; color: #fff !important;
+  padding: 13px 22px 13px 18px; border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.18);
+  margin-top: 6px;
+  transition: transform .15s ease, box-shadow .15s ease;
+  text-align: left;
+}
+.appstore:hover { text-decoration: none; transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+.appstore:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
+.appstore svg { width: 28px; height: 28px; fill: #fff; flex: none; }
+.appstore .small { font-size: 11px; line-height: 1; opacity: .85; display: block; margin-bottom: 3px; }
+.appstore .big { font-size: 21px; font-weight: 600; line-height: 1; letter-spacing: -0.3px; display: block; }
+
+.link .free { font-size: 14px; }
+.link .again {
+  margin-top: auto;
+  padding-top: 18px;
+  font-size: 14px;
+  border-top: 1px solid var(--line);
+  width: 100%;
+}
+
+footer.link-foot {
+  position: relative; z-index: 1;
+  text-align: center;
+  padding: 18px 16px max(22px, env(safe-area-inset-bottom));
+  font-size: 13px; color: var(--muted);
+}
+footer.link-foot a { color: var(--muted); }
+
+@media (min-width: 720px) {
+  main.link { padding-top: 12vh; }
+  .link h1 { font-size: 36px; }
+  .link .again { margin-top: 18px; }
+}

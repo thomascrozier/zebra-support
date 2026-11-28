@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["5CX4DTXM8K.tcrozier.Zebra"],
+        "components": [
+          { "/": "/challenge/*", "comment": "Le défi du jour" },
+          { "/": "/group/*",     "comment": "Un groupe, à un niveau" },
+          { "/": "/lesson/*",    "comment": "Une leçon" }
+        ]
+      }
+    ]
+  }
+}
