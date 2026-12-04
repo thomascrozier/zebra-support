@@ -49,7 +49,10 @@ STORE_CC = {"en": "us", "fr": "fr", "de": "de", "es": "es", "it": "it"}
 OG_LOCALE = {"en": "en_US", "fr": "fr_FR", "de": "de_DE", "es": "es_ES", "it": "it_IT"}
 
 # Les pages, dans l'ordre du menu. Chaque langue donne son adresse (slug).
-PAGE_KEYS = ["home", "read", "bass", "rhythm", "ear", "theory", "kids", "midi", "faq"]
+PAGE_KEYS = ["home", "read", "bass", "rhythm", "ear", "theory", "kids", "midi", "faq", "support", "privacy"]
+# Les pages du menu ; Support et Confidentialité sont dans le pied de page.
+NAV_KEYS = PAGE_KEYS[:9]
+LEGAL_KEYS = ("support", "privacy")
 
 APPLE_SVG = ('<svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>')
 
@@ -146,7 +149,7 @@ def render(lang, key, C, ALL):
     nav_topics = "".join(
         '<a href="%s"%s>%s</a>' % (page_path(lang, k, C), ' aria-current="page"' if k == key else "",
                                    esc(ui["nav"][k]))
-        for k in PAGE_KEYS)
+        for k in NAV_KEYS)
     lang_links = "".join(
         '<a href="%s" hreflang="%s" lang="%s"%s>%s</a>' % (
             page_path(l, key, ALL[l]), l, l, ' aria-current="true"' if l == lang else "",
@@ -156,6 +159,19 @@ def render(lang, key, C, ALL):
     facts = "".join('<li><strong>%s</strong> %s</li>' % (esc(a), esc(b)) for a, b in ui["facts"])
 
     body = []
+    if key in LEGAL_KEYS:
+        # Support et Confidentialité : une page simple, rien d'autre.
+        body.append('<section class="hero"><div class="wrap prose"><p class="crumbs"><a href="%s">Zebra</a> › %s</p>'
+                    '<h1>%s</h1></div></section>' % (page_path(lang, "home", C), esc(P["nav"]), esc(P["h1"])))
+        body.append('<section class="tight"><div class="wrap prose legal">%s</div></section>' % P["html"])
+        return TEMPLATE.format(
+            lang=lang, title=esc(P["title"]), description=esc(P["description"]), url=url,
+            alternates=alternates, og_locale=OG_LOCALE[lang], og_image=SITE + "/assets/og-home.jpg",
+            jsonld="", home=page_path(lang, "home", C), nav_topics=nav_topics,
+            lang_links=lang_links, cta=esc(ui["cta"]), store=esc(store_url(lang, campaign + "-menu")),
+            body="\n".join(body), footer=C["footer_html"], css=CSS, menu=esc(ui["menu"]),
+            langs_label=esc(ui["langs_label"]), app_id=APP_ID, globe=GLOBE_SVG,
+            lang_current=esc(ui["lang_name"]))
     # En-tête de la page : la question en titre, la réponse tout de suite.
     hero_shot = shot(lang, P["shot"], P.get("shot_alt", P["h1"])) if P.get("shot") else ""
     body.append('<section class="hero"><div class="wrap hero-grid"><div>')
@@ -188,7 +204,7 @@ def render(lang, key, C, ALL):
         cards = "".join(
             '<a class="topic" href="%s"><h3>%s</h3><p>%s</p></a>' % (
                 page_path(lang, k, C), esc(C["pages"][k]["nav"]), esc(C["pages"][k]["card"]))
-            for k in PAGE_KEYS if k not in ("home", "faq"))
+            for k in NAV_KEYS if k not in ("home", "faq"))
         body.append('<section><div class="wrap"><h2 class="sec-title">%s</h2><div class="topics">%s</div></div></section>' % (
             esc(ui["topics_title"]), cards))
 
@@ -202,8 +218,10 @@ def render(lang, key, C, ALL):
     body.append('<section><div class="wrap prose"><h2>%s</h2><ul class="facts">%s</ul></div></section>' % (
         esc(ui["facts_title"]), facts))
 
-    if key == "home":
-        body.append(C["support_html"])
+    if key == "home" and lang == "en":
+        # Les anciennes adresses (#privacy, #support) mènent aux nouvelles pages.
+        body.append('<script>(function(){var h=location.hash;if(h==="#privacy")location.replace("/privacy/");'
+                    'else if(h==="#support"||h==="#contact")location.replace("/support/");})();</script>')
 
     body.append('<section><div class="final"><h2>%s</h2><p>%s</p>%s</div></section>' % (
         esc(ui["final_title"]), esc(ui["final_text"]), badge(lang, C, campaign + "-bas")))
@@ -366,6 +384,7 @@ section{padding:36px 16px}
 .facts{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(2,1fr);gap:0 24px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:8px 18px!important}
 .facts li{border-bottom:1px solid var(--line);padding:8px 0;font-size:16px!important;margin:0}
 .facts strong{margin-right:6px}
+.legal h2{font-size:20px;margin:22px 0 8px}.legal p{font-size:17px}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:16px}
 .panel h2{font-size:22px;margin-bottom:10px}.panel p{color:var(--muted);margin:0 0 10px}
 .contact-btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:10px 20px;border-radius:999px;text-decoration:none}
@@ -388,16 +407,16 @@ footer.site{border-top:1px solid var(--line);padding:28px 16px;color:var(--muted
 def footer_html(lang, C, ALL):
     ui = C["ui"]
     topics = "".join('<a href="%s">%s</a>' % (page_path(lang, k, C), esc(C["pages"][k]["nav"]))
-                     for k in PAGE_KEYS if k != "home")
+                     for k in NAV_KEYS if k != "home")
     langs = "".join('<a href="%s" hreflang="%s" lang="%s">%s</a>' % (
         page_path(l, "home", ALL[l]), l, l, ALL[l]["ui"]["lang_name"]) for l in LANGS)
     return ('<footer class="site"><div class="foot-inner"><div class="foot-cols">'
             '<div><strong>Zebra Music</strong>%s</div><div><strong>%s</strong>%s</div>'
-            '<div><strong>%s</strong><a href="%s#support">%s</a><a href="%s#privacy">%s</a>'
+            '<div><strong>%s</strong><a href="%s">%s</a><a href="%s">%s</a>'
             '<a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></div></div>'
             '<p>%s</p></div></footer>') % (
-        topics, esc(ui["langs_label"]), langs, esc(ui["help"]), page_path(lang, "home", C),
-        esc(ui["support"]), page_path(lang, "home", C), esc(ui["privacy"]), esc(ui["copyright"]))
+        topics, esc(ui["langs_label"]), langs, esc(ui["help"]), page_path(lang, "support", C),
+        esc(ui["support"]), page_path(lang, "privacy", C), esc(ui["privacy"]), esc(ui["copyright"]))
 
 
 def make_shots():

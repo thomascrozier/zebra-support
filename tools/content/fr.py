@@ -33,23 +33,12 @@ C["ui"] = {
     ],
     "stats": [("10", "jeux"), ("52", "leçons"), ("600+", "niveaux"), ("0 €", "gratuit")],
     "final_title": "Une partie dure une minute",
-    "final_text": "Télécharge Zebra et fais ta première partie : tu verras vite où tu en es.",
+    "final_text": "Télécharge Zebra et lance ta première partie.",
     "help": "Aide",
     "support": "Support",
     "privacy": "Confidentialité",
     "copyright": "© 2026 Zebra Music. Apple, le logo Apple, iPhone et iPad sont des marques d'Apple Inc. App Store est une marque de service d'Apple Inc.",
 }
-
-C["support_html"] = """<section id="support"><div class="wrap prose">
-<div class="panel" id="contact"><h2>Support</h2>
-<p>Une question, un bug, une idée ? Écris-nous, on répond à chaque message, en général sous 48 heures.</p>
-<p><a class="contact-btn" href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></p></div>
-<div class="panel" id="privacy"><h2>Politique de confidentialité</h2>
-<p>Dernière mise à jour : novembre 2026.</p>
-<p>Zebra Music ne collecte, ne stocke et ne partage aucune donnée personnelle. Ta progression et tes réglages restent sur ton appareil et, si tu utilises iCloud, dans ton propre compte iCloud. Le développeur n'y a pas accès.</p>
-<p>Si tu l'autorises dans les réglages de ton appareil, Apple partage avec les développeurs des statistiques App Store anonymes et agrégées. Elles ne permettent pas de t'identifier.</p>
-<p>Une question sur cette politique ? Écris à <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>.</p></div>
-</div></section>"""
 
 P = {}
 
@@ -282,7 +271,7 @@ P["kids"] = {
     "slug": "solfege-enfant",
     "nav": "Solfège pour enfants",
     "card": "Un jeu de solfège sans pub, sans achat et sans compte.",
-    "title": "Appli de solfège pour enfant, gratuite et sans pub | Zebra",
+    "title": "Appli de solfège gratuite et sans pub pour enfant | Zebra",
     "description": "Zebra est une appli de solfège pour enfants gratuite, sans publicité, sans achat intégré et sans compte, qui ne collecte aucune donnée. Des parties d'une minute pour lire les notes et le rythme.",
     "h1": "Une appli de solfège gratuite et sans pub pour les enfants",
     "lead": "Zebra est une appli de solfège <strong>sans publicité, sans achat intégré, sans compte et sans collecte de données</strong>, sur iPhone et iPad. Les enfants y apprennent à lire les notes, le rythme et l'oreille en parties d'une minute, avec un retour immédiat.",
@@ -366,6 +355,20 @@ P["faq"] = {
         ("Quelles données Zebra collecte-t-elle ?", "<p>Aucune donnée personnelle. Si tu l'autorises dans les réglages de ton appareil, Apple transmet des statistiques anonymes et agrégées.</p>"),
         ("Comment vous contacter ?", "<p>Par e-mail à <a href=\"mailto:zebra.music@outlook.fr\">zebra.music@outlook.fr</a>.</p>"),
     ],
+}
+
+P["support"] = {
+    "slug": 'support', "nav": 'Support', "card": "", "h1": 'Support',
+    "title": 'Support · Zebra',
+    "description": 'Support de Zebra : écris-nous par e-mail, on répond à chaque message.',
+    "html": '<p>Une question, un bug, une idée ? Écris-nous, on répond à chaque message, en général sous 48 heures.</p>\n<p><a class="contact-btn" href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></p>',
+}
+
+P["privacy"] = {
+    "slug": 'confidentialite', "nav": 'Confidentialité', "card": "", "h1": 'Politique de confidentialité',
+    "title": 'Politique de confidentialité · Zebra',
+    "description": "Politique de confidentialité de Zebra : aucune donnée personnelle n'est collectée, stockée ni partagée.",
+    "html": '<p>Dernière mise à jour : novembre 2026.</p>\n<p>Zebra Music ne collecte, ne stocke et ne partage aucune donnée personnelle. Ta progression et tes réglages restent sur ton appareil et, si tu utilises iCloud, dans ton propre compte iCloud. Le développeur n\'y a pas accès.</p>\n<p>Si tu l\'autorises dans les réglages de ton appareil, Apple partage avec les développeurs des statistiques App Store anonymes et agrégées. Elles ne permettent pas de t\'identifier.</p>\n<p>Une question sur cette politique ? Écris à <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>.</p>',
 }
 
 C["pages"] = P

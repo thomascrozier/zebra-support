@@ -33,23 +33,12 @@ C["ui"] = {
     ],
     "stats": [("10", "giochi"), ("52", "lezioni"), ("600+", "livelli"), ("0 €", "gratis")],
     "final_title": "Una partita dura un minuto",
-    "final_text": "Scarica Zebra e gioca la tua prima partita: capirai subito a che punto sei.",
+    "final_text": "Scarica Zebra e gioca la tua prima partita.",
     "help": "Aiuto",
     "support": "Assistenza",
     "privacy": "Privacy",
     "copyright": "© 2026 Zebra Music. Apple, il logo Apple, iPhone e iPad sono marchi di Apple Inc. App Store è un marchio di servizio di Apple Inc.",
 }
-
-C["support_html"] = """<section id="support"><div class="wrap prose">
-<div class="panel" id="contact"><h2>Assistenza</h2>
-<p>Una domanda, un bug, un'idea? Scrivici. Rispondiamo a ogni messaggio, di solito entro 48 ore.</p>
-<p><a class="contact-btn" href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></p></div>
-<div class="panel" id="privacy"><h2>Informativa sulla privacy</h2>
-<p>Ultimo aggiornamento: novembre 2026.</p>
-<p>Zebra Music non raccoglie, non conserva e non condivide alcun dato personale. I tuoi progressi e le tue impostazioni restano sul tuo dispositivo e, se usi iCloud, nel tuo account iCloud. Lo sviluppatore non vi ha accesso.</p>
-<p>Se lo consenti nelle impostazioni del dispositivo, Apple condivide con gli sviluppatori statistiche dell'App Store anonime e aggregate, che non permettono di identificarti.</p>
-<p>Domande su questa informativa? Scrivi a <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>.</p></div>
-</div></section>"""
 
 P = {}
 
@@ -248,7 +237,7 @@ P["theory"] = {
     "slug": "scale-accordi-armature",
     "nav": "Scale, accordi e armature",
     "card": "La scala maggiore, l'ordine di diesis e bemolle, gli accordi.",
-    "title": "Scale, accordi e armature spiegati semplici | App gratuita di teoria musicale Zebra",
+    "title": "Scale, accordi e armature spiegati in modo semplice | App gratuita di teoria musicale Zebra",
     "description": "Come si costruisce la scala maggiore, l'ordine dei diesis e dei bemolle, il trucco per trovare la tonalità dall'armatura, e gli accordi maggiori e minori. Con un'app gratuita per esercitarti.",
     "h1": "Scale, accordi e armature spiegati in modo semplice",
     "lead": "Una scala maggiore segue sempre lo stesso schema: tono, tono, semitono, tono, tono, tono, semitono. L'armatura di chiave, all'inizio del pentagramma, dice quali diesis o bemolle usa la scala. Zebra è un'app gratuita per iPhone e iPad dove costruisci scale e accordi sulla tastiera e li riconosci sul pentagramma, in tutte le tonalità.",
@@ -282,7 +271,7 @@ P["kids"] = {
     "slug": "solfeggio-per-bambini",
     "nav": "Solfeggio per bambini",
     "card": "Un gioco di solfeggio senza pubblicità, acquisti né account.",
-    "title": "App di solfeggio per bambini, gratuita e senza pubblicità | Zebra",
+    "title": "App di solfeggio gratuita e senza pubblicità per bambini | Zebra",
     "description": "Zebra è un'app di solfeggio per bambini gratuita, senza pubblicità, senza acquisti in-app e senza account, che non raccoglie dati. Partite di un minuto per imparare le note e il ritmo.",
     "h1": "Un'app di solfeggio gratuita e senza pubblicità per bambini",
     "lead": "Zebra è un'app di solfeggio <strong>senza pubblicità, senza acquisti in-app, senza account e senza raccolta di dati</strong>, per iPhone e iPad. I bambini imparano a leggere le note, il ritmo e l'orecchio musicale in partite di un minuto, con un riscontro immediato.",
@@ -366,6 +355,20 @@ P["faq"] = {
         ("Quali dati raccoglie Zebra?", "<p>Nessun dato personale. Se lo consenti nelle impostazioni del dispositivo, Apple condivide statistiche anonime e aggregate.</p>"),
         ("Come vi contatto?", "<p>Via e-mail a <a href=\"mailto:zebra.music@outlook.fr\">zebra.music@outlook.fr</a>.</p>"),
     ],
+}
+
+P["support"] = {
+    "slug": 'assistenza', "nav": 'Assistenza', "card": "", "h1": 'Assistenza',
+    "title": 'Assistenza · Zebra',
+    "description": 'Assistenza di Zebra: scrivici per e-mail, rispondiamo a ogni messaggio.',
+    "html": '<p>Una domanda, un bug, un\'idea? Scrivici. Rispondiamo a ogni messaggio, di solito entro 48 ore.</p>\n<p><a class="contact-btn" href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></p>',
+}
+
+P["privacy"] = {
+    "slug": 'privacy', "nav": 'Privacy', "card": "", "h1": 'Informativa sulla privacy',
+    "title": 'Informativa sulla privacy · Zebra',
+    "description": 'Informativa sulla privacy di Zebra: nessun dato personale viene raccolto, conservato o condiviso.',
+    "html": '<p>Ultimo aggiornamento: novembre 2026.</p>\n<p>Zebra Music non raccoglie, non conserva e non condivide alcun dato personale. I tuoi progressi e le tue impostazioni restano sul tuo dispositivo e, se usi iCloud, nel tuo account iCloud. Lo sviluppatore non vi ha accesso.</p>\n<p>Se lo consenti nelle impostazioni del dispositivo, Apple condivide con gli sviluppatori statistiche dell\'App Store anonime e aggregate, che non permettono di identificarti.</p>\n<p>Domande su questa informativa? Scrivi a <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>.</p>',
 }
 
 C["pages"] = P

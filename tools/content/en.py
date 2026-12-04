@@ -33,23 +33,12 @@ C["ui"] = {
     ],
     "stats": [("10", "games"), ("52", "lessons"), ("600+", "levels"), ("$0", "free")],
     "final_title": "A round takes one minute",
-    "final_text": "Download Zebra and play your first round: you'll soon see where you stand.",
+    "final_text": "Download Zebra and play your first round.",
     "help": "Help",
     "support": "Support",
     "privacy": "Privacy",
     "copyright": "© 2026 Zebra Music. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc. App Store is a service mark of Apple Inc.",
 }
-
-C["support_html"] = """<section id="support"><div class="wrap prose">
-<div class="panel" id="contact"><h2>Support</h2>
-<p>A question, a bug, an idea? Write to us. We answer every message, usually within 48 hours.</p>
-<p><a class="contact-btn" href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></p></div>
-<div class="panel" id="privacy"><h2>Privacy Policy</h2>
-<p>Last updated: November 2026.</p>
-<p>Zebra Music does not collect, store, or share any personal information. Your progress and settings stay on your device and, if you use iCloud, in your own iCloud account. The developer has no access to them.</p>
-<p>If you allow it in your device settings, Apple shares anonymous, aggregated App Store statistics with developers. They do not identify you.</p>
-<p>Questions about this policy? Email <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>.</p></div>
-</div></section>"""
 
 P = {}
 
@@ -248,7 +237,7 @@ P["theory"] = {
     "slug": "scales-chords-key-signatures",
     "nav": "Scales, chords & key signatures",
     "card": "The major scale, the order of sharps and flats, chords.",
-    "title": "Scales, chords and key signatures, made simple | Free music theory app Zebra",
+    "title": "Scales, chords and key signatures made simple | Free music theory app Zebra",
     "description": "How the major scale is built, the order of sharps and flats, the trick to find the key from a key signature, and major and minor chords. With a free app to practice.",
     "h1": "Scales, chords and key signatures made simple",
     "lead": "A major scale always follows the same pattern: whole, whole, half, whole, whole, whole, half. The key signature at the start of the staff says which sharps or flats the scale uses. Zebra is a free iPhone and iPad app where you build scales and chords on the keyboard and recognize them on the staff, in every key.",
@@ -282,7 +271,7 @@ P["kids"] = {
     "slug": "music-for-kids",
     "nav": "Music theory for kids",
     "card": "A music game with no ads, no purchases and no account.",
-    "title": "Free music theory app for kids, with no ads | Zebra",
+    "title": "Free music theory app for kids with no ads | Zebra",
     "description": "Zebra is a free music app for kids with no ads, no in-app purchases and no account, and it collects no data. One-minute rounds to learn to read notes and rhythm.",
     "h1": "A free music theory app for kids with no ads",
     "lead": "Zebra is a music theory app with <strong>no ads, no in-app purchases, no account and no data collection</strong>, for iPhone and iPad. Kids learn to read notes, rhythm and ear training in one-minute rounds, with instant feedback.",
@@ -366,6 +355,20 @@ P["faq"] = {
         ("What data does Zebra collect?", "<p>No personal data. If you allow it in your device settings, Apple shares anonymous, aggregated statistics.</p>"),
         ("How can I contact you?", "<p>By email at <a href=\"mailto:zebra.music@outlook.fr\">zebra.music@outlook.fr</a>.</p>"),
     ],
+}
+
+P["support"] = {
+    "slug": 'support', "nav": 'Support', "card": "", "h1": 'Support',
+    "title": 'Support · Zebra',
+    "description": 'Zebra support: contact us by email, we answer every message.',
+    "html": '<p>A question, a bug, an idea? Write to us. We answer every message, usually within 48 hours.</p>\n<p><a class="contact-btn" href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></p>',
+}
+
+P["privacy"] = {
+    "slug": 'privacy', "nav": 'Privacy', "card": "", "h1": 'Privacy Policy',
+    "title": 'Privacy Policy · Zebra',
+    "description": "Zebra's privacy policy: no personal data is collected, stored or shared.",
+    "html": '<p>Last updated: November 2026.</p>\n<p>Zebra Music does not collect, store, or share any personal information. Your progress and settings stay on your device and, if you use iCloud, in your own iCloud account. The developer has no access to them.</p>\n<p>If you allow it in your device settings, Apple shares anonymous, aggregated App Store statistics with developers. They do not identify you.</p>\n<p>Questions about this policy? Email <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>.</p>',
 }
 
 C["pages"] = P

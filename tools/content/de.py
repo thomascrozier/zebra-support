@@ -33,23 +33,12 @@ C["ui"] = {
     ],
     "stats": [("10", "Spiele"), ("52", "Lektionen"), ("600+", "Level"), ("0 €", "kostenlos")],
     "final_title": "Eine Runde dauert eine Minute",
-    "final_text": "Lade Zebra und spiel deine erste Runde: Du siehst schnell, wo du stehst.",
+    "final_text": "Lade Zebra und spiel deine erste Runde.",
     "help": "Hilfe",
     "support": "Support",
     "privacy": "Datenschutz",
     "copyright": "© 2026 Zebra Music. Apple, das Apple Logo, iPhone und iPad sind Marken der Apple Inc. App Store ist eine Dienstleistungsmarke der Apple Inc.",
 }
-
-C["support_html"] = """<section id="support"><div class="wrap prose">
-<div class="panel" id="contact"><h2>Support</h2>
-<p>Eine Frage, ein Fehler, eine Idee? Schreib uns. Wir beantworten jede Nachricht, meist innerhalb von 48 Stunden.</p>
-<p><a class="contact-btn" href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></p></div>
-<div class="panel" id="privacy"><h2>Datenschutzerklärung</h2>
-<p>Zuletzt aktualisiert: November 2026.</p>
-<p>Zebra Music erhebt, speichert und teilt keine persönlichen Daten. Dein Fortschritt und deine Einstellungen bleiben auf deinem Gerät und, wenn du iCloud nutzt, in deinem eigenen iCloud-Konto. Der Entwickler hat keinen Zugriff darauf.</p>
-<p>Wenn du es in den Einstellungen deines Geräts erlaubst, teilt Apple anonyme, zusammengefasste App-Store-Statistiken mit Entwicklern. Sie lassen keinen Rückschluss auf dich zu.</p>
-<p>Fragen zu dieser Erklärung? Schreib an <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>.</p></div>
-</div></section>"""
 
 P = {}
 
@@ -367,6 +356,20 @@ P["faq"] = {
         ("Welche Daten erhebt Zebra?", "<p>Keine persönlichen Daten. Wenn du es in den Einstellungen deines Geräts erlaubst, teilt Apple anonyme, zusammengefasste Statistiken.</p>"),
         ("Wie erreiche ich euch?", "<p>Per E-Mail an <a href=\"mailto:zebra.music@outlook.fr\">zebra.music@outlook.fr</a>.</p>"),
     ],
+}
+
+P["support"] = {
+    "slug": 'support', "nav": 'Support', "card": "", "h1": 'Support',
+    "title": 'Support · Zebra',
+    "description": 'Support für Zebra: Schreib uns per E-Mail, wir beantworten jede Nachricht.',
+    "html": '<p>Eine Frage, ein Fehler, eine Idee? Schreib uns. Wir beantworten jede Nachricht, meist innerhalb von 48 Stunden.</p>\n<p><a class="contact-btn" href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></p>',
+}
+
+P["privacy"] = {
+    "slug": 'datenschutz', "nav": 'Datenschutz', "card": "", "h1": 'Datenschutzerklärung',
+    "title": 'Datenschutzerklärung · Zebra',
+    "description": 'Datenschutzerklärung von Zebra: Es werden keine persönlichen Daten erhoben, gespeichert oder geteilt.',
+    "html": '<p>Zuletzt aktualisiert: November 2026.</p>\n<p>Zebra Music erhebt, speichert und teilt keine persönlichen Daten. Dein Fortschritt und deine Einstellungen bleiben auf deinem Gerät und, wenn du iCloud nutzt, in deinem eigenen iCloud-Konto. Der Entwickler hat keinen Zugriff darauf.</p>\n<p>Wenn du es in den Einstellungen deines Geräts erlaubst, teilt Apple anonyme, zusammengefasste App-Store-Statistiken mit Entwicklern. Sie lassen keinen Rückschluss auf dich zu.</p>\n<p>Fragen zu dieser Erklärung? Schreib an <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>.</p>',
 }
 
 C["pages"] = P
