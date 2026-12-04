@@ -8,17 +8,36 @@ music-theory trainer.
 - **Contact:** zebra.music@outlook.fr
 
 ## Structure
-- `index.html` — single-page site (hero, features, progression, privacy, support).
-- `assets/` — brand artwork (`logo.png`, `app-icon.png`, `zebra-teacher.png`),
-  copied from the app's `Assets.xcassets`.
-- `CNAME` — custom domain mapping.
-- `.nojekyll` — turns off Jekyll, so that `.well-known/` is published.
-- `.well-known/apple-app-site-association` — universal links (see below).
-- `challenge/`, `group/`, `lesson/` — fallback pages of the universal links,
-  sharing `assets/link.js`, `assets/link.css`, `assets/link-logo.png` and the
-  link previews `assets/og-*.png`.
+- `tools/build.py` — **génère le site** dans les cinq langues de l'app :
+  `python3 tools/build.py`. Le contenu est dans `tools/content/<langue>.py`
+  (en, fr, de, es, it). Les pages générées sont commitées : GitHub Pages les
+  sert telles quelles. **Ne jamais modifier une page générée à la main.**
+- Pages : l'anglais à la racine (`/`, `/read-sheet-music/`…, aussi
+  `x-default`), puis `/fr/`, `/de/`, `/es/`, `/it/`. Neuf pages par langue :
+  accueil (support et confidentialité en bas, ancres `#support` et
+  `#privacy`), lire les notes, clé de fa, rythme, oreille, gammes-accords-armures,
+  enfants, MIDI, FAQ.
+- `sitemap.xml` (avec les `hreflang`) et `robots.txt` (ouvert à tous les
+  robots, IA comprises) sont générés aussi.
+- `assets/screens/<langue>/` — captures de la version, réduites par
+  `build.py` depuis `fastlane/appstore/<version>/captures/iphone-6.3` du dépôt
+  de l'app (les deux dépôts doivent être voisins).
+- `028f85f96b3f12ff3f36e8d772d10b9c.txt` — clé IndexNow, pour prévenir Bing après une mise à jour :
+  `curl "https://api.indexnow.org/indexnow?url=https://zebra-musicapp.com/&key=028f85f96b3f12ff3f36e8d772d10b9c"`.
+- `CNAME`, `.nojekyll`, `.well-known/`, `challenge/`, `group/`, `lesson/` :
+  voir plus bas, `build.py` n'y touche pas.
 
-No build step: it's a static page served straight from `main`.
+### Mettre le site à jour à une nouvelle version
+1. Dans `tools/build.py` : `VERSION`, `UPDATED_ISO`, `MIN_IOS` si besoin.
+2. Dans chaque `tools/content/<langue>.py` : la ligne `updated` et les
+   chiffres qui ont changé (jeux, leçons, niveaux).
+3. `python3 tools/build.py`, vérifier, commiter, pousser.
+4. Jeton de campagne : `ZEBRA_PT=<jeton> python3 tools/build.py` ajoute
+   `pt`/`ct` aux liens App Store (le jeton est dans App Store Connect,
+   Analyses, Campagnes).
+
+L'étude qui a guidé cette refonte est dans le dépôt de l'app :
+`docs/site/ETUDE-REFERENCEMENT-IA.md`.
 
 ---
 

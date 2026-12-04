@@ -1,0 +1,368 @@
+# Contenido en español (España y Latinoamérica). Voz de la app: tuteo, frases cortas, verbos reales.
+C = {}
+
+C["app_description"] = ("Zebra es una app gratis para iPhone y iPad para aprender solfeo y teoría musical: "
+    "leer notas en clave de sol y clave de fa, ritmo, oído musical, intervalos, escalas, acordes y armaduras, "
+    "con 10 juegos y 52 lecciones. Sin anuncios, sin suscripción, sin cuenta.")
+
+C["ui"] = {
+    "lang_name": "Español",
+    "menu": "Menú",
+    "cta": "Descargar",
+    "badge_small": "Descárgalo en el",
+    "price_pill": "Gratis · Sin anuncios · iPhone y iPad",
+    "updated": "Actualizado el 4 de diciembre de 2026 · Zebra 1.24",
+    "langs_label": "Idiomas",
+    "topics_title": "Lo que puedes aprender con Zebra",
+    "faq_title": "Preguntas frecuentes",
+    "facts_title": "Zebra en resumen",
+    "facts": [
+        ("Precio:", "gratis (0 €), de verdad"),
+        ("Anuncios:", "ninguno"),
+        ("Suscripción y compras:", "ninguna"),
+        ("Cuenta:", "no hace falta"),
+        ("Dispositivos:", "iPhone y iPad, iOS 17.6 o posterior"),
+        ("Idiomas:", "español, inglés, francés, alemán, italiano"),
+        ("Contenido:", "10 juegos, 52 lecciones, más de 600 niveles, 17 melodías"),
+        ("Piano:", "piano digital o teclado MIDI, por USB o Bluetooth (opcional)"),
+        ("Nombres de las notas:", "do re mi o C D E, a tu elección"),
+        ("Sin conexión:", "sí, todo funciona sin internet"),
+        ("Progreso:", "sincronizado con iCloud"),
+        ("Datos personales:", "no se recogen"),
+    ],
+    "stats": [("10", "juegos"), ("52", "lecciones"), ("600+", "niveles"), ("0 €", "para siempre")],
+    "final_title": "Una partida dura un minuto",
+    "final_text": "Descarga Zebra y juega tu primera partida: verás enseguida en qué punto estás.",
+    "help": "Ayuda",
+    "support": "Soporte",
+    "privacy": "Privacidad",
+    "copyright": "© 2026 Zebra Music. Apple, el logotipo de Apple, iPhone e iPad son marcas comerciales de Apple Inc. App Store es una marca de servicio de Apple Inc.",
+}
+
+C["support_html"] = """<section id="support"><div class="wrap prose">
+<div class="panel" id="contact"><h2>Soporte</h2>
+<p>¿Una pregunta, un error, una idea? Escríbenos. Respondemos a cada mensaje, normalmente en menos de 48 horas.</p>
+<p><a class="contact-btn" href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></p></div>
+<div class="panel" id="privacy"><h2>Política de privacidad</h2>
+<p>Última actualización: noviembre de 2026.</p>
+<p>Zebra Music no recoge, no guarda y no comparte ningún dato personal. Tu progreso y tus ajustes se quedan en tu dispositivo y, si usas iCloud, en tu propia cuenta de iCloud. El desarrollador no tiene acceso a ellos.</p>
+<p>Si lo permites en los ajustes de tu dispositivo, Apple comparte con los desarrolladores estadísticas del App Store anónimas y agregadas. No permiten identificarte.</p>
+<p>¿Dudas sobre esta política? Escribe a <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>.</p></div>
+</div></section>"""
+
+P = {}
+
+P["home"] = {
+    "slug": "",
+    "nav": "Inicio",
+    "card": "",
+    "title": "Zebra: aprender solfeo y a leer partituras, app gratis para iPhone y iPad",
+    "description": "Zebra es una app gratis, sin anuncios ni suscripción, para aprender a leer notas en clave de sol y clave de fa, ritmo, oído musical y teoría musical. 10 juegos, 52 lecciones, para iPhone y iPad.",
+    "h1": "Aprende solfeo y a leer partituras jugando",
+    "lead": "Zebra es una app <strong>gratis</strong> para iPhone y iPad que te enseña a leer notas, ritmo y teoría musical en cinco minutos al día. Tiene 10 juegos, 52 lecciones y más de 600 niveles, en clave de sol y en clave de fa, en la pantalla o en tu piano de verdad. Sin anuncios, sin suscripción, sin cuenta.",
+    "shot": "03_jeux",
+    "shot_alt": "Los juegos de Zebra en el iPhone",
+    "sections": [
+        ("Los 10 juegos de Zebra", """
+<p>Los juegos van del más sencillo al más exigente. Cada uno sube de nivel poco a poco, y la forma de jugar cambia a medida que avanzas.</p>
+<ol>
+<li><strong>El teclado</strong>: encontrar las notas en las teclas del piano.</li>
+<li><strong>Pequeñas melodías</strong>: tocar 17 melodías conocidas desde los primeros capítulos.</li>
+<li><strong>Leer las notas</strong>: en <a href="/es/leer-partituras/">clave de sol</a>, en <a href="/es/clave-de-fa/">clave de fa</a> y luego en las dos, con sostenidos, bemoles y armaduras.</li>
+<li><strong>El ritmo</strong>: leer el compás en tarjetas y marcarlo con el metrónomo, con una mano y luego con las dos.</li>
+<li><strong>El ritmo de oído</strong>: escuchar un compás y repetirlo (dictado rítmico).</li>
+<li><strong>Los intervalos</strong>: construirlos, leerlos y reconocerlos de oído.</li>
+<li><strong>Escalas y armaduras</strong>: escalas mayores y menores, en todas las tonalidades.</li>
+<li><strong>Los acordes</strong>: construirlos en el teclado y reconocerlos en el pentagrama.</li>
+<li><strong>El oído</strong>: reconocer una nota o un acorde solo con escucharlo.</li>
+<li><strong>Lectura a primera vista</strong>: las notas avanzan hacia ti y las tocas a tiempo.</li>
+</ol>"""),
+        ("Cómo funciona", """
+<p>Una partida dura más o menos un minuto, y sabes al instante si has acertado: la nota se pone verde o roja. Gana cinco partidas y habrás cumplido tu objetivo del día.</p>
+<ul>
+<li><strong>52 lecciones cortas</strong> explican cada tema, y cada una termina con un juego.</li>
+<li><strong>Un reto diario</strong>, el mismo para todos, se abre desde tu primer lunes. Envíaselo a un amigo: ve tu puntuación e intenta superarla.</li>
+<li><strong>Cada lunes</strong>, Zebra repasa tu semana: lo que has jugado y lo que mejora.</li>
+<li><strong>A medida que subes de nivel</strong>, Zebra te dice con claridad lo que ya sabes hacer.</li>
+</ul>""", ("08_defi", "El reto diario en Zebra")),
+        ("¿Para quién?", """
+<ul>
+<li>Alumnos de lenguaje musical y de conservatorio que repasan solfeo entre clase y clase.</li>
+<li>Quien aprende piano, guitarra, violín, un instrumento de metal o canto, con profesor o por su cuenta, y quiere por fin leer lo que toca.</li>
+<li>Madres y padres que buscan un <a href="/es/solfeo-para-ninos/">juego de solfeo sin anuncios para sus hijos</a>.</li>
+<li>Profesores que buscan ejercicios para poner entre clases.</li>
+</ul>"""),
+    ],
+    "faq": [
+        ("¿Zebra es gratis de verdad?", "<p>Sí. No tiene anuncios, ni suscripción, ni compras dentro de la app, ni cuenta. Todo se desbloquea jugando.</p>"),
+        ("¿Necesito un piano?", "<p>No. Zebra muestra un teclado en la pantalla. Si tienes un piano digital o un teclado MIDI, puedes conectarlo y responder con tus teclas de verdad.</p>"),
+        ("¿Zebra está en Android?", "<p>Todavía no: Zebra funciona en iPhone y iPad (iOS 17.6 o posterior).</p>"),
+    ],
+}
+
+P["read"] = {
+    "slug": "leer-partituras",
+    "nav": "Leer partituras",
+    "card": "El pentagrama, la clave de sol y las notas de referencia.",
+    "title": "Cómo aprender a leer partituras: método sencillo y app gratis | Zebra",
+    "description": "Cómo leer las notas en el pentagrama en clave de sol: líneas, espacios y notas de referencia. Y una app gratis, sin anuncios, para practicar cinco minutos al día en iPhone y iPad.",
+    "h1": "Cómo aprender a leer partituras",
+    "lead": "Para leer partituras aprendes dónde está cada nota en el pentagrama a partir de una clave. Zebra es una app gratis para iPhone y iPad que te entrena jugando: nombras la nota que aparece, la encuentras en el teclado y ganas velocidad partida tras partida.",
+    "shot": "01_solfege",
+    "shot_alt": "Leer una nota en clave de sol en Zebra",
+    "sections": [
+        ("El pentagrama y la clave de sol", """
+<p>La música se escribe en un <strong>pentagrama</strong> de cinco líneas. Las notas se colocan en las líneas o en los espacios. Cuanto más arriba está una nota, más aguda suena.</p>
+<p>La <strong>clave</strong>, al principio del pentagrama, da nombre a una línea. La clave de sol se enrosca en la 2.ª línea empezando por abajo: esa línea es el <strong>sol</strong>. Las demás notas se leen a partir de ella.</p>
+<table><tr><th>Clave de sol</th><th>De abajo arriba</th></tr>
+<tr><td>En las líneas</td><td>mi, sol, si, re, fa</td></tr>
+<tr><td>En los espacios</td><td>fa, la, do, mi</td></tr></table>
+<p>El <strong>do central</strong> del piano se escribe justo debajo del pentagrama, en una línea adicional.</p>"""),
+        ("Leer rápido con notas de referencia", """
+<p>Quien lee bien no cuenta líneas. Memoriza unas pocas <strong>notas de referencia</strong> y lee el resto a partir de ellas:</p>
+<ul>
+<li>el <strong>sol</strong> de la clave, en la 2.ª línea;</li>
+<li>el <strong>do central</strong>, debajo del pentagrama;</li>
+<li>el <strong>fa</strong> de arriba, en la 5.ª línea.</li>
+</ul>
+<p>Luego todo va por pasos: de una línea al espacio de al lado se sube una nota; de una línea a la siguiente, dos (una tercera).</p>
+<p class="note">Cinco minutos al día valen más que una hora el domingo. La lectura se vuelve un reflejo a base de sesiones cortas.</p>"""),
+        ("Cómo te entrena Zebra", """
+<ol>
+<li>Primero el teclado: nombras las teclas blancas.</li>
+<li>Después el pentagrama en clave de sol: nombras la nota, la encuentras en el teclado y luego al revés.</li>
+<li>Luego la <a href="/es/clave-de-fa/">clave de fa</a>, y después las dos claves juntas, como lee un pianista.</li>
+<li>Más adelante llegan los sostenidos, los bemoles y los becuadros, y luego las armaduras escritas en la clave, como en una partitura de verdad.</li>
+<li>En la lectura a primera vista, las notas avanzan y las tocas a tiempo, en la pantalla o en tu <a href="/es/teclado-midi/">piano conectado por MIDI</a>.</li>
+</ol>
+<p>Cada partida dura un minuto aproximadamente. La nota se pone verde o roja al momento, y Zebra te dice con claridad lo que ya sabes leer en cada etapa.</p>""", ("06_partitions", "Lectura en clave de fa en Zebra")),
+    ],
+    "faq": [
+        ("¿Cuánto se tarda en aprender a leer partituras?", "<p>Las notas de la clave de sol se aprenden en pocas semanas con cinco minutos al día. Leer rápido, sin pensar, lleva más tiempo: lo que cuenta es la constancia.</p>"),
+        ("¿Primero clave de sol o clave de fa?", "<p>Normalmente la clave de sol, la más habitual. Los pianistas aprenden después la clave de fa para la mano izquierda. Zebra sigue ese orden.</p>"),
+        ("¿Las notas aparecen como do re mi o como C D E?", "<p>Como prefieras. Zebra ofrece las dos notaciones en sus ajustes.</p>"),
+    ],
+}
+
+P["bass"] = {
+    "slug": "clave-de-fa",
+    "nav": "Clave de fa",
+    "card": "Las notas en clave de fa y el truco para no confundirlas.",
+    "title": "Aprender a leer en clave de fa: las notas, un truco y una app gratis | Zebra",
+    "description": "Las notas de la clave de fa en las líneas y los espacios, el fa como referencia y el truco para pasar de la clave de sol a la clave de fa. Practica gratis en iPhone y iPad con Zebra.",
+    "h1": "Aprender a leer en clave de fa",
+    "lead": "En clave de fa en cuarta, la línea que queda entre los dos puntos de la clave es el <strong>fa</strong> (4.ª línea). En las líneas se lee sol, si, re, fa, la; en los espacios, la, do, mi, sol. Zebra, una app gratis para iPhone y iPad, te entrena hasta que la clave de fa te salga sin pensar.",
+    "shot": "06_partitions",
+    "shot_alt": "Una nota en clave de fa en Zebra",
+    "sections": [
+        ("Las notas en clave de fa", """
+<p>La clave de fa sirve para los sonidos graves: la mano izquierda del piano, el violonchelo, el contrabajo, el fagot, el trombón, el bajo. Sus dos puntos rodean la 4.ª línea empezando por abajo: es el fa justo debajo del do central.</p>
+<table><tr><th>Clave de fa</th><th>De abajo arriba</th></tr>
+<tr><td>En las líneas</td><td>sol, si, re, fa, la</td></tr>
+<tr><td>En los espacios</td><td>la, do, mi, sol</td></tr></table>
+<p>El <strong>do central</strong> se escribe justo encima del pentagrama, en una línea adicional. Es el mismo do que en clave de sol se escribe debajo.</p>"""),
+        ("El truco para pasar de la clave de sol a la clave de fa", """
+<p>En la misma posición del pentagrama, una nota en clave de fa se llama <strong>dos notas más arriba</strong> que en clave de sol. La primera línea es mi en clave de sol y sol en clave de fa. El primer espacio es fa en clave de sol y la en clave de fa.</p>
+<p>El truco ayuda al principio. Después, lo mejor es leer la clave de fa con sus propias referencias: el <strong>fa</strong> de la clave, el <strong>do central</strong> encima del pentagrama y el <strong>sol</strong> de la primera línea.</p>"""),
+        ("Cómo te entrena Zebra", """
+<p>En el juego <strong>Leer las notas</strong>, la clave de fa llega después de la clave de sol. Nombras la nota, la encuentras en el teclado y luego lees las dos claves mezcladas, como en una partitura de piano. Después vienen las alteraciones y las armaduras.</p>
+<p>En la <strong>lectura a primera vista</strong>, las notas avanzan en clave de fa y las tocas a tiempo. Con un <a href="/es/teclado-midi/">piano conectado por MIDI</a>, respondes con tus teclas de verdad: el mejor entrenamiento para la mano izquierda.</p>"""),
+    ],
+    "faq": [
+        ("¿Por qué cuesta más la clave de fa?", "<p>Porque casi siempre se aprende después de la clave de sol, y las mismas posiciones tienen otros nombres. Es cuestión de costumbre: con unos minutos al día, la clave de fa se lee tan rápido como la de sol.</p>"),
+        ("¿Qué instrumentos leen en clave de fa?", "<p>La mano izquierda del piano, el violonchelo, el contrabajo, el bajo, el fagot, el trombón, la tuba y las voces graves.</p>"),
+    ],
+}
+
+P["rhythm"] = {
+    "slug": "ritmo",
+    "nav": "El ritmo",
+    "card": "Figuras, silencios y compases, marcando el ritmo.",
+    "title": "Aprender ritmo musical: figuras, silencios y compás | App gratis Zebra",
+    "description": "Cuánto dura cada figura (redonda, blanca, negra, corchea, semicorchea), los silencios, cómo leer el compás, y una app gratis para marcar ritmos con metrónomo en iPhone y iPad.",
+    "h1": "Aprender a leer y tocar el ritmo",
+    "lead": "Leer el ritmo es saber cuánto dura cada figura: una redonda dura 4 tiempos, una blanca 2, una negra 1, una corchea ½ y una semicorchea ¼. Zebra es una app gratis para iPhone y iPad en la que lees el compás en tarjetas y lo marcas con el metrónomo.",
+    "shot": "07_rythme",
+    "shot_alt": "El juego de ritmo en Zebra",
+    "sections": [
+        ("La duración de las figuras y los silencios", """
+<table><tr><th>Figura</th><th>Duración (en negras)</th><th>Silencio equivalente</th></tr>
+<tr><td>Redonda</td><td>4 tiempos</td><td>Silencio de redonda</td></tr>
+<tr><td>Blanca</td><td>2 tiempos</td><td>Silencio de blanca</td></tr>
+<tr><td>Negra</td><td>1 tiempo</td><td>Silencio de negra</td></tr>
+<tr><td>Corchea</td><td>½ tiempo</td><td>Silencio de corchea</td></tr>
+<tr><td>Semicorchea</td><td>¼ de tiempo</td><td>Silencio de semicorchea</td></tr></table>
+<p>Cada figura vale la mitad que la anterior. Un <strong>puntillo</strong> detrás de una nota le añade la mitad de su valor: una blanca con puntillo dura 3 tiempos.</p>"""),
+        ("Leer el compás", """
+<p>Al principio de la partitura, dos números indican el compás. El de arriba dice cuántos tiempos hay en cada compás; el de abajo, qué figura vale un tiempo (4 para la negra). En 4/4 caben cuatro negras por compás; en 3/4, tres, como en un vals.</p>
+<p class="note">Cuenta en voz alta («1, 2, 3, 4») mientras marcas: es la base de cualquier clase de ritmo.</p>"""),
+        ("Cómo te entrena Zebra", """
+<ul>
+<li><strong>El ritmo</strong>: lees el compás en tarjetas, como en clase de piano. El metrónomo cuenta y tú lo marcas, con una mano y luego con las dos. Redondas, blancas, negras, corcheas, semicorcheas y silencios: está todo.</li>
+<li><strong>El ritmo de oído</strong>: escuchas un compás y lo repites. Es el dictado rítmico. También puedes reconstruirlo figura a figura.</li>
+</ul>
+<p>Zebra tiene además un metrónomo, siempre en el bolsillo.</p>"""),
+    ],
+    "faq": [
+        ("¿Cuánto dura una negra?", "<p>Un tiempo en los compases más habituales (2/4, 3/4, 4/4). Su duración en segundos depende del tempo: a 60 pulsaciones por minuto, una negra dura un segundo.</p>"),
+        ("¿Qué es un dictado rítmico?", "<p>Escuchas un ritmo y lo escribes o lo repites. Zebra lo ofrece en el juego El ritmo de oído.</p>"),
+    ],
+}
+
+P["ear"] = {
+    "slug": "oido-musical",
+    "nav": "Oído musical",
+    "card": "Reconocer intervalos y acordes de oído.",
+    "title": "Entrenar el oído musical: intervalos y acordes de oído | App gratis Zebra",
+    "description": "Cómo reconocer los intervalos de oído con canciones conocidas, distinguir mayor y menor, y practicar gratis en iPhone y iPad con Zebra.",
+    "h1": "Entrenar el oído musical",
+    "lead": "El oído musical se entrena: aprendes a reconocer intervalos, notas y acordes como aprendes palabras. Zebra es una app gratis para iPhone y iPad en la que escuchas, respondes y sabes al momento si has acertado.",
+    "shot": "03_jeux",
+    "shot_alt": "Reconocer un intervalo de oído en Zebra",
+    "sections": [
+        ("Reconocer los intervalos con canciones conocidas", """
+<p>Un intervalo es la distancia entre dos notas. Para reconocerlos, asocia cada uno con el comienzo de una canción que conozcas:</p>
+<table><tr><th>Intervalo (ascendente)</th><th>Semitonos</th><th>Comienzo de…</th></tr>
+<tr><td>Segunda mayor</td><td>2</td><td>Martinillo</td></tr>
+<tr><td>Tercera mayor</td><td>4</td><td>Oh When the Saints</td></tr>
+<tr><td>Cuarta justa</td><td>5</td><td>La marcha nupcial de Wagner</td></tr>
+<tr><td>Quinta justa</td><td>7</td><td>Estrellita, ¿dónde estás?</td></tr>
+<tr><td>Octava</td><td>12</td><td>Over the Rainbow</td></tr></table>"""),
+        ("¿Mayor o menor?", """
+<p>Un acorde mayor suena luminoso; uno menor, más oscuro. La diferencia está en una sola nota: la tercera. Do-mi-sol es mayor, do-mi♭-sol es menor. Si los escuchas juntos a menudo, tu oído los distingue sin pensar.</p>"""),
+        ("Cómo te entrena Zebra", """
+<ul>
+<li><strong>El oído</strong>: reconoces una nota o un acorde solo con escucharlo.</li>
+<li><strong>Los intervalos</strong>: aprendes el color de cada intervalo, de la segunda a la octava.</li>
+<li><strong>El ritmo de oído</strong>: repites un compás que has escuchado.</li>
+</ul>
+<p>Mayor o menor, tercera o quinta: tu oído aprende a poner nombre a lo que escucha.</p>"""),
+    ],
+    "faq": [
+        ("¿Se puede desarrollar el oído absoluto?", "<p>El oído absoluto (nombrar una nota sin referencia) es raro en adultos. El oído relativo, en cambio, se entrena muy bien: reconocer un intervalo o un acorde a partir de una nota dada. Es el que se usa a diario.</p>"),
+        ("¿Necesito auriculares?", "<p>No, basta con el altavoz. Los auriculares ayudan en un sitio con ruido.</p>"),
+    ],
+}
+
+P["theory"] = {
+    "slug": "escalas-acordes-armaduras",
+    "nav": "Escalas, acordes y armaduras",
+    "card": "La escala mayor, el orden de sostenidos y bemoles, los acordes.",
+    "title": "Escalas, acordes y armaduras, explicado fácil | App gratis de teoría musical Zebra",
+    "description": "Cómo se construye la escala mayor, el orden de los sostenidos y los bemoles, el truco para saber la tonalidad por la armadura, y los acordes mayores y menores. Con una app gratis para practicar.",
+    "h1": "Escalas, acordes y armaduras, fácil",
+    "lead": "Una escala mayor sigue siempre el mismo esquema: tono, tono, semitono, tono, tono, tono, semitono. La armadura, al principio del pentagrama, indica qué sostenidos o bemoles usa. Zebra es una app gratis para iPhone y iPad en la que construyes escalas y acordes en el teclado y los reconoces en el pentagrama, en todas las tonalidades.",
+    "shot": "05_lecons",
+    "shot_alt": "Las lecciones de teoría en Zebra",
+    "sections": [
+        ("La escala mayor", """
+<p>Entre dos teclas vecinas del piano (blancas o negras) hay un <strong>semitono</strong>; dos semitonos forman un <strong>tono</strong>. La escala de do mayor se toca con las teclas blancas de do a do: tono, tono, semitono, tono, tono, tono, semitono. Todas las escalas mayores mantienen este esquema; si empiezas en otra nota, necesitas sostenidos o bemoles.</p>
+<p>Cada escala mayor tiene una <strong>relativa menor</strong>, que empieza tres semitonos más abajo y usa la misma armadura: la menor para do mayor.</p>"""),
+        ("El orden de los sostenidos y los bemoles", """
+<table><tr><th>Sostenidos</th><td>fa, do, sol, re, la, mi, si</td></tr>
+<tr><th>Bemoles</th><td>si, mi, la, re, sol, do, fa</td></tr></table>
+<ul>
+<li>Con <strong>sostenidos</strong>, la tonalidad mayor está un semitono por encima del último sostenido. Tres sostenidos (fa, do, sol): la mayor.</li>
+<li>Con <strong>bemoles</strong>, la tonalidad mayor es el penúltimo bemol. Tres bemoles (si, mi, la): mi♭ mayor. Con un solo bemol, es fa mayor.</li>
+</ul>"""),
+        ("Los acordes", """
+<p>Un acorde de tres notas apila dos terceras. <strong>Mayor</strong>: una tercera mayor y luego una menor (do-mi-sol). <strong>Menor</strong>: una tercera menor y luego una mayor (la-do-mi).</p>"""),
+        ("Cómo te entrena Zebra", """
+<p>Los juegos <strong>Los intervalos</strong>, <strong>Escalas y armaduras</strong> y <strong>Los acordes</strong> te hacen construir cada tema en el teclado y luego reconocerlo en el pentagrama, en todas las tonalidades. Las lecciones explican cada paso antes de jugar.</p>"""),
+    ],
+    "faq": [
+        ("¿Cuántas escalas mayores hay?", "<p>Doce sonidos distintos, así que doce escalas mayores. En el papel se escriben quince, porque algunas se escriben de dos formas (fa♯ mayor y sol♭ mayor, por ejemplo).</p>"),
+    ],
+}
+
+P["kids"] = {
+    "slug": "solfeo-para-ninos",
+    "nav": "Solfeo para niños",
+    "card": "Un juego de solfeo sin anuncios, sin compras y sin cuenta.",
+    "title": "App de solfeo para niños, gratis y sin anuncios | Zebra",
+    "description": "Zebra es una app de solfeo para niños gratis, sin anuncios, sin compras dentro de la app y sin cuenta, que no recoge datos. Partidas de un minuto para aprender a leer notas y ritmo.",
+    "h1": "Una app de solfeo para niños, gratis y sin anuncios",
+    "lead": "Zebra es una app de solfeo <strong>sin anuncios, sin compras dentro de la app, sin cuenta y sin recogida de datos</strong>, para iPhone y iPad. Los niños aprenden a leer notas, ritmo y oído musical en partidas de un minuto, con respuesta inmediata.",
+    "shot": "10_bilan",
+    "shot_alt": "El resumen de la semana en Zebra",
+    "sections": [
+        ("Por qué Zebra encaja con los niños", """
+<ul>
+<li><strong>Nada que comprar, nada que tocar por error</strong>: sin anuncios, sin compras, sin suscripción.</li>
+<li><strong>Sin cuenta, sin datos</strong>: Zebra no recoge datos personales. El progreso se queda en el dispositivo y en iCloud.</li>
+<li><strong>Partidas de un minuto</strong>: la nota se pone verde o roja al instante. Cinco partidas ganadas y el objetivo del día está cumplido.</li>
+<li><strong>Lecciones cortas</strong> que siempre terminan con un juego.</li>
+<li><strong>Sin conexión</strong>: todo funciona sin internet, en el coche o de vacaciones.</li>
+<li><strong>En do re mi</strong>, como en el conservatorio, o en C D E.</li>
+</ul>"""),
+        ("Para acompañar a tu hijo o hija", """
+<ul>
+<li>Mejor cinco minutos al día que una sesión larga a la semana.</li>
+<li>Juega con tu hijo o hija: el reto diario es el mismo para todos y se puede enviar para comparar puntuaciones.</li>
+<li>Mira con él o con ella el resumen del lunes: muestra lo que se ha jugado y lo que mejora.</li>
+<li>Si aprende piano, conecta un piano digital por <a href="/es/teclado-midi/">MIDI</a>: responderá con teclas de verdad.</li>
+</ul>"""),
+    ],
+    "faq": [
+        ("¿A partir de qué edad?", "<p>Desde que el niño empieza a conocer las notas, en lenguaje musical o al piano. Los primeros niveles parten de cero: nombrar una tecla blanca.</p>"),
+        ("¿Mi hijo puede jugar solo?", "<p>Sí: en las partidas no hay anuncios, ni compras, ni enlaces externos, y no se pide ningún dato personal.</p>"),
+    ],
+}
+
+P["midi"] = {
+    "slug": "teclado-midi",
+    "nav": "Toca en tu piano (MIDI)",
+    "card": "Conecta tu piano digital y responde con tus teclas de verdad.",
+    "title": "App de solfeo con teclado MIDI o piano digital, gratis | Zebra",
+    "description": "Conecta un piano digital o un teclado MIDI a tu iPhone o iPad por USB o Bluetooth y responde con tus teclas de verdad en los juegos de Zebra, app gratis para leer notas.",
+    "h1": "Lee las notas y tócalas en tu piano de verdad",
+    "lead": "Zebra se conecta a un <strong>piano digital o un teclado MIDI</strong> por USB o Bluetooth. Respondes con tus teclas de verdad en todos los juegos de teclado, y en la lectura a primera vista las notas avanzan hacia ti y las tocas en tu instrumento. La app es gratis, para iPhone y iPad.",
+    "shot": "04_pupitre",
+    "shot_alt": "Zebra en el atril de un piano digital",
+    "sections": [
+        ("Conectar tu piano", """
+<ol>
+<li><strong>Por USB</strong>: conecta el puerto USB de tu piano al iPhone o al iPad con un cable o un adaptador USB-C (o Lightning a USB en los modelos más antiguos).</li>
+<li><strong>Por Bluetooth</strong>: si tu piano admite MIDI por Bluetooth, conéctalo desde Zebra.</li>
+<li>Abre un juego de teclado: tus teclas responden en lugar del teclado de la pantalla.</li>
+</ol>
+<p>La primera vez que la abres, Zebra te pregunta si tienes piano. Si dices que sí, te espera para que toques tus primeras notas con tus propias teclas.</p>"""),
+        ("Por qué ayuda", """
+<p>Leer una nota y encontrarla en el teclado es justo lo que pide una partitura. Con tu piano de verdad, la lectura pasa directamente a los dedos, y la mano izquierda practica la <a href="/es/clave-de-fa/">clave de fa</a>. Los alumnos de piano son los que más lo aprovechan.</p>"""),
+    ],
+    "faq": [
+        ("¿Qué pianos son compatibles?", "<p>Cualquier piano digital o teclado que envíe MIDI por USB o Bluetooth, sin controladores especiales. Zebra se ha probado, entre otros, con un Yamaha P-145 por USB.</p>"),
+        ("¿El MIDI es de pago?", "<p>No, es gratis como todo lo demás en Zebra.</p>"),
+    ],
+}
+
+P["faq"] = {
+    "slug": "preguntas-frecuentes",
+    "nav": "Preguntas frecuentes",
+    "card": "",
+    "title": "Preguntas frecuentes sobre Zebra, la app gratis de solfeo",
+    "description": "Precio, anuncios, dispositivos, edad, piano, idiomas, datos: respuestas a las preguntas sobre Zebra, la app gratis para aprender solfeo y a leer partituras en iPhone y iPad.",
+    "h1": "Preguntas frecuentes",
+    "lead": "Zebra es una app gratis para iPhone y iPad para aprender solfeo: leer notas, ritmo, oído y teoría, con 10 juegos y 52 lecciones. Estas son las respuestas a lo que más nos preguntan.",
+    "shot": "",
+    "sections": [],
+    "faq_title": "Las respuestas",
+    "faq": [
+        ("¿Zebra es gratis de verdad?", "<p>Sí. Sin anuncios, sin suscripción, sin compras dentro de la app. Todo está en la app desde el primer día y se desbloquea jugando.</p>"),
+        ("¿Hay que crear una cuenta?", "<p>No. Tu progreso se queda en tu dispositivo y se sincroniza con iCloud si lo usas.</p>"),
+        ("¿En qué dispositivos funciona Zebra?", "<p>En iPhone y iPad con iOS 17.6 o posterior. Todavía no hay versión para Android.</p>"),
+        ("Empiezo desde cero. ¿Es para mí?", "<p>Sí. 52 lecciones cortas empiezan por el teclado del piano y el pentagrama. Los primeros niveles solo piden nombrar una tecla blanca.</p>"),
+        ("¿Y si ya leo música?", "<p>Los niveles llegan hasta las dos claves mezcladas, armaduras llenas de sostenidos y bemoles, lectura a primera vista a tiempo y oído. Hay más de 600 niveles.</p>"),
+        ("¿Necesito un piano?", "<p>No, Zebra muestra un teclado en la pantalla. Con un piano digital o un teclado MIDI (USB o Bluetooth), respondes con tus teclas de verdad.</p>"),
+        ("¿Para qué edad es?", "<p>Para cualquier edad, niños y adultos. Zebra no tiene anuncios ni compras, así que es segura para los más pequeños.</p>"),
+        ("¿Cuánto tiempo al día?", "<p>Cinco minutos bastan. Una partida dura alrededor de un minuto; cinco partidas ganadas cumplen el objetivo del día.</p>"),
+        ("¿Do re mi o C D E?", "<p>Las dos. Elige la notación en los ajustes de Zebra.</p>"),
+        ("¿En qué idiomas?", "<p>Español, inglés, francés, alemán e italiano.</p>"),
+        ("¿Zebra funciona sin internet?", "<p>Sí, todo funciona sin conexión.</p>"),
+        ("¿Sirve Zebra para un profesor?", "<p>Sí: los alumnos repasan entre clases, y el reto diario, el mismo para todos, se comparte con un enlace para comparar puntuaciones.</p>"),
+        ("¿Qué datos recoge Zebra?", "<p>Ningún dato personal. Si lo permites en los ajustes de tu dispositivo, Apple comparte estadísticas anónimas y agregadas.</p>"),
+        ("¿Cómo contacto con Zebra?", "<p>Por correo en <a href=\"mailto:zebra.music@outlook.fr\">zebra.music@outlook.fr</a>.</p>"),
+    ],
+}
+
+C["pages"] = P

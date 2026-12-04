@@ -1,0 +1,6 @@
+# zebra-musicapp.com : tout est public, y compris pour les moteurs et les IA.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+
+Sitemap: https://zebra-musicapp.com/sitemap.xml
