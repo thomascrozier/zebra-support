@@ -27,97 +27,121 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Zebra", "alternateName": "Zebra Music", "url": "https://zebra-musicapp.com/", "description": "Zebra est une application gratuite pour iPhone et iPad qui apprend le solfège : lire les notes en clé de sol et en clé de fa, le rythme, l'oreille musicale, les intervalles, les gammes, les accords et les armures, en 10 jeux et 52 leçons. Sans pub, sans abonnement, sans compte.", "operatingSystem": "iOS 17.6+", "applicationCategory": "EducationalApplication", "applicationSubCategory": "Music education", "softwareVersion": "1.24", "dateModified": "2026-12-04", "inLanguage": ["en", "fr", "de", "es", "it"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "downloadUrl": "https://apps.apple.com/app/id6756319231", "installUrl": "https://apps.apple.com/app/id6756319231", "image": "https://zebra-musicapp.com/assets/app-icon.png", "screenshot": "https://zebra-musicapp.com/assets/screens/fr/03_jeux.jpg", "publisher": {"@type": "Organization", "name": "Zebra Music", "url": "https://zebra-musicapp.com/", "email": "zebra.music@outlook.fr"}, "mainEntityOfPage": "https://zebra-musicapp.com/fr/rythme/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Combien de temps dure une noire ?", "acceptedAnswer": {"@type": "Answer", "text": "Un temps, dans les mesures les plus courantes (2/4, 3/4, 4/4). Sa durée en secondes dépend du tempo : à 60 battements par minute, une noire dure une seconde."}}, {"@type": "Question", "name": "Qu'est-ce qu'une dictée rythmique ?", "acceptedAnswer": {"@type": "Answer", "text": "On écoute un rythme et on l'écrit ou on le rejoue. Zebra la propose dans le jeu Le rythme à l'oreille."}}]}</script>
 <style>
-:root{--orange:#FF5E00;--amber:#FFA600;--bg:#14100d;--bg-2:#1c1713;--card:#221c17;--card-2:#2a221c;--line:rgba(255,166,0,.14);--text:#f4ede6;--muted:#b6a99b;--grad:linear-gradient(135deg,var(--amber),var(--orange));--radius:20px}
+:root{--accent:#E85400;--accent-2:#FF7A1A;--amber:#FFA600;--bg:#FFFBF6;--bg-2:#FFF3E6;--card:#FFFFFF;--line:#EEDFCF;--text:#2A1E14;--muted:#6B5A4A;--link:#B8420A;--grad:linear-gradient(135deg,var(--amber),#FF5E00);--radius:16px}
 *{box-sizing:border-box}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:var(--amber);text-decoration:none}a:hover{text-decoration:underline}
-h1,h2,h3{line-height:1.2;margin:0}
-section{padding:44px 16px}section.tight{padding-top:0}
-.wrap{max-width:1080px;margin:0 auto}
-header.nav{position:sticky;top:0;z-index:50;backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);background:rgba(20,16,13,.82);border-bottom:1px solid var(--line)}
-.nav-inner{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:10px 16px;position:relative}
-.brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:700;font-size:18px}
-.brand:hover{text-decoration:none}.brand img{border-radius:9px}
-.nav-cta{margin-left:auto;background:var(--grad);color:#1a1208!important;padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
-.nav-cta:hover{text-decoration:none;filter:brightness(1.05)}
-.menu summary{list-style:none;cursor:pointer;color:var(--muted);font-weight:600;font-size:15px;padding:8px 12px;border:1px solid var(--line);border-radius:999px}
-.menu summary::-webkit-details-marker{display:none}
-.menu[open] summary{color:var(--text)}
-.menu-panel{position:absolute;top:100%;right:16px;left:16px;max-width:640px;margin:6px 0 0 auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
-.menu-panel>nav:first-child{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:2px}
-.menu-panel>nav:first-child a{color:var(--text);padding:8px 10px;border-radius:10px;font-size:15px}
-.menu-panel>nav:first-child a:hover,.menu-panel>nav:first-child a[aria-current]{background:var(--card-2);text-decoration:none}
-.langs-label{color:var(--muted);font-size:13px;margin:12px 0 0 10px}
-.lang-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.lang-row a{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--muted)}
-.lang-row a[aria-current]{color:var(--text);border-color:rgba(255,166,0,.5)}
-.hero{padding-top:44px}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
-.crumbs{color:var(--muted);font-size:14px;margin:0 0 10px}
-.hero h1{font-size:44px;font-weight:800;letter-spacing:-1px;margin-bottom:16px}
-.lead{font-size:19px;color:var(--text);opacity:.92;margin:0 0 26px}
-.updated{color:var(--muted);font-size:13px;margin:14px 0 0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--link)}a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.2;margin:0;color:var(--text)}
+section{padding:36px 16px}
+.wrap{max-width:1040px;margin:0 auto}
+/* En-tête : une ligne marque / langue / bouton, puis le menu, toujours visible */
+.site-head{position:sticky;top:0;z-index:50;background:rgba(255,251,246,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.head-row{max-width:1040px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:10px 16px 6px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:800;font-size:18px;text-decoration:none;margin-right:auto}
+.brand:hover{color:var(--text)}.brand img{border-radius:9px}
+.lang-menu{position:relative;z-index:60}
+.lang-menu summary{list-style:none;display:flex;align-items:center;gap:6px;cursor:pointer;color:var(--text);font-size:15px;font-weight:600;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.lang-menu summary::-webkit-details-marker{display:none}
+.lang-menu summary:hover{border-color:var(--accent)}
+.lang-menu .chev{opacity:.6}
+.lang-list{position:absolute;z-index:61;right:0;top:calc(100% + 6px);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;min-width:170px;box-shadow:0 12px 30px rgba(60,30,0,.12);display:flex;flex-direction:column}
+.lang-list a{padding:8px 12px;border-radius:8px;color:var(--text);text-decoration:none;font-size:15px}
+.lang-list a:hover{background:var(--bg-2)}
+.lang-list a[aria-current]{font-weight:700;color:var(--accent)}
+.head-cta{background:var(--accent);color:#fff;padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
+.head-cta:hover{background:#C94800;color:#fff}
+.topnav{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.topnav::-webkit-scrollbar{display:none}
+.topnav-inner{max-width:1040px;margin:0 auto;display:flex;gap:4px;padding:2px 12px 8px;white-space:nowrap}
+.topnav a{color:var(--muted);text-decoration:none;font-size:15px;font-weight:600;padding:6px 10px;border-radius:8px}
+.topnav a:hover{color:var(--text);background:var(--bg-2)}
+.topnav a[aria-current]{color:var(--accent);background:var(--bg-2)}
+/* Haut de page */
+.hero{padding-top:32px}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:36px;align-items:center}
+.crumbs{color:var(--muted);font-size:14px;margin:0 0 8px}
+.crumbs a{color:var(--muted)}
+.hero h1{font-size:40px;font-weight:800;letter-spacing:-.6px;margin-bottom:14px}
+.lead{font-size:19px;margin:0 0 22px}
+.updated{color:var(--muted);font-size:13px;margin:12px 0 0}
 .shot{margin:0;text-align:center}
-.shot img{width:100%;max-width:300px;height:auto;border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.55);border:1px solid var(--line)}
-.appstore{display:inline-flex;align-items:center;gap:12px;background:#000;color:#fff!important;padding:12px 20px 12px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.18)}
-.appstore:hover{text-decoration:none;filter:brightness(1.15)}
-.appstore svg{width:26px;height:26px;fill:#fff}
+.shot img{width:100%;max-width:260px;height:auto;border-radius:22px;box-shadow:0 14px 34px rgba(60,30,0,.18)}
+.appstore{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff!important;padding:10px 18px 10px 14px;border-radius:12px;text-decoration:none}
+.appstore:hover{background:#222}
+.appstore svg{width:24px;height:24px;fill:#fff}
 .appstore .small{font-size:11px;line-height:1;opacity:.85;display:block;margin-bottom:3px}
-.appstore .big{font-size:20px;font-weight:600;line-height:1}
-.pill-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-.price-pill{font-size:14px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-align:center}
-.stat .num{font-size:30px;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.stat .lbl{font-size:13px;color:var(--muted)}
-.prose{max-width:820px}
-.prose h2,.sec-title{font-size:28px;font-weight:800;letter-spacing:-.4px;margin-bottom:14px}
-.prose h3{font-size:19px;margin:22px 0 8px}
-.prose p,.prose li{color:#e6ddd4;font-size:17px}
+.appstore .big{font-size:19px;font-weight:600;line-height:1}
+.pill-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.price-pill{font-size:14px;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-align:center}
+.stat .num{font-size:28px;font-weight:800;color:var(--accent)}
+.stat .lbl{font-size:14px;color:var(--muted)}
+/* Texte et leçons */
+.prose{max-width:800px}
+.prose h2,.sec-title{font-size:26px;font-weight:800;letter-spacing:-.3px;margin-bottom:12px}
+.prose h3{font-size:19px;margin:20px 0 8px}
+.prose p,.prose li{font-size:17px}
 .prose ul,.prose ol{padding-left:22px}
-.prose table{width:100%;border-collapse:collapse;margin:14px 0;font-size:16px;display:block;overflow-x:auto}
-.prose th,.prose td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-.prose th{background:var(--card);color:var(--text)}
-.split{display:grid;grid-template-columns:1fr 260px;gap:36px;align-items:start}
-.note{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:12px;padding:14px 16px;margin:16px 0}
-.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.topic{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;color:var(--text)}
-.topic:hover{text-decoration:none;background:var(--card-2);border-color:rgba(255,166,0,.4)}
-.topic h3{font-size:18px;margin-bottom:6px;color:var(--amber)}
+.prose li{margin-bottom:4px}
+.prose table{width:100%;border-collapse:collapse;margin:14px 0;font-size:16px;background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+.prose th,.prose td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.prose th{background:var(--bg-2);font-weight:700}
+.prose tr:last-child td{border-bottom:0}
+.lesson{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-top:4px}
+.lesson-fig{margin:16px 0;padding:12px 8px;background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow-x:auto;text-align:center}
+.lesson-fig .row{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;align-items:flex-end}
+.lesson-fig svg{max-width:100%;height:auto}
+.lesson-fig figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+.remember{background:#FFF1E4;border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;margin:16px 0}
+.remember strong:first-child{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:2px}
+.note{background:#FFF1E4;border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;margin:16px 0}
+.rcards{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:16px 0}
+.rcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.rcard svg{width:100%;max-width:120px;height:auto}
+.rcard strong{font-size:15px}.rcard span{font-size:14px;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 240px;gap:32px;align-items:start}
+.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.topic{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;color:var(--text);text-decoration:none}
+.topic:hover{border-color:var(--accent);color:var(--text)}
+.topic h3{font-size:17px;margin-bottom:4px;color:var(--accent)}
 .topic p{color:var(--muted);font-size:15px;margin:0}
-.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:8px}
 .faq summary{cursor:pointer;font-weight:700;font-size:17px}
-.faq details>div{color:#e6ddd4;margin-top:8px}
-.faq details>div p{margin:0 0 8px}
-.facts{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(2,1fr);gap:8px 24px}
-.facts li{border-bottom:1px solid var(--line);padding:6px 0;font-size:16px!important}
-.facts strong{color:var(--amber);margin-right:6px}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;margin-bottom:18px}
-.panel h2{font-size:22px;margin-bottom:12px}.panel p{color:var(--muted);margin:0 0 10px}
-.contact-btn{display:inline-block;background:var(--grad);color:#1a1208;font-weight:700;padding:11px 22px;border-radius:999px}
-.final{text-align:center;background:var(--grad);border-radius:28px;padding:48px 24px;color:#1a1208;margin:0 auto;max-width:1080px}
-.final h2{font-size:30px;font-weight:800;margin-bottom:10px}
-.final p{font-size:18px;opacity:.85;margin:0 auto 24px;max-width:520px}
-.final .appstore{background:#1a1208}
-footer.site{border-top:1px solid var(--line);padding:32px 16px;color:var(--muted);font-size:14px}
-.foot-inner{max-width:1080px;margin:0 auto}
-.foot-inner a{color:var(--muted)}
-.foot-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:18px}
+.faq details>div{margin-top:6px}
+.faq details>div p{margin:0 0 6px}
+.facts{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(2,1fr);gap:0 24px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:8px 18px!important}
+.facts li{border-bottom:1px solid var(--line);padding:8px 0;font-size:16px!important;margin:0}
+.facts strong{margin-right:6px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:16px}
+.panel h2{font-size:22px;margin-bottom:10px}.panel p{color:var(--muted);margin:0 0 10px}
+.contact-btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:10px 20px;border-radius:999px;text-decoration:none}
+.contact-btn:hover{color:#fff;background:#C94800}
+.final{text-align:center;background:var(--bg-2);border:1px solid var(--line);border-radius:20px;padding:36px 20px;margin:0 auto;max-width:1040px}
+.final h2{font-size:26px;font-weight:800;margin-bottom:8px}
+.final p{font-size:17px;color:var(--muted);margin:0 auto 20px;max-width:520px}
+footer.site{border-top:1px solid var(--line);padding:28px 16px;color:var(--muted);font-size:14px;background:var(--bg-2)}
+.foot-inner{max-width:1040px;margin:0 auto}
+.foot-inner a{color:var(--muted);text-decoration:none}.foot-inner a:hover{color:var(--accent)}
+.foot-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:14px}
+.foot-cols strong{color:var(--text)}
 .foot-cols a{display:block;padding:2px 0}
-@media (max-width:860px){.hero-grid,.split{grid-template-columns:1fr;gap:24px}.hero h1{font-size:34px}.lead{font-size:18px}.topics{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.shot img{max-width:240px}.foot-cols{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.topics,.facts{grid-template-columns:1fr}.prose h2,.sec-title{font-size:24px}.brand span{display:none}}
+@media (max-width:860px){.hero-grid,.split{grid-template-columns:1fr;gap:20px}.hero h1{font-size:31px}.lead{font-size:18px}.topics{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.shot img{max-width:210px}.foot-cols{grid-template-columns:1fr 1fr}.rcards{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:900px){.topnav{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}.topnav-inner{padding-right:40px}}
+@media (max-width:560px){.prose th,.prose td{padding:8px;font-size:15px;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}.topics,.facts{grid-template-columns:1fr}.prose h2,.sec-title{font-size:23px}.brand span{display:none}.lesson{padding:16px}.rcards{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
-<header class="nav">
-  <div class="nav-inner">
+<header class="site-head">
+  <div class="head-row">
     <a class="brand" href="/fr/"><img src="/assets/app-icon.png" alt="" width="36" height="36" /><span>Zebra Music</span></a>
-    <a class="nav-cta" href="https://apps.apple.com/fr/app/zebra-read-music-theory/id6756319231">Télécharger</a>
-    <details class="menu"><summary>Menu</summary>
-      <div class="menu-panel"><nav><a href="/fr/lire-les-notes/">Lire les notes</a><a href="/fr/cle-de-fa/">La clé de fa</a><a href="/fr/rythme/" aria-current="page">Le rythme</a><a href="/fr/oreille-musicale/">L&#x27;oreille musicale</a><a href="/fr/gammes-accords-armures/">Gammes, accords et armures</a><a href="/fr/solfege-enfant/">Solfège pour enfants</a><a href="/fr/clavier-midi/">Jouer sur ton piano (MIDI)</a><a href="/fr/faq/">Questions fréquentes</a></nav>
-      <p class="langs-label">Langues</p><nav class="lang-row"><a href="/rhythm/" hreflang="en" lang="en">English</a><a href="/fr/rythme/" hreflang="fr" lang="fr" aria-current="true">Français</a><a href="/de/rhythmus/" hreflang="de" lang="de">Deutsch</a><a href="/es/ritmo/" hreflang="es" lang="es">Español</a><a href="/it/ritmo/" hreflang="it" lang="it">Italiano</a></nav></div>
+    <details class="lang-menu"><summary aria-label="Langues"><svg class="globe" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.8 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.8-3.9-9.5S9.4 5.2 12 2.5z"/></svg><span>Français</span><svg class="chev" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <nav class="lang-list"><a href="/rhythm/" hreflang="en" lang="en">English</a><a href="/fr/rythme/" hreflang="fr" lang="fr" aria-current="true">Français</a><a href="/de/rhythmus/" hreflang="de" lang="de">Deutsch</a><a href="/es/ritmo/" hreflang="es" lang="es">Español</a><a href="/it/ritmo/" hreflang="it" lang="it">Italiano</a></nav>
     </details>
+    <a class="head-cta" href="https://apps.apple.com/fr/app/zebra-read-music-theory/id6756319231">Télécharger</a>
   </div>
+  <nav class="topnav" aria-label="Menu"><div class="topnav-inner"><a href="/fr/">Accueil</a><a href="/fr/lire-les-notes/">Lire les notes</a><a href="/fr/cle-de-fa/">Clé de fa</a><a href="/fr/rythme/" aria-current="page">Rythme</a><a href="/fr/oreille-musicale/">Oreille</a><a href="/fr/gammes-accords-armures/">Gammes et accords</a><a href="/fr/solfege-enfant/">Enfants</a><a href="/fr/clavier-midi/">Piano (MIDI)</a><a href="/fr/faq/">FAQ</a></div></nav>
 </header>
 <main>
 <section class="hero"><div class="wrap hero-grid"><div>
@@ -127,16 +151,12 @@ footer.site{border-top:1px solid var(--line);padding:32px 16px;color:var(--muted
 <div class="pill-row"><a class="appstore" href="https://apps.apple.com/fr/app/zebra-read-music-theory/id6756319231"><svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><span class="small">Télécharger dans l&#x27;</span><span class="big">App Store</span></span></a><span class="price-pill">Gratuit · Sans pub · iPhone et iPad</span></div>
 <p class="updated">Mis à jour le 4 décembre 2026 · Zebra 1.24</p>
 </div><figure class="shot"><img src="/assets/screens/fr/07_rythme.jpg" width="540" height="1174" loading="lazy" alt="Le jeu du rythme dans Zebra" /></figure></div></section>
-<section><div class="wrap prose"><h2>La valeur des notes et des silences</h2>
-<table><tr><th>Figure</th><th>Durée (en noires)</th><th>Silence de même durée</th></tr>
-<tr><td>Ronde</td><td>4 temps</td><td>Pause</td></tr>
-<tr><td>Blanche</td><td>2 temps</td><td>Demi-pause</td></tr>
-<tr><td>Noire</td><td>1 temps</td><td>Soupir</td></tr>
-<tr><td>Croche</td><td>½ temps</td><td>Demi-soupir</td></tr>
-<tr><td>Double croche</td><td>¼ de temps</td><td>Quart de soupir</td></tr></table>
+<section><div class="wrap prose lesson"><h2>La valeur des notes et des silences</h2>
+<div class="rcards"><div class="rcard"><svg viewBox="0 0 120 80" width="120" height="80" aria-hidden="true"><line x1="6" y1="56" x2="114" y2="56" stroke="#d9c7b5" stroke-width="1"/><path d="M235 136C90 136 0 75 0 1C0 -72 62 -137 224 -137C402 -137 459 -75 459 1C459 78 336 136 235 136ZM121 68C133 105 173 111 207 111C281 111 341 31 341 -35C341 -42 340 -49 339 -55C334 -82 318 -101 291 -108C280 -111 269 -112 258 -112C248 -112 239 -111 229 -108C211 -102 193 -92 178 -79C170 -72 162 -64 155 -55C134 -30 117 7 117 41C117 50 118 59 121 68Z" transform="translate(22.0 56.0) scale(0.0560 -0.0560)" fill="#2A1E14"/><path d="M282 -109V-17C282 -2 270 9 256 9H26C11 9 0 -2 0 -17V-109C0 -123 11 -135 26 -135H256C270 -135 282 -123 282 -109Z" transform="translate(84.0 56.0) scale(0.0560 -0.0560)" fill="#2A1E14"/></svg><strong>Ronde</strong><span>4 temps</span><span class="rest">pause</span></div><div class="rcard"><svg viewBox="0 0 120 80" width="120" height="80" aria-hidden="true"><line x1="6" y1="56" x2="114" y2="56" stroke="#d9c7b5" stroke-width="1"/><path d="M112 -145C302 -145 341 9 341 48V875H311V118C291 135 262 145 227 145C54 145 0 11 0 -49C0 -110 49 -145 112 -145ZM139 52C196 85 232 97 256 97C278 97 290 87 298 73C302 66 305 59 305 51C305 28 281 0 200 -53C148 -88 112 -100 87 -100C63 -100 49 -88 41 -74C37 -67 34 -59 34 -51C34 -26 59 6 139 52Z" transform="translate(22.0 56.0) scale(0.0560 -0.0560)" fill="#2A1E14"/><path d="M282 24V116C282 131 270 142 256 142H26C11 142 0 131 0 116V24C0 10 11 -2 26 -2H256C270 -2 282 10 282 24Z" transform="translate(84.0 56.0) scale(0.0560 -0.0560)" fill="#2A1E14"/></svg><strong>Blanche</strong><span>2 temps</span><span class="rest">demi-pause</span></div><div class="rcard"><svg viewBox="0 0 120 80" width="120" height="80" aria-hidden="true"><line x1="6" y1="56" x2="114" y2="56" stroke="#d9c7b5" stroke-width="1"/><path d="M302 115C283 132 255 141 222 141C99 141 0 50 0 -47C0 -106 48 -141 109 -141C209 -141 332 -48 332 47V875H302Z" transform="translate(22.0 56.0) scale(0.0560 -0.0560)" fill="#2A1E14"/><path d="M78 -38C94 -58 108 -77 121 -98C123 -102 127 -110 127 -112C127 -113 127 -115 126 -116C124 -120 120 -121 115 -121C111 -121 103 -119 99 -118C94 -118 88 -115 83 -115C40 -115 1 -158 1 -211C1 -261 44 -310 117 -366C125 -372 135 -375 143 -375C150 -375 157 -373 158 -369C159 -366 160 -364 160 -362C160 -353 152 -345 144 -338C131 -338 120 -311 118 -302C115 -294 114 -285 114 -276C114 -245 129 -210 161 -204C166 -203 171 -203 177 -203C206 -203 239 -214 255 -220C256 -220 257 -221 258 -221C261 -222 263 -222 265 -222C268 -222 270 -221 270 -218C270 -206 244 -173 233 -161C195 -115 164 -78 164 -22C164 -18 165 -13 165 -9C169 49 205 97 231 138C234 143 235 148 235 153C235 163 231 172 231 172C231 172 83 348 66 365C61 370 54 373 48 373C38 373 28 366 28 352C28 347 29 342 32 336C36 325 93 274 93 202C93 165 78 122 33 75C23 65 19 54 19 46C19 32 29 22 29 22Z" transform="translate(84.0 42.0) scale(0.0560 -0.0560)" fill="#2A1E14"/></svg><strong>Noire</strong><span>1 temps</span><span class="rest">soupir</span></div><div class="rcard"><svg viewBox="0 0 120 80" width="120" height="80" aria-hidden="true"><line x1="6" y1="56" x2="114" y2="56" stroke="#d9c7b5" stroke-width="1"/><path d="M451 594C400 673 358 755 342 851C339 867 331 873 312 873C307 873 303 871 302 864V118C283 135 255 144 222 144C99 144 0 53 0 -44C0 -103 48 -138 109 -138C209 -138 332 -45 332 50V611C394 573 468 463 499 390C514 356 523 299 523 240C523 195 516 148 499 103C497 97 496 92 496 88C496 72 506 63 512 59L514 58C523 57 535 61 540 78C540 78 566 173 566 251C566 376 514 494 451 594Z" transform="translate(22.0 56.0) scale(0.0560 -0.0560)" fill="#2A1E14"/><path d="M134 107C134 144 104 174 67 174C30 174 0 144 0 107C0 86 12 68 27 56C36 50 45 45 55 43C63 41 72 39 81 39C95 39 109 42 120 46C134 50 143 54 156 61C158 62 160 62 161 62C165 62 166 58 166 53C166 50 166 46 165 42C162 27 90 -172 72 -238C72 -250 95 -251 101 -251C112 -251 126 -249 136 -241C139 -239 237 112 237 112C241 130 246 146 247 151C247 161 237 166 235 167C233 167 230 167 224 163C217 157 167 97 134 97Z" transform="translate(84.0 42.0) scale(0.0560 -0.0560)" fill="#2A1E14"/></svg><strong>Croche</strong><span>½ temps</span><span class="rest">demi-soupir</span></div><div class="rcard"><svg viewBox="0 0 120 80" width="120" height="80" aria-hidden="true"><line x1="6" y1="56" x2="114" y2="56" stroke="#d9c7b5" stroke-width="1"/><path d="M552 327C552 330 551 332 551 336C551 338 551 340 552 343C555 349 577 409 577 470C577 483 576 494 574 506C564 574 538 602 466 680C412 738 356 754 339 860C337 871 325 873 319 873C313 873 302 872 302 872V118C283 135 255 144 222 144C99 144 0 53 0 -44C0 -103 48 -138 109 -138C209 -138 332 -45 332 50V474C387 470 449 453 509 331C532 283 541 234 541 182C541 153 538 123 533 93C532 89 532 87 532 84C532 70 539 62 546 60C549 59 551 58 554 58C561 58 568 62 574 75C578 80 581 137 581 185V207C581 249 570 290 552 327ZM538 440C536 432 536 422 531 414C530 411 523 408 518 408C515 408 513 409 511 412C495 437 478 457 457 481C410 535 364 559 343 641C342 642 342 643 342 644C342 648 348 654 356 654H364C425 654 479 598 512 549C530 523 539 492 539 460C539 453 539 447 538 440Z" transform="translate(22.0 56.0) scale(0.0560 -0.0560)" fill="#2A1E14"/><path d="M208 111C208 149 178 179 140 179C103 179 72 149 72 111C72 91 84 72 100 60C108 54 118 49 128 46C135 44 143 43 152 43C166 43 182 46 194 50C208 54 217 58 230 65C233 66 235 67 237 67C240 67 242 65 242 60C242 57 241 52 239 45C237 37 193 -101 184 -120C176 -139 149 -151 135 -151C136 -147 136 -144 136 -141C136 -103 105 -73 68 -73C30 -73 0 -103 0 -141C0 -161 12 -180 28 -192C36 -198 45 -203 55 -206C63 -208 71 -209 80 -209C94 -209 110 -206 122 -202C136 -198 142 -195 155 -188C157 -188 159 -190 159 -193C159 -194 158 -195 158 -196L63 -479C63 -480 62 -481 62 -482C62 -490 71 -500 93 -500C122 -500 127 -488 131 -477L247 -96C273 -11 292 56 292 56C292 56 317 144 319 157C319 159 320 160 320 161C320 167 312 171 310 172C305 172 302 170 299 168C292 162 242 102 208 101Z" transform="translate(84.0 42.0) scale(0.0560 -0.0560)" fill="#2A1E14"/></svg><strong>Double croche</strong><span>¼ temps</span><span class="rest">quart de soupir</span></div></div>
 <p>Chaque figure vaut la moitié de la précédente. Un <strong>point</strong> après une note ajoute la moitié de sa valeur : une blanche pointée dure 3 temps.</p></div></section>
-<section><div class="wrap prose"><h2>Lire la mesure</h2>
+<section><div class="wrap prose lesson"><h2>Lire la mesure</h2>
 <p>Au début de la partition, deux chiffres donnent la mesure. Celui du haut dit combien il y a de temps par mesure ; celui du bas, quelle figure vaut un temps (4 pour la noire). En 4/4, il y a quatre noires par mesure ; en 3/4, trois, comme dans une valse.</p>
+<figure class="lesson-fig"><div class="row"><svg class="staff" viewBox="0 0 250 96" width="250" height="96" role="img" aria-label="4/4" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><line x1="4" y1="40" x2="246" y2="40" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="52" x2="246" y2="52" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="64" x2="246" y2="64" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="76" x2="246" y2="76" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="88" x2="246" y2="88" stroke="#5B4A3B" stroke-width="1.2"/><path d="M376 415C374 427 376 428 382 434C398 449 419 470 438 491C522 583 572 702 572 815C572 902 548 988 507 1048C492 1070 466 1098 455 1098C441 1098 410 1072 390 1050C316 968 292 843 292 739C292 681 299 616 306 575C308 563 309 561 297 551C233 498 164 437 112 373C43 287 0 194 0 87C0 -87 119 -252 364 -252C387 -252 413 -250 433 -246C444 -244 446 -243 448 -255C460 -322 475 -409 475 -456C475 -604 375 -622 316 -622C262 -622 236 -606 236 -593C236 -586 245 -583 268 -576C299 -567 335 -540 335 -482C335 -427 300 -380 239 -380C172 -380 132 -433 132 -495C132 -560 171 -658 322 -658C389 -658 519 -628 519 -458C519 -401 501 -306 490 -244C488 -232 489 -233 503 -227C604 -187 671 -102 671 11C671 139 577 252 430 252C404 252 404 252 401 270ZM470 943C503 943 530 916 530 861C530 792 497 728 419 650C403 634 379 611 356 591C349 585 345 586 343 599C339 625 337 659 337 691C337 847 409 943 470 943ZM361 262C364 243 364 244 346 238C258 208 201 129 201 44C201 -46 248 -110 316 -133C324 -136 336 -139 343 -139C351 -139 355 -134 355 -128C355 -121 347 -118 340 -115C298 -97 268 -54 268 -8C268 49 307 92 368 109C384 113 386 112 388 101L438 -197C440 -208 439 -208 424 -211C408 -214 388 -216 368 -216C193 -216 80 -119 80 20C80 79 90 158 173 252C233 319 279 356 326 394C336 402 338 401 340 390ZM430 103C428 115 429 118 441 117C522 110 589 42 589 -46C589 -109 551 -160 495 -188C483 -194 481 -194 479 -182Z" transform="translate(10.0 76.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><path d="M362 -74V140C362 148 361 157 350 157C341 157 336 155 330 148L235 33C231 28 226 22 226 10V-74H91C171 -6 331 221 334 232C334 234 335 235 335 237C335 245 328 251 320 251C311 251 270 249 252 249C234 249 189 251 181 251C172 251 158 248 158 232C158 108 60 -31 30 -73L24 -81C24 -82 23 -83 23 -84C21 -88 20 -92 20 -95C20 -105 28 -112 40 -112H226V-175C226 -202 204 -210 186 -210C170 -210 163 -219 163 -229C163 -239 167 -250 182 -250H395C405 -250 415 -243 415 -229C415 -215 403 -209 393 -209C383 -209 362 -203 362 -171V-112H435C445 -112 450 -105 450 -93C450 -81 446 -74 435 -74Z" transform="translate(48.0 52.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><path d="M362 -74V140C362 148 361 157 350 157C341 157 336 155 330 148L235 33C231 28 226 22 226 10V-74H91C171 -6 331 221 334 232C334 234 335 235 335 237C335 245 328 251 320 251C311 251 270 249 252 249C234 249 189 251 181 251C172 251 158 248 158 232C158 108 60 -31 30 -73L24 -81C24 -82 23 -83 23 -84C21 -88 20 -92 20 -95C20 -105 28 -112 40 -112H226V-175C226 -202 204 -210 186 -210C170 -210 163 -219 163 -229C163 -239 167 -250 182 -250H395C405 -250 415 -243 415 -229C415 -215 403 -209 393 -209C383 -209 362 -203 362 -171V-112H435C445 -112 450 -105 450 -93C450 -81 446 -74 435 -74Z" transform="translate(48.0 76.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><path d="M302 115C283 132 255 141 222 141C99 141 0 50 0 -47C0 -106 48 -141 109 -141C209 -141 332 -48 332 47V875H302Z" transform="translate(90.0 76.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><path d="M302 115C283 132 255 141 222 141C99 141 0 50 0 -47C0 -106 48 -141 109 -141C209 -141 332 -48 332 47V875H302Z" transform="translate(130.0 76.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><path d="M302 115C283 132 255 141 222 141C99 141 0 50 0 -47C0 -106 48 -141 109 -141C209 -141 332 -48 332 47V875H302Z" transform="translate(170.0 76.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><path d="M302 115C283 132 255 141 222 141C99 141 0 50 0 -47C0 -106 48 -141 109 -141C209 -141 332 -48 332 47V875H302Z" transform="translate(210.0 76.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><line x1="244" y1="40" x2="244" y2="88" stroke="#5B4A3B" stroke-width="1.6"/></svg><svg class="staff" viewBox="0 0 210 96" width="210" height="96" role="img" aria-label="3/4" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><line x1="4" y1="40" x2="206" y2="40" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="52" x2="206" y2="52" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="64" x2="206" y2="64" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="76" x2="206" y2="76" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="88" x2="206" y2="88" stroke="#5B4A3B" stroke-width="1.2"/><path d="M376 415C374 427 376 428 382 434C398 449 419 470 438 491C522 583 572 702 572 815C572 902 548 988 507 1048C492 1070 466 1098 455 1098C441 1098 410 1072 390 1050C316 968 292 843 292 739C292 681 299 616 306 575C308 563 309 561 297 551C233 498 164 437 112 373C43 287 0 194 0 87C0 -87 119 -252 364 -252C387 -252 413 -250 433 -246C444 -244 446 -243 448 -255C460 -322 475 -409 475 -456C475 -604 375 -622 316 -622C262 -622 236 -606 236 -593C236 -586 245 -583 268 -576C299 -567 335 -540 335 -482C335 -427 300 -380 239 -380C172 -380 132 -433 132 -495C132 -560 171 -658 322 -658C389 -658 519 -628 519 -458C519 -401 501 -306 490 -244C488 -232 489 -233 503 -227C604 -187 671 -102 671 11C671 139 577 252 430 252C404 252 404 252 401 270ZM470 943C503 943 530 916 530 861C530 792 497 728 419 650C403 634 379 611 356 591C349 585 345 586 343 599C339 625 337 659 337 691C337 847 409 943 470 943ZM361 262C364 243 364 244 346 238C258 208 201 129 201 44C201 -46 248 -110 316 -133C324 -136 336 -139 343 -139C351 -139 355 -134 355 -128C355 -121 347 -118 340 -115C298 -97 268 -54 268 -8C268 49 307 92 368 109C384 113 386 112 388 101L438 -197C440 -208 439 -208 424 -211C408 -214 388 -216 368 -216C193 -216 80 -119 80 20C80 79 90 158 173 252C233 319 279 356 326 394C336 402 338 401 340 390ZM430 103C428 115 429 118 441 117C522 110 589 42 589 -46C589 -109 551 -160 495 -188C483 -194 481 -194 479 -182Z" transform="translate(10.0 76.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><path d="M213 248C208 248 203 249 198 249C112 249 26 192 26 139C26 106 45 62 107 58H112C156 58 178 90 178 123V131C175 168 150 170 145 172C140 174 125 172 125 186V190C127 207 158 215 167 215C252 215 260 162 260 138V131C260 57 201 28 138 25C128 24 114 19 114 8C114 -4 131 -4 139 -4C254 -4 263 -82 263 -95C263 -201 209 -213 187 -213C183 -213 179 -212 178 -212C170 -211 151 -211 150 -196V-191C150 -169 172 -154 173 -125C173 -115 172 -104 168 -94C157 -69 128 -53 101 -53C97 -53 94 -53 90 -54C73 -57 54 -67 42 -80C25 -95 20 -119 20 -141C22 -219 93 -249 191 -251H200C299 -251 401 -200 401 -112V-105C400 -91 398 -77 392 -64C388 -54 381 -44 373 -35C367 -27 359 -20 349 -14L328 -2L295 7C290 8 287 8 285 12C284 14 284 15 284 17C284 21 285 25 288 26C299 29 310 30 319 35C334 42 347 49 358 62C374 80 380 103 380 126C380 218 255 245 213 248Z" transform="translate(48.0 52.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><path d="M362 -74V140C362 148 361 157 350 157C341 157 336 155 330 148L235 33C231 28 226 22 226 10V-74H91C171 -6 331 221 334 232C334 234 335 235 335 237C335 245 328 251 320 251C311 251 270 249 252 249C234 249 189 251 181 251C172 251 158 248 158 232C158 108 60 -31 30 -73L24 -81C24 -82 23 -83 23 -84C21 -88 20 -92 20 -95C20 -105 28 -112 40 -112H226V-175C226 -202 204 -210 186 -210C170 -210 163 -219 163 -229C163 -239 167 -250 182 -250H395C405 -250 415 -243 415 -229C415 -215 403 -209 393 -209C383 -209 362 -203 362 -171V-112H435C445 -112 450 -105 450 -93C450 -81 446 -74 435 -74Z" transform="translate(48.0 76.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><path d="M302 115C283 132 255 141 222 141C99 141 0 50 0 -47C0 -106 48 -141 109 -141C209 -141 332 -48 332 47V875H302Z" transform="translate(90.0 76.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><path d="M302 115C283 132 255 141 222 141C99 141 0 50 0 -47C0 -106 48 -141 109 -141C209 -141 332 -48 332 47V875H302Z" transform="translate(130.0 76.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><path d="M302 115C283 132 255 141 222 141C99 141 0 50 0 -47C0 -106 48 -141 109 -141C209 -141 332 -48 332 47V875H302Z" transform="translate(170.0 76.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><line x1="204" y1="40" x2="204" y2="88" stroke="#5B4A3B" stroke-width="1.6"/></svg></div></figure>
 <p class="note">Compte à voix haute (« 1, 2, 3, 4 ») en tapant : c'est la base de tous les cours de rythme.</p></div></section>
 <section><div class="wrap prose"><h2>Comment Zebra t'y entraîne</h2>
 <ul>
@@ -149,5 +169,6 @@ footer.site{border-top:1px solid var(--line);padding:32px 16px;color:var(--muted
 <section><div class="final"><h2>Une partie dure une minute</h2><p>Télécharge Zebra et fais ta première partie : tu verras vite où tu en es.</p><a class="appstore" href="https://apps.apple.com/fr/app/zebra-read-music-theory/id6756319231"><svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><span class="small">Télécharger dans l&#x27;</span><span class="big">App Store</span></span></a></div></section>
 </main>
 <footer class="site"><div class="foot-inner"><div class="foot-cols"><div><strong>Zebra Music</strong><a href="/fr/lire-les-notes/">Lire les notes</a><a href="/fr/cle-de-fa/">La clé de fa</a><a href="/fr/rythme/">Le rythme</a><a href="/fr/oreille-musicale/">L&#x27;oreille musicale</a><a href="/fr/gammes-accords-armures/">Gammes, accords et armures</a><a href="/fr/solfege-enfant/">Solfège pour enfants</a><a href="/fr/clavier-midi/">Jouer sur ton piano (MIDI)</a><a href="/fr/faq/">Questions fréquentes</a></div><div><strong>Langues</strong><a href="/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a></div><div><strong>Aide</strong><a href="/fr/#support">Support</a><a href="/fr/#privacy">Confidentialité</a><a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></div></div><p>© 2026 Zebra Music. Apple, le logo Apple, iPhone et iPad sont des marques d&#x27;Apple Inc. App Store est une marque de service d&#x27;Apple Inc.</p></div></footer>
+<script>document.addEventListener("click",function(e){document.querySelectorAll("details.lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.open=false;});});</script>
 </body>
 </html>

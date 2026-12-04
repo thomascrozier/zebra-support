@@ -7,6 +7,7 @@ C["app_description"] = ("Zebra est une application gratuite pour iPhone et iPad 
 
 C["ui"] = {
     "lang_name": "Français",
+    "nav": {'home': 'Accueil', 'read': 'Lire les notes', 'bass': 'Clé de fa', 'rhythm': 'Rythme', 'ear': 'Oreille', 'theory': 'Gammes et accords', 'kids': 'Enfants', 'midi': 'Piano (MIDI)', 'faq': 'FAQ'},
     "menu": "Menu",
     "cta": "Télécharger",
     "badge_small": "Télécharger dans l'",
@@ -30,7 +31,7 @@ C["ui"] = {
         ("Progression :", "synchronisée par iCloud"),
         ("Données personnelles :", "aucune collecte"),
     ],
-    "stats": [("10", "jeux"), ("52", "leçons"), ("600+", "niveaux"), ("0 €", "pour toujours")],
+    "stats": [("10", "jeux"), ("52", "leçons"), ("600+", "niveaux"), ("0 €", "gratuit")],
     "final_title": "Une partie dure une minute",
     "final_text": "Télécharge Zebra et fais ta première partie : tu verras vite où tu en es.",
     "help": "Aide",
@@ -58,7 +59,7 @@ P["home"] = {
     "card": "",
     "title": "Zebra : apprendre le solfège et à lire les notes, appli gratuite pour iPhone et iPad",
     "description": "Zebra est une appli gratuite, sans pub ni abonnement, pour apprendre à lire les notes en clé de sol et en clé de fa, le rythme, l'oreille et la théorie musicale. 10 jeux, 52 leçons, iPhone et iPad.",
-    "h1": "Apprendre le solfège et à lire les notes, en jouant",
+    "h1": "Apprendre le solfège et à lire les notes en jouant",
     "lead": "Zebra est une application <strong>gratuite</strong> pour iPhone et iPad qui t'apprend à lire les notes, le rythme et la théorie musicale, cinq minutes par jour. Elle propose 10 jeux, 52 leçons et plus de 600 niveaux, en clé de sol et en clé de fa, sur l'écran ou sur ton vrai piano. Pas de pub, pas d'abonnement, pas de compte.",
     "shot": "03_jeux",
     "shot_alt": "Les jeux de Zebra sur iPhone",
@@ -114,9 +115,8 @@ P["read"] = {
         ("La portée et la clé de sol", """
 <p>La musique s'écrit sur une <strong>portée</strong> de cinq lignes. Les notes se posent sur les lignes ou dans les interlignes. Plus une note est haute sur la portée, plus elle est aiguë.</p>
 <p>La <strong>clé</strong>, au début de la portée, donne le nom d'une ligne. La clé de sol s'enroule autour de la 2<sup>e</sup> ligne en partant du bas : cette ligne, c'est le <strong>sol</strong>. Toutes les autres notes se lisent à partir de lui.</p>
-<table><tr><th>En clé de sol</th><th>De bas en haut</th></tr>
-<tr><td>Sur les lignes</td><td>mi, sol, si, ré, fa</td></tr>
-<tr><td>Dans les interlignes</td><td>fa, la, do, mi</td></tr></table>
+[[fig:treble_lines]]
+<p class="remember"><strong>À retenir</strong>Sur les lignes : mi, sol, si, ré, fa. Dans les interlignes : fa, la, do, mi.</p>
 <p>Le <strong>do du milieu du piano</strong> s'écrit juste sous la portée, sur une petite ligne supplémentaire.</p>"""),
         ("Lire vite : la méthode des repères", """
 <p>Personne ne lit en comptant les lignes. Les bons lecteurs retiennent quelques <strong>notes repères</strong> et lisent les autres par rapport à elles :</p>
@@ -125,6 +125,7 @@ P["read"] = {
 <li>le <strong>do du milieu</strong>, sous la portée ;</li>
 <li>le <strong>fa</strong> du haut, sur la 5<sup>e</sup> ligne.</li>
 </ul>
+[[fig:treble_landmarks]]
 <p>Ensuite, tout se joue en pas : d'une ligne à l'interligne voisin, on monte d'une note ; d'une ligne à la ligne suivante, on monte de deux (une tierce).</p>
 <p class="note">Cinq minutes par jour valent mieux qu'une heure le dimanche. La lecture devient un réflexe à force de petites séances.</p>"""),
         ("Comment Zebra t'y entraîne", """
@@ -157,12 +158,13 @@ P["bass"] = {
     "sections": [
         ("Les notes de la clé de fa", """
 <p>La clé de fa sert aux sons graves : la main gauche au piano, le violoncelle, la contrebasse, le basson, le trombone, la basse. Ses deux points encadrent la 4<sup>e</sup> ligne en partant du bas : c'est le fa juste sous le do du milieu du piano.</p>
-<table><tr><th>En clé de fa</th><th>De bas en haut</th></tr>
-<tr><td>Sur les lignes</td><td>sol, si, ré, fa, la</td></tr>
-<tr><td>Dans les interlignes</td><td>la, do, mi, sol</td></tr></table>
-<p>Le <strong>do du milieu</strong> s'écrit juste au-dessus de la portée, sur une ligne supplémentaire. C'est le même do que celui qui s'écrit sous la portée en clé de sol.</p>"""),
+[[fig:bass_lines]]
+<p class="remember"><strong>À retenir</strong>Sur les lignes : sol, si, ré, fa, la. Dans les interlignes : la, do, mi, sol.</p>
+<p>Le <strong>do du milieu</strong> s'écrit juste au-dessus de la portée, sur une ligne supplémentaire. C'est le même do que celui qui s'écrit sous la portée en clé de sol.</p>[[fig:middle_c]]
+"""),
         ("L'astuce pour passer de la clé de sol à la clé de fa", """
 <p>À position égale sur la portée, une note en clé de fa porte le nom <strong>deux notes plus haut</strong> qu'en clé de sol. La 1<sup>re</sup> ligne est un mi en clé de sol, un sol en clé de fa. Le 1<sup>er</sup> interligne est un fa en clé de sol, un la en clé de fa.</p>
+[[fig:bass_vs_treble]]
 <p>L'astuce aide au début. Ensuite, le mieux est de lire la clé de fa avec ses propres repères : le <strong>fa</strong> de la clé, le <strong>do du milieu</strong> au-dessus de la portée, et le <strong>sol</strong> de la 1<sup>re</sup> ligne.</p>"""),
         ("Comment Zebra t'y entraîne", """
 <p>Dans le jeu <strong>Lire les notes</strong>, la clé de fa arrive après la clé de sol. Tu nommes la note, tu la retrouves sur le clavier, puis tu lis les deux clés mélangées, comme sur une partition de piano. Les altérations et les armures viennent ensuite.</p>
@@ -186,15 +188,11 @@ P["rhythm"] = {
     "shot_alt": "Le jeu du rythme dans Zebra",
     "sections": [
         ("La valeur des notes et des silences", """
-<table><tr><th>Figure</th><th>Durée (en noires)</th><th>Silence de même durée</th></tr>
-<tr><td>Ronde</td><td>4 temps</td><td>Pause</td></tr>
-<tr><td>Blanche</td><td>2 temps</td><td>Demi-pause</td></tr>
-<tr><td>Noire</td><td>1 temps</td><td>Soupir</td></tr>
-<tr><td>Croche</td><td>½ temps</td><td>Demi-soupir</td></tr>
-<tr><td>Double croche</td><td>¼ de temps</td><td>Quart de soupir</td></tr></table>
+[[fig:rhythm_cards]]
 <p>Chaque figure vaut la moitié de la précédente. Un <strong>point</strong> après une note ajoute la moitié de sa valeur : une blanche pointée dure 3 temps.</p>"""),
         ("Lire la mesure", """
 <p>Au début de la partition, deux chiffres donnent la mesure. Celui du haut dit combien il y a de temps par mesure ; celui du bas, quelle figure vaut un temps (4 pour la noire). En 4/4, il y a quatre noires par mesure ; en 3/4, trois, comme dans une valse.</p>
+[[fig:time_signatures]]
 <p class="note">Compte à voix haute (« 1, 2, 3, 4 ») en tapant : c'est la base de tous les cours de rythme.</p>"""),
         ("Comment Zebra t'y entraîne", """
 <ul>
@@ -222,6 +220,7 @@ P["ear"] = {
     "sections": [
         ("Reconnaître les intervalles avec des airs connus", """
 <p>Un intervalle est la distance entre deux notes. Pour les reconnaître, associe chacun au début d'un air que tu connais :</p>
+[[fig:intervals]]
 <table><tr><th>Intervalle (montant)</th><th>Demi-tons</th><th>Début de…</th></tr>
 <tr><td>Seconde majeure</td><td>2</td><td>Frère Jacques</td></tr>
 <tr><td>Tierce majeure</td><td>4</td><td>Oh When the Saints</td></tr>
@@ -229,7 +228,8 @@ P["ear"] = {
 <tr><td>Quinte juste</td><td>7</td><td>Ah ! vous dirai-je, maman</td></tr>
 <tr><td>Octave</td><td>12</td><td>Over the Rainbow</td></tr></table>"""),
         ("Majeur ou mineur ?", """
-<p>Un accord majeur sonne clair ; un accord mineur sonne plus sombre. La différence tient à une seule note : la tierce. Do-mi-sol est majeur, do-mi♭-sol est mineur. À force d'écouter les deux côte à côte, l'oreille fait la différence sans y penser.</p>"""),
+<p>Un accord majeur sonne clair ; un accord mineur sonne plus sombre. La différence tient à une seule note : la tierce. Do-mi-sol est majeur, do-mi♭-sol est mineur. À force d'écouter les deux côte à côte, l'oreille fait la différence sans y penser.</p>[[fig:chords]]
+"""),
         ("Comment Zebra t'y entraîne", """
 <ul>
 <li><strong>L'oreille</strong> : tu reconnais une note ou un accord rien qu'en l'écoutant.</li>
@@ -250,23 +250,26 @@ P["theory"] = {
     "card": "La gamme majeure, l'ordre des dièses et des bémols, les accords.",
     "title": "Gammes, accords et armures : la théorie musicale simplement | Appli gratuite Zebra",
     "description": "La construction de la gamme majeure, l'ordre des dièses et des bémols, l'astuce pour trouver la tonalité d'une armure, et les accords majeurs et mineurs. Avec une appli gratuite pour s'entraîner.",
-    "h1": "Gammes, accords et armures, simplement",
+    "h1": "Gammes, accords et armures expliqués simplement",
     "lead": "Une gamme majeure suit toujours le même schéma : ton, ton, demi-ton, ton, ton, ton, demi-ton. L'armure, au début de la portée, dit quels dièses ou bémols la gamme utilise. Zebra est une appli gratuite pour iPhone et iPad où tu construis gammes et accords sur le clavier et tu les reconnais sur la portée, dans toutes les tonalités.",
     "shot": "05_lecons",
     "shot_alt": "Les leçons de théorie dans Zebra",
     "sections": [
         ("La gamme majeure", """
 <p>Entre deux touches voisines du piano (blanches ou noires), il y a un <strong>demi-ton</strong> ; deux demi-tons font un <strong>ton</strong>. La gamme de do majeur se joue sur les touches blanches, de do à do : ton, ton, demi-ton, ton, ton, ton, demi-ton. Toutes les gammes majeures gardent ce schéma ; pour le respecter en partant d'une autre note, il faut des dièses ou des bémols.</p>
+[[fig:major_scale]]
 <p>Chaque gamme majeure a une <strong>relative mineure</strong>, qui commence un ton et demi plus bas et utilise la même armure : la mineur pour do majeur.</p>"""),
         ("L'ordre des dièses et des bémols", """
-<table><tr><th>Ordre des dièses</th><td>fa, do, sol, ré, la, mi, si</td></tr>
-<tr><th>Ordre des bémols</th><td>si, mi, la, ré, sol, do, fa</td></tr></table>
+[[fig:sharps]]
+[[fig:flats]]
+<p class="remember"><strong>À retenir</strong>Ordre des dièses : fa, do, sol, ré, la, mi, si. Ordre des bémols : si, mi, la, ré, sol, do, fa.</p>
 <ul>
 <li>Avec des <strong>dièses</strong>, la tonalité majeure est un demi-ton au-dessus du dernier dièse. Trois dièses (fa, do, sol) : la majeur.</li>
 <li>Avec des <strong>bémols</strong>, la tonalité majeure est l'avant-dernier bémol. Trois bémols (si, mi, la) : mi♭ majeur. Avec un seul bémol, c'est fa majeur.</li>
 </ul>"""),
         ("Les accords", """
-<p>Un accord de trois notes empile deux tierces. <strong>Majeur</strong> : une tierce majeure puis une tierce mineure (do-mi-sol). <strong>Mineur</strong> : une tierce mineure puis une tierce majeure (la-do-mi).</p>"""),
+<p>Un accord de trois notes empile deux tierces. <strong>Majeur</strong> : une tierce majeure puis une tierce mineure (do-mi-sol). <strong>Mineur</strong> : une tierce mineure puis une tierce majeure (la-do-mi).</p>[[fig:chords]]
+"""),
         ("Comment Zebra t'y entraîne", """
 <p>Les jeux <strong>Les intervalles</strong>, <strong>Gammes et armures</strong> et <strong>Les accords</strong> te font construire chaque notion sur le clavier, puis la reconnaître sur la portée, dans toutes les tonalités. Les leçons expliquent chaque étape avant de jouer.</p>"""),
     ],
@@ -281,7 +284,7 @@ P["kids"] = {
     "card": "Un jeu de solfège sans pub, sans achat et sans compte.",
     "title": "Appli de solfège pour enfant, gratuite et sans pub | Zebra",
     "description": "Zebra est une appli de solfège pour enfants gratuite, sans publicité, sans achat intégré et sans compte, qui ne collecte aucune donnée. Des parties d'une minute pour lire les notes et le rythme.",
-    "h1": "Une appli de solfège pour enfant, gratuite et sans pub",
+    "h1": "Une appli de solfège gratuite et sans pub pour les enfants",
     "lead": "Zebra est une appli de solfège <strong>sans publicité, sans achat intégré, sans compte et sans collecte de données</strong>, sur iPhone et iPad. Les enfants y apprennent à lire les notes, le rythme et l'oreille en parties d'une minute, avec un retour immédiat.",
     "shot": "10_bilan",
     "shot_alt": "Le bilan de la semaine dans Zebra",

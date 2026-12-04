@@ -7,6 +7,7 @@ C["app_description"] = ("Zebra is a free iPhone and iPad app that teaches music 
 
 C["ui"] = {
     "lang_name": "English",
+    "nav": {'home': 'Home', 'read': 'Read music', 'bass': 'Bass clef', 'rhythm': 'Rhythm', 'ear': 'Ear training', 'theory': 'Scales & chords', 'kids': 'For kids', 'midi': 'Piano (MIDI)', 'faq': 'FAQ'},
     "menu": "Menu",
     "cta": "Get the app",
     "badge_small": "Download on the",
@@ -30,7 +31,7 @@ C["ui"] = {
         ("Progress:", "synced with iCloud"),
         ("Personal data:", "none collected"),
     ],
-    "stats": [("10", "games"), ("52", "lessons"), ("600+", "levels"), ("$0", "forever")],
+    "stats": [("10", "games"), ("52", "lessons"), ("600+", "levels"), ("$0", "free")],
     "final_title": "A round takes one minute",
     "final_text": "Download Zebra and play your first round: you'll soon see where you stand.",
     "help": "Help",
@@ -58,7 +59,7 @@ P["home"] = {
     "card": "",
     "title": "Zebra: free app to learn to read music and music theory, for iPhone and iPad",
     "description": "Zebra is a free app with no ads and no subscription to learn to read music in treble and bass clef, rhythm, ear training and music theory. 10 games, 52 lessons, for iPhone and iPad.",
-    "h1": "Learn to read music and music theory, by playing",
+    "h1": "Learn to read music and music theory by playing",
     "lead": "Zebra is a <strong>free</strong> iPhone and iPad app that teaches you to read music, rhythm and music theory in five minutes a day. It has 10 games, 52 lessons and more than 600 levels, in treble and bass clef, on screen or on your real piano. No ads, no subscription, no account.",
     "shot": "03_jeux",
     "shot_alt": "Zebra's games on iPhone",
@@ -114,9 +115,8 @@ P["read"] = {
         ("The staff and the treble clef", """
 <p>Music is written on a <strong>staff</strong> (UK: stave) of five lines. Notes sit on the lines or in the spaces between them. The higher a note sits, the higher it sounds.</p>
 <p>The <strong>clef</strong> at the start of the staff names one line. The treble clef (G clef) curls around the 2nd line from the bottom: that line is <strong>G</strong>. Every other note is read from it.</p>
-<table><tr><th>Treble clef</th><th>Bottom to top</th><th>To remember</th></tr>
-<tr><td>Lines</td><td>E, G, B, D, F</td><td>Every Good Boy Does Fine</td></tr>
-<tr><td>Spaces</td><td>F, A, C, E</td><td>FACE</td></tr></table>
+[[fig:treble_lines]]
+<p class="remember"><strong>To remember</strong>Lines: E, G, B, D, F (Every Good Boy Does Fine). Spaces: F, A, C, E (FACE).</p>
 <p><strong>Middle C</strong> sits just below the staff, on a short ledger line.</p>"""),
         ("Read faster with landmark notes", """
 <p>Good readers don't count lines. They memorize a few <strong>landmark notes</strong> and read the rest from them:</p>
@@ -125,6 +125,7 @@ P["read"] = {
 <li><strong>middle C</strong>, below the staff;</li>
 <li>the top <strong>F</strong>, on the 5th line.</li>
 </ul>
+[[fig:treble_landmarks]]
 <p>Then it's all steps: from a line to the next space is one note up; from a line to the next line is two notes up (a third).</p>
 <p class="note">Five minutes a day beats an hour on Sunday. Reading becomes a reflex through many short sessions.</p>"""),
         ("How Zebra trains you", """
@@ -157,12 +158,13 @@ P["bass"] = {
     "sections": [
         ("Bass clef notes", """
 <p>The bass clef (F clef) is used for low sounds: the piano left hand, cello, double bass, bassoon, trombone, bass guitar. Its two dots surround the 4th line from the bottom: that's the F just below middle C.</p>
-<table><tr><th>Bass clef</th><th>Bottom to top</th><th>To remember</th></tr>
-<tr><td>Lines</td><td>G, B, D, F, A</td><td>Good Boys Do Fine Always</td></tr>
-<tr><td>Spaces</td><td>A, C, E, G</td><td>All Cows Eat Grass</td></tr></table>
-<p><strong>Middle C</strong> sits just above the staff, on a ledger line. It's the same C that sits below the treble clef staff.</p>"""),
+[[fig:bass_lines]]
+<p class="remember"><strong>To remember</strong>Lines: G, B, D, F, A (Good Boys Do Fine Always). Spaces: A, C, E, G (All Cows Eat Grass).</p>
+<p><strong>Middle C</strong> sits just above the staff, on a ledger line. It's the same C that sits below the treble clef staff.</p>[[fig:middle_c]]
+"""),
         ("The trick to switch from treble to bass clef", """
 <p>At the same position on the staff, a bass clef note is <strong>two letters higher</strong> than in treble clef. The bottom line is E in treble clef and G in bass clef. The bottom space is F in treble clef and A in bass clef.</p>
+[[fig:bass_vs_treble]]
 <p>The trick helps at first. After that, it's best to read bass clef from its own landmarks: the <strong>F</strong> of the clef, <strong>middle C</strong> above the staff, and the <strong>G</strong> on the bottom line.</p>"""),
         ("How Zebra trains you", """
 <p>In the <strong>Reading notes</strong> game, bass clef comes after treble clef. You name the note, find it on the keyboard, then read both clefs mixed, like on piano music. Accidentals and key signatures come next.</p>
@@ -186,15 +188,11 @@ P["rhythm"] = {
     "shot_alt": "The rhythm game in Zebra",
     "sections": [
         ("Note values and rests", """
-<table><tr><th>Note (US / UK)</th><th>Length (in quarter notes)</th><th>Matching rest</th></tr>
-<tr><td>Whole note / semibreve</td><td>4 beats</td><td>Whole rest</td></tr>
-<tr><td>Half note / minim</td><td>2 beats</td><td>Half rest</td></tr>
-<tr><td>Quarter note / crotchet</td><td>1 beat</td><td>Quarter rest</td></tr>
-<tr><td>Eighth note / quaver</td><td>½ beat</td><td>Eighth rest</td></tr>
-<tr><td>Sixteenth note / semiquaver</td><td>¼ beat</td><td>Sixteenth rest</td></tr></table>
+[[fig:rhythm_cards]]
 <p>Each value is half the one before. A <strong>dot</strong> after a note adds half its value: a dotted half note lasts 3 beats.</p>"""),
         ("Reading the time signature", """
 <p>Two numbers at the start of the music give the time signature. The top one says how many beats are in a bar; the bottom one says which note gets one beat (4 for the quarter note). In 4/4 there are four quarter notes per bar; in 3/4, three, like a waltz.</p>
+[[fig:time_signatures]]
 <p class="note">Count out loud ("1, 2, 3, 4") while you tap: it's the basis of every rhythm lesson.</p>"""),
         ("How Zebra trains you", """
 <ul>
@@ -222,6 +220,7 @@ P["ear"] = {
     "sections": [
         ("Recognize intervals with songs you know", """
 <p>An interval is the distance between two notes. To recognize them, link each one to the start of a song you know:</p>
+[[fig:intervals]]
 <table><tr><th>Interval (up)</th><th>Semitones</th><th>Start of…</th></tr>
 <tr><td>Major second</td><td>2</td><td>Frère Jacques (Are You Sleeping)</td></tr>
 <tr><td>Major third</td><td>4</td><td>Oh When the Saints</td></tr>
@@ -229,7 +228,8 @@ P["ear"] = {
 <tr><td>Perfect fifth</td><td>7</td><td>Twinkle, Twinkle, Little Star</td></tr>
 <tr><td>Octave</td><td>12</td><td>Somewhere Over the Rainbow</td></tr></table>"""),
         ("Major or minor?", """
-<p>A major chord sounds bright; a minor chord sounds darker. The difference is a single note: the third. C-E-G is major, C-E♭-G is minor. Hear them side by side often enough and your ear tells them apart without thinking.</p>"""),
+<p>A major chord sounds bright; a minor chord sounds darker. The difference is a single note: the third. C-E-G is major, C-E♭-G is minor. Hear them side by side often enough and your ear tells them apart without thinking.</p>[[fig:chords]]
+"""),
         ("How Zebra trains you", """
 <ul>
 <li><strong>Ear training</strong>: name a note or a chord just by listening.</li>
@@ -250,23 +250,26 @@ P["theory"] = {
     "card": "The major scale, the order of sharps and flats, chords.",
     "title": "Scales, chords and key signatures, made simple | Free music theory app Zebra",
     "description": "How the major scale is built, the order of sharps and flats, the trick to find the key from a key signature, and major and minor chords. With a free app to practice.",
-    "h1": "Scales, chords and key signatures, made simple",
+    "h1": "Scales, chords and key signatures made simple",
     "lead": "A major scale always follows the same pattern: whole, whole, half, whole, whole, whole, half. The key signature at the start of the staff says which sharps or flats the scale uses. Zebra is a free iPhone and iPad app where you build scales and chords on the keyboard and recognize them on the staff, in every key.",
     "shot": "05_lecons",
     "shot_alt": "Music theory lessons in Zebra",
     "sections": [
         ("The major scale", """
 <p>Between two neighboring piano keys (white or black) is a <strong>half step</strong> (semitone); two half steps make a <strong>whole step</strong> (tone). The C major scale is played on the white keys from C to C: whole, whole, half, whole, whole, whole, half. Every major scale keeps this pattern; starting from another note, you need sharps or flats to keep it.</p>
+[[fig:major_scale]]
 <p>Each major scale has a <strong>relative minor</strong>, which starts three half steps lower and uses the same key signature: A minor for C major.</p>"""),
         ("The order of sharps and flats", """
-<table><tr><th>Order of sharps</th><td>F, C, G, D, A, E, B</td></tr>
-<tr><th>Order of flats</th><td>B, E, A, D, G, C, F</td></tr></table>
+[[fig:sharps]]
+[[fig:flats]]
+<p class="remember"><strong>To remember</strong>Order of sharps: F, C, G, D, A, E, B. Order of flats: B, E, A, D, G, C, F.</p>
 <ul>
 <li>With <strong>sharps</strong>, the major key is a half step above the last sharp. Three sharps (F, C, G): A major.</li>
 <li>With <strong>flats</strong>, the major key is the second-to-last flat. Three flats (B, E, A): E♭ major. With a single flat, it's F major.</li>
 </ul>"""),
         ("Chords", """
-<p>A three-note chord stacks two thirds. <strong>Major</strong>: a major third then a minor third (C-E-G). <strong>Minor</strong>: a minor third then a major third (A-C-E).</p>"""),
+<p>A three-note chord stacks two thirds. <strong>Major</strong>: a major third then a minor third (C-E-G). <strong>Minor</strong>: a minor third then a major third (A-C-E).</p>[[fig:chords]]
+"""),
         ("How Zebra trains you", """
 <p>The <strong>Intervals</strong>, <strong>Scales and key signatures</strong> and <strong>Chords</strong> games have you build each idea on the keyboard, then recognize it on the staff, in every key. The lessons explain each step before you play.</p>"""),
     ],
@@ -281,7 +284,7 @@ P["kids"] = {
     "card": "A music game with no ads, no purchases and no account.",
     "title": "Free music theory app for kids, with no ads | Zebra",
     "description": "Zebra is a free music app for kids with no ads, no in-app purchases and no account, and it collects no data. One-minute rounds to learn to read notes and rhythm.",
-    "h1": "A free music theory app for kids, with no ads",
+    "h1": "A free music theory app for kids with no ads",
     "lead": "Zebra is a music theory app with <strong>no ads, no in-app purchases, no account and no data collection</strong>, for iPhone and iPad. Kids learn to read notes, rhythm and ear training in one-minute rounds, with instant feedback.",
     "shot": "10_bilan",
     "shot_alt": "The weekly review in Zebra",

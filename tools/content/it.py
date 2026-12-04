@@ -7,6 +7,7 @@ C["app_description"] = ("Zebra è un'app gratuita per iPhone e iPad per imparare
 
 C["ui"] = {
     "lang_name": "Italiano",
+    "nav": {'home': 'Home', 'read': 'Leggere le note', 'bass': 'Chiave di basso', 'rhythm': 'Ritmo', 'ear': 'Orecchio', 'theory': 'Scale e accordi', 'kids': 'Bambini', 'midi': 'Pianoforte (MIDI)', 'faq': 'Domande'},
     "menu": "Menu",
     "cta": "Scarica",
     "badge_small": "Scarica su",
@@ -30,7 +31,7 @@ C["ui"] = {
         ("Progressi:", "sincronizzati con iCloud"),
         ("Dati personali:", "nessuna raccolta"),
     ],
-    "stats": [("10", "giochi"), ("52", "lezioni"), ("600+", "livelli"), ("0 €", "per sempre")],
+    "stats": [("10", "giochi"), ("52", "lezioni"), ("600+", "livelli"), ("0 €", "gratis")],
     "final_title": "Una partita dura un minuto",
     "final_text": "Scarica Zebra e gioca la tua prima partita: capirai subito a che punto sei.",
     "help": "Aiuto",
@@ -58,7 +59,7 @@ P["home"] = {
     "card": "",
     "title": "Zebra: imparare il solfeggio e a leggere le note, app gratuita per iPhone e iPad",
     "description": "Zebra è un'app gratuita, senza pubblicità né abbonamento, per imparare a leggere le note in chiave di violino e di basso, il ritmo, l'orecchio e la teoria musicale. 10 giochi, 52 lezioni, per iPhone e iPad.",
-    "h1": "Impara il solfeggio e a leggere le note, giocando",
+    "h1": "Impara il solfeggio e a leggere le note giocando",
     "lead": "Zebra è un'app <strong>gratuita</strong> per iPhone e iPad che ti insegna a leggere le note, il ritmo e la teoria musicale in cinque minuti al giorno. Ha 10 giochi, 52 lezioni e oltre 600 livelli, in chiave di violino e in chiave di basso, sullo schermo o sul tuo vero pianoforte. Niente pubblicità, niente abbonamento, niente account.",
     "shot": "03_jeux",
     "shot_alt": "I giochi di Zebra su iPhone",
@@ -114,9 +115,8 @@ P["read"] = {
         ("Il pentagramma e la chiave di violino", """
 <p>La musica si scrive su un <strong>pentagramma</strong> di cinque righi. Le note stanno sui righi o negli spazi. Più una nota è in alto, più è acuta.</p>
 <p>La <strong>chiave</strong>, all'inizio del pentagramma, dà il nome a un rigo. La chiave di violino (chiave di sol) si avvolge attorno al 2° rigo dal basso: quel rigo è il <strong>sol</strong>. Tutte le altre note si leggono da lì.</p>
-<table><tr><th>Chiave di violino</th><th>Dal basso verso l'alto</th></tr>
-<tr><td>Sui righi</td><td>mi, sol, si, re, fa</td></tr>
-<tr><td>Negli spazi</td><td>fa, la, do, mi</td></tr></table>
+[[fig:treble_lines]]
+<p class="remember"><strong>Da ricordare</strong>Sui righi: mi, sol, si, re, fa. Negli spazi: fa, la, do, mi.</p>
 <p>Il <strong>do centrale</strong> del pianoforte si scrive appena sotto il pentagramma, su un taglio addizionale.</p>"""),
         ("Leggere in fretta con le note di riferimento", """
 <p>Chi legge bene non conta i righi. Memorizza poche <strong>note di riferimento</strong> e legge le altre a partire da quelle:</p>
@@ -125,6 +125,7 @@ P["read"] = {
 <li>il <strong>do centrale</strong>, sotto il pentagramma;</li>
 <li>il <strong>fa</strong> in alto, sul 5° rigo.</li>
 </ul>
+[[fig:treble_landmarks]]
 <p>Poi è tutto a passi: da un rigo allo spazio vicino si sale di una nota; da un rigo al rigo successivo, di due (una terza).</p>
 <p class="note">Cinque minuti al giorno valgono più di un'ora la domenica. La lettura diventa un riflesso con tante sessioni brevi.</p>"""),
         ("Come ti allena Zebra", """
@@ -157,12 +158,13 @@ P["bass"] = {
     "sections": [
         ("Le note in chiave di basso", """
 <p>La chiave di basso serve per i suoni gravi: la mano sinistra del pianoforte, il violoncello, il contrabbasso, il fagotto, il trombone, il basso elettrico. I suoi due punti racchiudono il 4° rigo dal basso: è il fa appena sotto il do centrale.</p>
-<table><tr><th>Chiave di basso</th><th>Dal basso verso l'alto</th></tr>
-<tr><td>Sui righi</td><td>sol, si, re, fa, la</td></tr>
-<tr><td>Negli spazi</td><td>la, do, mi, sol</td></tr></table>
-<p>Il <strong>do centrale</strong> si scrive appena sopra il pentagramma, su un taglio addizionale. È lo stesso do che in chiave di violino si scrive sotto.</p>"""),
+[[fig:bass_lines]]
+<p class="remember"><strong>Da ricordare</strong>Sui righi: sol, si, re, fa, la. Negli spazi: la, do, mi, sol.</p>
+<p>Il <strong>do centrale</strong> si scrive appena sopra il pentagramma, su un taglio addizionale. È lo stesso do che in chiave di violino si scrive sotto.</p>[[fig:middle_c]]
+"""),
         ("Il trucco per passare dalla chiave di violino a quella di basso", """
 <p>Nella stessa posizione sul pentagramma, una nota in chiave di basso si chiama <strong>due note più in alto</strong> che in chiave di violino. Il primo rigo è mi in chiave di violino e sol in chiave di basso. Il primo spazio è fa in chiave di violino e la in chiave di basso.</p>
+[[fig:bass_vs_treble]]
 <p>Il trucco aiuta all'inizio. Poi è meglio leggere la chiave di basso con i suoi riferimenti: il <strong>fa</strong> della chiave, il <strong>do centrale</strong> sopra il pentagramma e il <strong>sol</strong> del primo rigo.</p>"""),
         ("Come ti allena Zebra", """
 <p>Nel gioco <strong>Leggere le note</strong>, la chiave di basso arriva dopo quella di violino. Dici il nome della nota, la trovi sulla tastiera, poi leggi le due chiavi mescolate, come in uno spartito per pianoforte. Poi arrivano le alterazioni e le armature.</p>
@@ -186,15 +188,11 @@ P["rhythm"] = {
     "shot_alt": "Il gioco del ritmo in Zebra",
     "sections": [
         ("La durata delle figure e delle pause", """
-<table><tr><th>Figura</th><th>Durata (in semiminime)</th><th>Pausa equivalente</th></tr>
-<tr><td>Semibreve</td><td>4 movimenti</td><td>Pausa di semibreve</td></tr>
-<tr><td>Minima</td><td>2 movimenti</td><td>Pausa di minima</td></tr>
-<tr><td>Semiminima</td><td>1 movimento</td><td>Pausa di semiminima</td></tr>
-<tr><td>Croma</td><td>½ movimento</td><td>Pausa di croma</td></tr>
-<tr><td>Semicroma</td><td>¼ di movimento</td><td>Pausa di semicroma</td></tr></table>
+[[fig:rhythm_cards]]
 <p>Ogni figura vale la metà della precedente. Un <strong>punto</strong> dopo una nota aggiunge metà del suo valore: una minima puntata dura 3 movimenti.</p>"""),
         ("Leggere il tempo", """
 <p>All'inizio dello spartito, due numeri indicano il tempo. Quello in alto dice quanti movimenti ci sono in una battuta; quello in basso, quale figura vale un movimento (4 per la semiminima). In 4/4 ci sono quattro semiminime per battuta; in 3/4, tre, come in un valzer.</p>
+[[fig:time_signatures]]
 <p class="note">Conta ad alta voce («1, 2, 3, 4») mentre batti: è la base di ogni lezione di ritmo.</p>"""),
         ("Come ti allena Zebra", """
 <ul>
@@ -222,6 +220,7 @@ P["ear"] = {
     "sections": [
         ("Riconoscere gli intervalli con canzoni conosciute", """
 <p>Un intervallo è la distanza tra due note. Per riconoscerli, associa ognuno all'inizio di una canzone che conosci:</p>
+[[fig:intervals]]
 <table><tr><th>Intervallo (ascendente)</th><th>Semitoni</th><th>Inizio di…</th></tr>
 <tr><td>Seconda maggiore</td><td>2</td><td>Fra Martino</td></tr>
 <tr><td>Terza maggiore</td><td>4</td><td>Oh When the Saints</td></tr>
@@ -229,7 +228,8 @@ P["ear"] = {
 <tr><td>Quinta giusta</td><td>7</td><td>Brilla brilla la stellina</td></tr>
 <tr><td>Ottava</td><td>12</td><td>Over the Rainbow</td></tr></table>"""),
         ("Maggiore o minore?", """
-<p>Un accordo maggiore suona luminoso; uno minore, più scuro. La differenza sta in una sola nota: la terza. Do-mi-sol è maggiore, do-mi♭-sol è minore. Ascoltandoli spesso uno accanto all'altro, l'orecchio li distingue senza pensarci.</p>"""),
+<p>Un accordo maggiore suona luminoso; uno minore, più scuro. La differenza sta in una sola nota: la terza. Do-mi-sol è maggiore, do-mi♭-sol è minore. Ascoltandoli spesso uno accanto all'altro, l'orecchio li distingue senza pensarci.</p>[[fig:chords]]
+"""),
         ("Come ti allena Zebra", """
 <ul>
 <li><strong>L'orecchio</strong>: riconosci una nota o un accordo solo ascoltandolo.</li>
@@ -250,23 +250,26 @@ P["theory"] = {
     "card": "La scala maggiore, l'ordine di diesis e bemolle, gli accordi.",
     "title": "Scale, accordi e armature spiegati semplici | App gratuita di teoria musicale Zebra",
     "description": "Come si costruisce la scala maggiore, l'ordine dei diesis e dei bemolle, il trucco per trovare la tonalità dall'armatura, e gli accordi maggiori e minori. Con un'app gratuita per esercitarti.",
-    "h1": "Scale, accordi e armature, in modo semplice",
+    "h1": "Scale, accordi e armature spiegati in modo semplice",
     "lead": "Una scala maggiore segue sempre lo stesso schema: tono, tono, semitono, tono, tono, tono, semitono. L'armatura di chiave, all'inizio del pentagramma, dice quali diesis o bemolle usa la scala. Zebra è un'app gratuita per iPhone e iPad dove costruisci scale e accordi sulla tastiera e li riconosci sul pentagramma, in tutte le tonalità.",
     "shot": "05_lecons",
     "shot_alt": "Le lezioni di teoria in Zebra",
     "sections": [
         ("La scala maggiore", """
 <p>Tra due tasti vicini del pianoforte (bianchi o neri) c'è un <strong>semitono</strong>; due semitoni fanno un <strong>tono</strong>. La scala di do maggiore si suona sui tasti bianchi da do a do: tono, tono, semitono, tono, tono, tono, semitono. Tutte le scale maggiori mantengono questo schema; partendo da un'altra nota servono diesis o bemolle.</p>
+[[fig:major_scale]]
 <p>Ogni scala maggiore ha una <strong>relativa minore</strong>, che parte tre semitoni più in basso e usa la stessa armatura: la minore per do maggiore.</p>"""),
         ("L'ordine dei diesis e dei bemolle", """
-<table><tr><th>Diesis</th><td>fa, do, sol, re, la, mi, si</td></tr>
-<tr><th>Bemolle</th><td>si, mi, la, re, sol, do, fa</td></tr></table>
+[[fig:sharps]]
+[[fig:flats]]
+<p class="remember"><strong>Da ricordare</strong>Diesis: fa, do, sol, re, la, mi, si. Bemolle: si, mi, la, re, sol, do, fa.</p>
 <ul>
 <li>Con i <strong>diesis</strong>, la tonalità maggiore è un semitono sopra l'ultimo diesis. Tre diesis (fa, do, sol): la maggiore.</li>
 <li>Con i <strong>bemolle</strong>, la tonalità maggiore è il penultimo bemolle. Tre bemolle (si, mi, la): mi♭ maggiore. Con un solo bemolle è fa maggiore.</li>
 </ul>"""),
         ("Gli accordi", """
-<p>Un accordo di tre note sovrappone due terze. <strong>Maggiore</strong>: una terza maggiore e poi una minore (do-mi-sol). <strong>Minore</strong>: una terza minore e poi una maggiore (la-do-mi).</p>"""),
+<p>Un accordo di tre note sovrappone due terze. <strong>Maggiore</strong>: una terza maggiore e poi una minore (do-mi-sol). <strong>Minore</strong>: una terza minore e poi una maggiore (la-do-mi).</p>[[fig:chords]]
+"""),
         ("Come ti allena Zebra", """
 <p>I giochi <strong>Gli intervalli</strong>, <strong>Scale e armature</strong> e <strong>Gli accordi</strong> ti fanno costruire ogni argomento sulla tastiera e poi riconoscerlo sul pentagramma, in tutte le tonalità. Le lezioni spiegano ogni passo prima di giocare.</p>"""),
     ],
@@ -281,7 +284,7 @@ P["kids"] = {
     "card": "Un gioco di solfeggio senza pubblicità, acquisti né account.",
     "title": "App di solfeggio per bambini, gratuita e senza pubblicità | Zebra",
     "description": "Zebra è un'app di solfeggio per bambini gratuita, senza pubblicità, senza acquisti in-app e senza account, che non raccoglie dati. Partite di un minuto per imparare le note e il ritmo.",
-    "h1": "Un'app di solfeggio per bambini, gratuita e senza pubblicità",
+    "h1": "Un'app di solfeggio gratuita e senza pubblicità per bambini",
     "lead": "Zebra è un'app di solfeggio <strong>senza pubblicità, senza acquisti in-app, senza account e senza raccolta di dati</strong>, per iPhone e iPad. I bambini imparano a leggere le note, il ritmo e l'orecchio musicale in partite di un minuto, con un riscontro immediato.",
     "shot": "10_bilan",
     "shot_alt": "Il riepilogo della settimana in Zebra",

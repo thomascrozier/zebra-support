@@ -1,0 +1,326 @@
+"""Dessins des leçons du site : portées, clavier, cartes de rythme, en SVG.
+
+Les signes musicaux viennent de la police Bravura (SIL Open Font License,
+celle de l'app), extraits en tracés dans tools/glyphs.json : le site ne
+charge aucune police. Unités de Bravura : 1000 par cadratin = 4 interlignes.
+
+Dans le contenu, un dessin s'insère par [[fig:nom]] ; build.py remplace la
+marque par figure(nom, langue).
+"""
+import html
+import json
+import os
+
+G = json.load(open(os.path.join(os.path.dirname(__file__), "glyphs.json")))
+
+INK = "#2A1E14"
+LINE = "#5B4A3B"
+ACCENT = "#E85400"
+SOFT = "#FFE3CC"
+
+GAP = 12  # interligne, en pixels SVG
+
+NAMES = {
+    "en": ["C", "D", "E", "F", "G", "A", "B"],
+    "fr": ["do", "ré", "mi", "fa", "sol", "la", "si"],
+    "de": ["C", "D", "E", "F", "G", "A", "H"],
+    "es": ["do", "re", "mi", "fa", "sol", "la", "si"],
+    "it": ["do", "re", "mi", "fa", "sol", "la", "si"],
+}
+SHARPS = {
+    "en": ["F♯", "C♯", "G♯", "D♯", "A♯", "E♯", "B♯"],
+    "fr": ["fa♯", "do♯", "sol♯", "ré♯", "la♯", "mi♯", "si♯"],
+    "de": ["Fis", "Cis", "Gis", "Dis", "Ais", "Eis", "His"],
+    "es": ["fa♯", "do♯", "sol♯", "re♯", "la♯", "mi♯", "si♯"],
+    "it": ["fa♯", "do♯", "sol♯", "re♯", "la♯", "mi♯", "si♯"],
+}
+FLATS = {
+    "en": ["B♭", "E♭", "A♭", "D♭", "G♭", "C♭", "F♭"],
+    "fr": ["si♭", "mi♭", "la♭", "ré♭", "sol♭", "do♭", "fa♭"],
+    "de": ["B", "Es", "As", "Des", "Ges", "Ces", "Fes"],
+    "es": ["si♭", "mi♭", "la♭", "re♭", "sol♭", "do♭", "fa♭"],
+    "it": ["si♭", "mi♭", "la♭", "re♭", "sol♭", "do♭", "fa♭"],
+}
+
+# Légendes des dessins, par langue.
+T = {
+    "en": {"rests": ["Whole rest","Half rest","Quarter rest","Eighth rest","Sixteenth rest"], "lines": "Lines", "spaces": "Spaces", "middle_c": "middle C", "treble": "Treble clef",
+           "bass": "Bass clef", "whole": "W", "half": "H", "steps_legend": "W = whole step, H = half step",
+           "major": "Major", "minor": "Minor", "same_place": "Same place, two names",
+           "intervals": ["2nd", "3rd", "4th", "5th", "octave"],
+           "figures": [("Whole note (semibreve)", "4"), ("Half note (minim)", "2"), ("Quarter note (crotchet)", "1"), ("Eighth note (quaver)", "½"), ("Sixteenth note (semiquaver)", "¼")],
+           "beats": "beats", "beat": "beat", "rest": "rest"},
+    "fr": {"rests": ["pause","demi-pause","soupir","demi-soupir","quart de soupir"], "lines": "Sur les lignes", "spaces": "Dans les interlignes", "middle_c": "do du milieu", "treble": "Clé de sol",
+           "bass": "Clé de fa", "whole": "T", "half": "½", "steps_legend": "T = ton, ½ = demi-ton",
+           "major": "Majeur", "minor": "Mineur", "same_place": "Même place, deux noms",
+           "intervals": ["seconde", "tierce", "quarte", "quinte", "octave"],
+           "figures": [("Ronde", "4"), ("Blanche", "2"), ("Noire", "1"), ("Croche", "½"), ("Double croche", "¼")],
+           "beats": "temps", "beat": "temps", "rest": "silence"},
+    "de": {"rests": ["Ganze Pause","Halbe Pause","Viertelpause","Achtelpause","Sechzehntelpause"], "lines": "Auf den Linien", "spaces": "In den Zwischenräumen", "middle_c": "mittleres C", "treble": "Violinschlüssel",
+           "bass": "Bassschlüssel", "whole": "G", "half": "H", "steps_legend": "G = Ganzton, H = Halbton",
+           "major": "Dur", "minor": "Moll", "same_place": "Gleiche Stelle, zwei Namen",
+           "intervals": ["Sekunde", "Terz", "Quarte", "Quinte", "Oktave"],
+           "figures": [("Ganze", "4"), ("Halbe", "2"), ("Viertel", "1"), ("Achtel", "½"), ("Sechzehntel", "¼")],
+           "beats": "Schläge", "beat": "Schlag", "rest": "Pause"},
+    "es": {"rests": ["silencio de redonda","silencio de blanca","silencio de negra","silencio de corchea","silencio de semicorchea"], "lines": "En las líneas", "spaces": "En los espacios", "middle_c": "do central", "treble": "Clave de sol",
+           "bass": "Clave de fa", "whole": "T", "half": "S", "steps_legend": "T = tono, S = semitono",
+           "major": "Mayor", "minor": "Menor", "same_place": "Mismo lugar, dos nombres",
+           "intervals": ["segunda", "tercera", "cuarta", "quinta", "octava"],
+           "figures": [("Redonda", "4"), ("Blanca", "2"), ("Negra", "1"), ("Corchea", "½"), ("Semicorchea", "¼")],
+           "beats": "tiempos", "beat": "tiempo", "rest": "silencio"},
+    "it": {"rests": ["pausa di semibreve","pausa di minima","pausa di semiminima","pausa di croma","pausa di semicroma"], "lines": "Sui righi", "spaces": "Negli spazi", "middle_c": "do centrale", "treble": "Chiave di violino",
+           "bass": "Chiave di basso", "whole": "T", "half": "S", "steps_legend": "T = tono, S = semitono",
+           "major": "Maggiore", "minor": "Minore", "same_place": "Stesso posto, due nomi",
+           "intervals": ["seconda", "terza", "quarta", "quinta", "ottava"],
+           "figures": [("Semibreve", "4"), ("Minima", "2"), ("Semiminima", "1"), ("Croma", "½"), ("Semicroma", "¼")],
+           "beats": "movimenti", "beat": "movimento", "rest": "pausa"},
+}
+
+
+def esc(s):
+    return html.escape(s, quote=True)
+
+
+def glyph(name, x, y, size=GAP, fill=INK):
+    """Un signe de Bravura, origine (ligne de base) en (x, y). size = interligne."""
+    s = size / 250.0
+    return '<path d="%s" transform="translate(%.1f %.1f) scale(%.4f %.4f)" fill="%s"/>' % (
+        G[name]["d"], x, y, s, -s, fill)
+
+
+def step_of(letter_index, octave):
+    """Position diatonique : do4 = 0, ré4 = 1… (une unité = une demi-interligne)."""
+    return (octave - 4) * 7 + letter_index
+
+
+CLEFS = {
+    # clé : (pas de la ligne du bas, nom du signe, pas de la ligne d'origine du signe)
+    "treble": (2, "gClef", 4),
+    "bass": (-10, "fClef", -4),
+}
+
+
+class Staff:
+    def __init__(self, clef, width, top=40, timesig=None):
+        self.clef = clef
+        self.bottom_step, self.clef_glyph, self.clef_step = CLEFS[clef]
+        self.top = top
+        self.width = width
+        self.bottom_y = top + 4 * GAP
+        self.parts = []
+        for i in range(5):
+            y = top + i * GAP
+            self.parts.append('<line x1="4" y1="%d" x2="%d" y2="%d" stroke="%s" stroke-width="1.2"/>' % (
+                y, width - 4, y, LINE))
+        self.parts.append(glyph(self.clef_glyph, 10, self.y(self.clef_step)))
+        if timesig:
+            up, down = timesig
+            self.parts.append(glyph("timeSig%d" % up, 48, self.y(self.bottom_step + 6)))
+            self.parts.append(glyph("timeSig%d" % down, 48, self.y(self.bottom_step + 2)))
+
+    def y(self, step):
+        return self.bottom_y - (step - self.bottom_step) * GAP / 2.0
+
+    def ledgers(self, x, step):
+        top_step = self.bottom_step + 8
+        out = []
+        s = self.bottom_step - 2
+        while s >= step:
+            out.append(s)
+            s -= 2
+        s = top_step + 2
+        while s <= step:
+            out.append(s)
+            s += 2
+        for ls in out:
+            y = self.y(ls)
+            self.parts.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="1.4"/>' % (
+                x - 5, y, x + 20, y, LINE))
+
+    def note(self, x, step, color=INK, glyph_name="noteheadBlack", acc=None):
+        self.ledgers(x, step)
+        if acc:
+            self.parts.append(glyph(acc, x - 13, self.y(step), fill=color))
+        self.parts.append(glyph(glyph_name, x, self.y(step), fill=color))
+
+    def acc(self, x, step, name, color=INK):
+        self.parts.append(glyph(name, x, self.y(step), fill=color))
+
+    def label(self, x, text, color=INK, y=None, bold=False, size=13):
+        y = y if y is not None else self.bottom_y + 38
+        self.parts.append('<text x="%.1f" y="%.1f" text-anchor="middle" font-size="%d" fill="%s"%s>%s</text>' % (
+            x, y, size, color, ' font-weight="700"' if bold else "", esc(text)))
+
+    def heading(self, text):
+        self.parts.append('<text x="%.1f" y="14" text-anchor="middle" font-size="13" font-weight="600" fill="#6B5A4A">%s</text>' % (
+            self.width / 2.0, esc(text)))
+
+    def svg(self, height=136, title=""):
+        return ('<svg class="staff" viewBox="0 0 %d %d" width="%d" height="%d" role="img" aria-label="%s" '
+                'font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">%s</svg>') % (
+            self.width, height, self.width, height, esc(title), "".join(self.parts))
+
+
+def fig(svg, caption=""):
+    cap = '<figcaption>%s</figcaption>' % esc(caption) if caption else ""
+    return '<figure class="lesson-fig">%s%s</figure>' % (svg, cap)
+
+
+def staff_notes(lang, clef, steps, caption, highlight=None, start=70, spacing=40, labels=True, title="", heading=None):
+    highlight = highlight or []
+    width = start + spacing * len(steps) + 10
+    st = Staff(clef, width)
+    if heading:
+        st.heading(heading)
+    for i, s in enumerate(steps):
+        x = start + i * spacing
+        color = ACCENT if s in highlight else INK
+        st.note(x, s, color=color)
+        if labels:
+            st.label(x + 4, NAMES[lang][s % 7], color=color, bold=s in highlight)
+    return st.svg(title=title or caption)
+
+
+def keyboard(lang, first_octave=4, octaves=1, highlight=(), marks=None, labels=True, extra_c=True):
+    """Clavier : touches blanches de do(first_octave) à do(first_octave+octaves).
+    highlight : indices de touches blanches (0 = do) à colorer.
+    marks : liste de textes entre touches blanches successives (pour la gamme)."""
+    wk, hk = 34, 120
+    n_white = 7 * octaves + (1 if extra_c else 0)
+    top = 26 if marks else 4
+    width = wk * n_white + 8
+    parts = []
+    for i in range(n_white):
+        x = 4 + i * wk
+        on = i in highlight
+        parts.append('<rect x="%d" y="%d" width="%d" height="%d" rx="4" fill="%s" stroke="%s" stroke-width="1.2"/>' % (
+            x, top, wk, hk, ACCENT if on else "#fff", LINE))
+        if labels:
+            parts.append('<text x="%d" y="%d" text-anchor="middle" font-size="12" fill="%s"%s>%s</text>' % (
+                x + wk / 2, top + hk - 10, "#fff" if on else INK, ' font-weight="700"' if on else "",
+                esc(NAMES[lang][i % 7])))
+    for i in range(n_white - 1):
+        if i % 7 in (0, 1, 3, 4, 5):
+            x = 4 + (i + 1) * wk - 11
+            parts.append('<rect x="%d" y="%d" width="22" height="74" rx="3" fill="%s"/>' % (x, top, INK))
+    if marks:
+        for i, m in enumerate(marks):
+            x = 4 + (i + 1) * wk
+            parts.append('<text x="%d" y="16" text-anchor="middle" font-size="13" font-weight="700" fill="%s">%s</text>' % (
+                x, ACCENT if m in ("½", "H", "S") else INK, esc(m)))
+    height = top + hk + 4
+    return ('<svg class="keys" viewBox="0 0 %d %d" width="%d" height="%d" role="img" '
+            'font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">%s</svg>') % (
+        width, height, width, height, "".join(parts))
+
+
+def rhythm_cards(lang):
+    t = T[lang]
+    notes = ["noteWhole", "noteHalfUp", "noteQuarterUp", "note8thUp", "note16thUp"]
+    rests = ["restWhole", "restHalf", "restQuarter", "rest8th", "rest16th"]
+    cards = []
+    for (name, dur), n, r, rname in zip(t["figures"], notes, rests, t["rests"]):
+        unit = t["beat"] if dur in ("1", "½", "¼") else t["beats"]
+        # Une interligne de 14 px ; la ronde et les silences longs se posent sur une ligne.
+        svg = ('<svg viewBox="0 0 120 80" width="120" height="80" aria-hidden="true">'
+               '<line x1="6" y1="56" x2="114" y2="56" stroke="#d9c7b5" stroke-width="1"/>%s%s</svg>') % (
+            glyph(n, 22, 56, size=14), glyph(r, 84, 56 if r in ("restWhole", "restHalf") else 42, size=14))
+        cards.append('<div class="rcard">%s<strong>%s</strong><span>%s %s</span><span class="rest">%s</span></div>' % (
+            svg, esc(name), dur, esc(unit), esc(rname)))
+    return '<div class="rcards">%s</div>' % "".join(cards)
+
+
+def time_signatures(lang):
+    out = []
+    for up in (4, 3):
+        st = Staff("treble", 90 + 40 * up, timesig=(up, 4))
+        for i in range(up):
+            st.parts.append(glyph("noteQuarterUp", 90 + i * 40, st.y(4)))
+        st.parts.append('<line x1="%d" y1="%d" x2="%d" y2="%d" stroke="%s" stroke-width="1.6"/>' % (
+            st.width - 6, st.top, st.width - 6, st.bottom_y, LINE))
+        out.append(st.svg(height=96, title="%d/4" % up))
+    return fig('<div class="row">%s</div>' % "".join(out))
+
+
+def key_signature(lang, kind):
+    if kind == "sharps":
+        steps, names, g = [10, 7, 11, 8, 5, 9, 6], SHARPS[lang], "accidentalSharp"
+    else:
+        steps, names, g = [6, 9, 5, 8, 4, 7, 3], FLATS[lang], "accidentalFlat"
+    st = Staff("treble", 70 + 7 * 34)
+    for i, (s, nm) in enumerate(zip(steps, names)):
+        x = 64 + i * 34
+        st.acc(x, s, g, color=ACCENT if i == 0 else INK)
+        st.label(x + 4, nm, size=12)
+    return st.svg(title=" ".join(names))
+
+
+def chord(lang, steps, title):
+    st = Staff("treble", 130)
+    for s in steps:
+        st.note(70, s)
+    st.label(78, title, bold=True)
+    st.label(78, " ".join(NAMES[lang][s % 7] for s in steps), y=st.bottom_y + 58, size=12)
+    return st.svg(height=160, title=title)
+
+
+def figure(name, lang):
+    t = T[lang]
+    nm = NAMES[lang]
+    if name == "treble_lines":
+        return fig('<div class="row">%s%s</div>' % (
+            staff_notes(lang, "treble", [2, 4, 6, 8, 10], t["lines"], highlight=[4], heading=t["lines"]),
+            staff_notes(lang, "treble", [3, 5, 7, 9], t["spaces"], heading=t["spaces"])))
+    if name == "treble_landmarks":
+        return fig(staff_notes(lang, "treble", [0, 4, 10], t["treble"], highlight=[0, 4, 10], spacing=60))
+    if name == "bass_lines":
+        return fig('<div class="row">%s%s</div>' % (
+            staff_notes(lang, "bass", [-10, -8, -6, -4, -2], t["lines"], highlight=[-4], heading=t["lines"]),
+            staff_notes(lang, "bass", [-9, -7, -5, -3], t["spaces"], heading=t["spaces"])))
+    if name == "bass_vs_treble":
+        a = Staff("treble", 150)
+        b = Staff("bass", 150)
+        a.heading(t["treble"])
+        b.heading(t["bass"])
+        for st, steps in ((a, (2, 3)), (b, (-10, -9))):
+            for i, s in enumerate(steps):
+                st.note(70 + i * 44, s, color=ACCENT if i == 0 else INK)
+                st.label(74 + i * 44, nm[s % 7], color=ACCENT if i == 0 else INK, bold=True)
+        return fig('<div class="row">%s%s</div>' % (a.svg(title=t["treble"]), b.svg(title=t["bass"])), t["same_place"])
+    if name == "middle_c":
+        a = Staff("treble", 130)
+        b = Staff("bass", 130)
+        a.note(74, 0, color=ACCENT)
+        b.note(74, 0, color=ACCENT)
+        a.label(78, t["middle_c"], color=ACCENT, bold=True)
+        b.label(78, t["middle_c"], color=ACCENT, bold=True)
+        a.heading(t["treble"])
+        b.heading(t["bass"])
+        return fig('<div class="row">%s%s</div>' % (a.svg(title=t["treble"]), b.svg(title=t["bass"])))
+    if name == "keyboard_names":
+        return fig(keyboard(lang), " ".join(nm))
+    if name == "rhythm_cards":
+        return rhythm_cards(lang)
+    if name == "time_signatures":
+        return time_signatures(lang)
+    if name == "major_scale":
+        marks = [t["whole"], t["whole"], t["half"], t["whole"], t["whole"], t["whole"], t["half"]]
+        return fig(keyboard(lang, marks=marks), t["steps_legend"])
+    if name == "sharps":
+        return fig(key_signature(lang, "sharps"))
+    if name == "flats":
+        return fig(key_signature(lang, "flats"))
+    if name == "chords":
+        return fig('<div class="row">%s%s</div>' % (
+            chord(lang, [7, 9, 11], t["major"]), chord(lang, [5, 7, 9], t["minor"])))
+    if name == "intervals":
+        # Une petite portée par intervalle : elles passent à la ligne sur téléphone.
+        svgs = []
+        for tg, lab in zip([1, 2, 3, 4, 7], t["intervals"]):
+            st = Staff("treble", 116)
+            st.note(56, 0)
+            st.note(84, tg, color=ACCENT)
+            st.label(74, lab, bold=True, y=st.bottom_y + 40)
+            svgs.append(st.svg(height=140, title=lab))
+        return fig('<div class="row">%s</div>' % "".join(svgs))
+    raise KeyError(name)

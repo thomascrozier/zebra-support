@@ -27,106 +27,130 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Zebra", "alternateName": "Zebra Music", "url": "https://zebra-musicapp.com/", "description": "Zebra ist eine kostenlose App für iPhone und iPad zum Notenlesen lernen und für Musiktheorie: Noten im Violin- und Bassschlüssel, Rhythmus, Gehörbildung, Intervalle, Tonleitern, Akkorde und Vorzeichen, in 10 Spielen und 52 Lektionen. Ohne Werbung, ohne Abo, ohne Konto.", "operatingSystem": "iOS 17.6+", "applicationCategory": "EducationalApplication", "applicationSubCategory": "Music education", "softwareVersion": "1.24", "dateModified": "2026-12-04", "inLanguage": ["en", "fr", "de", "es", "it"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "downloadUrl": "https://apps.apple.com/app/id6756319231", "installUrl": "https://apps.apple.com/app/id6756319231", "image": "https://zebra-musicapp.com/assets/app-icon.png", "screenshot": "https://zebra-musicapp.com/assets/screens/de/03_jeux.jpg", "publisher": {"@type": "Organization", "name": "Zebra Music", "url": "https://zebra-musicapp.com/", "email": "zebra.music@outlook.fr"}, "mainEntityOfPage": "https://zebra-musicapp.com/de/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist Zebra wirklich kostenlos?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Keine Werbung, kein Abo, keine In-App-Käufe und kein Konto. Alles schaltest du durch Spielen frei."}}, {"@type": "Question", "name": "Brauche ich ein Klavier?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Zebra zeigt eine Klaviatur auf dem Bildschirm. Hast du ein Digitalpiano oder ein MIDI-Keyboard, kannst du es anschließen und mit deinen echten Tasten antworten."}}, {"@type": "Question", "name": "Gibt es Zebra für Android?", "acceptedAnswer": {"@type": "Answer", "text": "Noch nicht: Zebra läuft auf iPhone und iPad (ab iOS 17.6)."}}]}</script>
 <style>
-:root{--orange:#FF5E00;--amber:#FFA600;--bg:#14100d;--bg-2:#1c1713;--card:#221c17;--card-2:#2a221c;--line:rgba(255,166,0,.14);--text:#f4ede6;--muted:#b6a99b;--grad:linear-gradient(135deg,var(--amber),var(--orange));--radius:20px}
+:root{--accent:#E85400;--accent-2:#FF7A1A;--amber:#FFA600;--bg:#FFFBF6;--bg-2:#FFF3E6;--card:#FFFFFF;--line:#EEDFCF;--text:#2A1E14;--muted:#6B5A4A;--link:#B8420A;--grad:linear-gradient(135deg,var(--amber),#FF5E00);--radius:16px}
 *{box-sizing:border-box}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:var(--amber);text-decoration:none}a:hover{text-decoration:underline}
-h1,h2,h3{line-height:1.2;margin:0}
-section{padding:44px 16px}section.tight{padding-top:0}
-.wrap{max-width:1080px;margin:0 auto}
-header.nav{position:sticky;top:0;z-index:50;backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);background:rgba(20,16,13,.82);border-bottom:1px solid var(--line)}
-.nav-inner{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:10px 16px;position:relative}
-.brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:700;font-size:18px}
-.brand:hover{text-decoration:none}.brand img{border-radius:9px}
-.nav-cta{margin-left:auto;background:var(--grad);color:#1a1208!important;padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
-.nav-cta:hover{text-decoration:none;filter:brightness(1.05)}
-.menu summary{list-style:none;cursor:pointer;color:var(--muted);font-weight:600;font-size:15px;padding:8px 12px;border:1px solid var(--line);border-radius:999px}
-.menu summary::-webkit-details-marker{display:none}
-.menu[open] summary{color:var(--text)}
-.menu-panel{position:absolute;top:100%;right:16px;left:16px;max-width:640px;margin:6px 0 0 auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
-.menu-panel>nav:first-child{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:2px}
-.menu-panel>nav:first-child a{color:var(--text);padding:8px 10px;border-radius:10px;font-size:15px}
-.menu-panel>nav:first-child a:hover,.menu-panel>nav:first-child a[aria-current]{background:var(--card-2);text-decoration:none}
-.langs-label{color:var(--muted);font-size:13px;margin:12px 0 0 10px}
-.lang-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.lang-row a{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--muted)}
-.lang-row a[aria-current]{color:var(--text);border-color:rgba(255,166,0,.5)}
-.hero{padding-top:44px}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
-.crumbs{color:var(--muted);font-size:14px;margin:0 0 10px}
-.hero h1{font-size:44px;font-weight:800;letter-spacing:-1px;margin-bottom:16px}
-.lead{font-size:19px;color:var(--text);opacity:.92;margin:0 0 26px}
-.updated{color:var(--muted);font-size:13px;margin:14px 0 0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--link)}a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.2;margin:0;color:var(--text)}
+section{padding:36px 16px}
+.wrap{max-width:1040px;margin:0 auto}
+/* En-tête : une ligne marque / langue / bouton, puis le menu, toujours visible */
+.site-head{position:sticky;top:0;z-index:50;background:rgba(255,251,246,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.head-row{max-width:1040px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:10px 16px 6px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:800;font-size:18px;text-decoration:none;margin-right:auto}
+.brand:hover{color:var(--text)}.brand img{border-radius:9px}
+.lang-menu{position:relative;z-index:60}
+.lang-menu summary{list-style:none;display:flex;align-items:center;gap:6px;cursor:pointer;color:var(--text);font-size:15px;font-weight:600;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.lang-menu summary::-webkit-details-marker{display:none}
+.lang-menu summary:hover{border-color:var(--accent)}
+.lang-menu .chev{opacity:.6}
+.lang-list{position:absolute;z-index:61;right:0;top:calc(100% + 6px);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;min-width:170px;box-shadow:0 12px 30px rgba(60,30,0,.12);display:flex;flex-direction:column}
+.lang-list a{padding:8px 12px;border-radius:8px;color:var(--text);text-decoration:none;font-size:15px}
+.lang-list a:hover{background:var(--bg-2)}
+.lang-list a[aria-current]{font-weight:700;color:var(--accent)}
+.head-cta{background:var(--accent);color:#fff;padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
+.head-cta:hover{background:#C94800;color:#fff}
+.topnav{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.topnav::-webkit-scrollbar{display:none}
+.topnav-inner{max-width:1040px;margin:0 auto;display:flex;gap:4px;padding:2px 12px 8px;white-space:nowrap}
+.topnav a{color:var(--muted);text-decoration:none;font-size:15px;font-weight:600;padding:6px 10px;border-radius:8px}
+.topnav a:hover{color:var(--text);background:var(--bg-2)}
+.topnav a[aria-current]{color:var(--accent);background:var(--bg-2)}
+/* Haut de page */
+.hero{padding-top:32px}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:36px;align-items:center}
+.crumbs{color:var(--muted);font-size:14px;margin:0 0 8px}
+.crumbs a{color:var(--muted)}
+.hero h1{font-size:40px;font-weight:800;letter-spacing:-.6px;margin-bottom:14px}
+.lead{font-size:19px;margin:0 0 22px}
+.updated{color:var(--muted);font-size:13px;margin:12px 0 0}
 .shot{margin:0;text-align:center}
-.shot img{width:100%;max-width:300px;height:auto;border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.55);border:1px solid var(--line)}
-.appstore{display:inline-flex;align-items:center;gap:12px;background:#000;color:#fff!important;padding:12px 20px 12px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.18)}
-.appstore:hover{text-decoration:none;filter:brightness(1.15)}
-.appstore svg{width:26px;height:26px;fill:#fff}
+.shot img{width:100%;max-width:260px;height:auto;border-radius:22px;box-shadow:0 14px 34px rgba(60,30,0,.18)}
+.appstore{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff!important;padding:10px 18px 10px 14px;border-radius:12px;text-decoration:none}
+.appstore:hover{background:#222}
+.appstore svg{width:24px;height:24px;fill:#fff}
 .appstore .small{font-size:11px;line-height:1;opacity:.85;display:block;margin-bottom:3px}
-.appstore .big{font-size:20px;font-weight:600;line-height:1}
-.pill-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-.price-pill{font-size:14px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-align:center}
-.stat .num{font-size:30px;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.stat .lbl{font-size:13px;color:var(--muted)}
-.prose{max-width:820px}
-.prose h2,.sec-title{font-size:28px;font-weight:800;letter-spacing:-.4px;margin-bottom:14px}
-.prose h3{font-size:19px;margin:22px 0 8px}
-.prose p,.prose li{color:#e6ddd4;font-size:17px}
+.appstore .big{font-size:19px;font-weight:600;line-height:1}
+.pill-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.price-pill{font-size:14px;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-align:center}
+.stat .num{font-size:28px;font-weight:800;color:var(--accent)}
+.stat .lbl{font-size:14px;color:var(--muted)}
+/* Texte et leçons */
+.prose{max-width:800px}
+.prose h2,.sec-title{font-size:26px;font-weight:800;letter-spacing:-.3px;margin-bottom:12px}
+.prose h3{font-size:19px;margin:20px 0 8px}
+.prose p,.prose li{font-size:17px}
 .prose ul,.prose ol{padding-left:22px}
-.prose table{width:100%;border-collapse:collapse;margin:14px 0;font-size:16px;display:block;overflow-x:auto}
-.prose th,.prose td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-.prose th{background:var(--card);color:var(--text)}
-.split{display:grid;grid-template-columns:1fr 260px;gap:36px;align-items:start}
-.note{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:12px;padding:14px 16px;margin:16px 0}
-.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.topic{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;color:var(--text)}
-.topic:hover{text-decoration:none;background:var(--card-2);border-color:rgba(255,166,0,.4)}
-.topic h3{font-size:18px;margin-bottom:6px;color:var(--amber)}
+.prose li{margin-bottom:4px}
+.prose table{width:100%;border-collapse:collapse;margin:14px 0;font-size:16px;background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+.prose th,.prose td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.prose th{background:var(--bg-2);font-weight:700}
+.prose tr:last-child td{border-bottom:0}
+.lesson{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-top:4px}
+.lesson-fig{margin:16px 0;padding:12px 8px;background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow-x:auto;text-align:center}
+.lesson-fig .row{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;align-items:flex-end}
+.lesson-fig svg{max-width:100%;height:auto}
+.lesson-fig figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+.remember{background:#FFF1E4;border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;margin:16px 0}
+.remember strong:first-child{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:2px}
+.note{background:#FFF1E4;border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;margin:16px 0}
+.rcards{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:16px 0}
+.rcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.rcard svg{width:100%;max-width:120px;height:auto}
+.rcard strong{font-size:15px}.rcard span{font-size:14px;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 240px;gap:32px;align-items:start}
+.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.topic{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;color:var(--text);text-decoration:none}
+.topic:hover{border-color:var(--accent);color:var(--text)}
+.topic h3{font-size:17px;margin-bottom:4px;color:var(--accent)}
 .topic p{color:var(--muted);font-size:15px;margin:0}
-.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:8px}
 .faq summary{cursor:pointer;font-weight:700;font-size:17px}
-.faq details>div{color:#e6ddd4;margin-top:8px}
-.faq details>div p{margin:0 0 8px}
-.facts{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(2,1fr);gap:8px 24px}
-.facts li{border-bottom:1px solid var(--line);padding:6px 0;font-size:16px!important}
-.facts strong{color:var(--amber);margin-right:6px}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;margin-bottom:18px}
-.panel h2{font-size:22px;margin-bottom:12px}.panel p{color:var(--muted);margin:0 0 10px}
-.contact-btn{display:inline-block;background:var(--grad);color:#1a1208;font-weight:700;padding:11px 22px;border-radius:999px}
-.final{text-align:center;background:var(--grad);border-radius:28px;padding:48px 24px;color:#1a1208;margin:0 auto;max-width:1080px}
-.final h2{font-size:30px;font-weight:800;margin-bottom:10px}
-.final p{font-size:18px;opacity:.85;margin:0 auto 24px;max-width:520px}
-.final .appstore{background:#1a1208}
-footer.site{border-top:1px solid var(--line);padding:32px 16px;color:var(--muted);font-size:14px}
-.foot-inner{max-width:1080px;margin:0 auto}
-.foot-inner a{color:var(--muted)}
-.foot-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:18px}
+.faq details>div{margin-top:6px}
+.faq details>div p{margin:0 0 6px}
+.facts{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(2,1fr);gap:0 24px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:8px 18px!important}
+.facts li{border-bottom:1px solid var(--line);padding:8px 0;font-size:16px!important;margin:0}
+.facts strong{margin-right:6px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:16px}
+.panel h2{font-size:22px;margin-bottom:10px}.panel p{color:var(--muted);margin:0 0 10px}
+.contact-btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:10px 20px;border-radius:999px;text-decoration:none}
+.contact-btn:hover{color:#fff;background:#C94800}
+.final{text-align:center;background:var(--bg-2);border:1px solid var(--line);border-radius:20px;padding:36px 20px;margin:0 auto;max-width:1040px}
+.final h2{font-size:26px;font-weight:800;margin-bottom:8px}
+.final p{font-size:17px;color:var(--muted);margin:0 auto 20px;max-width:520px}
+footer.site{border-top:1px solid var(--line);padding:28px 16px;color:var(--muted);font-size:14px;background:var(--bg-2)}
+.foot-inner{max-width:1040px;margin:0 auto}
+.foot-inner a{color:var(--muted);text-decoration:none}.foot-inner a:hover{color:var(--accent)}
+.foot-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:14px}
+.foot-cols strong{color:var(--text)}
 .foot-cols a{display:block;padding:2px 0}
-@media (max-width:860px){.hero-grid,.split{grid-template-columns:1fr;gap:24px}.hero h1{font-size:34px}.lead{font-size:18px}.topics{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.shot img{max-width:240px}.foot-cols{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.topics,.facts{grid-template-columns:1fr}.prose h2,.sec-title{font-size:24px}.brand span{display:none}}
+@media (max-width:860px){.hero-grid,.split{grid-template-columns:1fr;gap:20px}.hero h1{font-size:31px}.lead{font-size:18px}.topics{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.shot img{max-width:210px}.foot-cols{grid-template-columns:1fr 1fr}.rcards{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:900px){.topnav{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}.topnav-inner{padding-right:40px}}
+@media (max-width:560px){.prose th,.prose td{padding:8px;font-size:15px;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}.topics,.facts{grid-template-columns:1fr}.prose h2,.sec-title{font-size:23px}.brand span{display:none}.lesson{padding:16px}.rcards{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
-<header class="nav">
-  <div class="nav-inner">
+<header class="site-head">
+  <div class="head-row">
     <a class="brand" href="/de/"><img src="/assets/app-icon.png" alt="" width="36" height="36" /><span>Zebra Music</span></a>
-    <a class="nav-cta" href="https://apps.apple.com/de/app/zebra-read-music-theory/id6756319231">Laden</a>
-    <details class="menu"><summary>Menü</summary>
-      <div class="menu-panel"><nav><a href="/de/noten-lesen-lernen/">Noten lesen lernen</a><a href="/de/bassschluessel/">Bassschlüssel lesen</a><a href="/de/rhythmus/">Rhythmus</a><a href="/de/gehoerbildung/">Gehörbildung</a><a href="/de/tonleitern-akkorde-vorzeichen/">Tonleitern, Akkorde, Vorzeichen</a><a href="/de/noten-lernen-kinder/">Noten lernen für Kinder</a><a href="/de/midi-keyboard/">Auf deinem Klavier spielen (MIDI)</a><a href="/de/faq/">Häufige Fragen</a></nav>
-      <p class="langs-label">Sprachen</p><nav class="lang-row"><a href="/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de" aria-current="true">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a></nav></div>
+    <details class="lang-menu"><summary aria-label="Sprachen"><svg class="globe" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.8 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.8-3.9-9.5S9.4 5.2 12 2.5z"/></svg><span>Deutsch</span><svg class="chev" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <nav class="lang-list"><a href="/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de" aria-current="true">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a></nav>
     </details>
+    <a class="head-cta" href="https://apps.apple.com/de/app/zebra-read-music-theory/id6756319231">Laden</a>
   </div>
+  <nav class="topnav" aria-label="Menü"><div class="topnav-inner"><a href="/de/" aria-current="page">Start</a><a href="/de/noten-lesen-lernen/">Noten lesen</a><a href="/de/bassschluessel/">Bassschlüssel</a><a href="/de/rhythmus/">Rhythmus</a><a href="/de/gehoerbildung/">Gehörbildung</a><a href="/de/tonleitern-akkorde-vorzeichen/">Tonleitern &amp; Akkorde</a><a href="/de/noten-lernen-kinder/">Für Kinder</a><a href="/de/midi-keyboard/">Klavier (MIDI)</a><a href="/de/faq/">FAQ</a></div></nav>
 </header>
 <main>
 <section class="hero"><div class="wrap hero-grid"><div>
-<h1>Noten lesen lernen und Musiktheorie, spielerisch</h1>
+<h1>Spielerisch Noten lesen und Musiktheorie lernen</h1>
 <p class="lead">Zebra ist eine <strong>kostenlose</strong> App für iPhone und iPad, mit der du Noten lesen, Rhythmus und Musiktheorie lernst, fünf Minuten am Tag. Sie hat 10 Spiele, 52 Lektionen und über 600 Level, im Violin- und im Bassschlüssel, auf dem Bildschirm oder auf deinem echten Klavier. Keine Werbung, kein Abo, kein Konto.</p>
 <div class="pill-row"><a class="appstore" href="https://apps.apple.com/de/app/zebra-read-music-theory/id6756319231"><svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><span class="small">Laden im</span><span class="big">App Store</span></span></a><span class="price-pill">Kostenlos · Ohne Werbung · iPhone &amp; iPad</span></div>
 <p class="updated">Aktualisiert am 4. Dezember 2026 · Zebra 1.24</p>
 </div><figure class="shot"><img src="/assets/screens/de/03_jeux.jpg" width="540" height="1174" loading="lazy" alt="Die Spiele von Zebra auf dem iPhone" /></figure></div></section>
-<section class="tight"><div class="wrap"><div class="stats"><div class="stat"><div class="num">10</div><div class="lbl">Spiele</div></div><div class="stat"><div class="num">52</div><div class="lbl">Lektionen</div></div><div class="stat"><div class="num">600+</div><div class="lbl">Level</div></div><div class="stat"><div class="num">0 €</div><div class="lbl">für immer</div></div></div></div></section>
+<section class="tight"><div class="wrap"><div class="stats"><div class="stat"><div class="num">10</div><div class="lbl">Spiele</div></div><div class="stat"><div class="num">52</div><div class="lbl">Lektionen</div></div><div class="stat"><div class="num">600+</div><div class="lbl">Level</div></div><div class="stat"><div class="num">0 €</div><div class="lbl">kostenlos</div></div></div></div></section>
 <section><div class="wrap prose"><h2>Die 10 Spiele von Zebra</h2>
 <p>Die Spiele gehen vom einfachsten zum anspruchsvollsten. Jedes steigt sanft an, und die Spielweise ändert sich, wenn du besser wirst.</p>
 <ol>
@@ -172,5 +196,6 @@ footer.site{border-top:1px solid var(--line);padding:32px 16px;color:var(--muted
 <section><div class="final"><h2>Eine Runde dauert eine Minute</h2><p>Lade Zebra und spiel deine erste Runde: Du siehst schnell, wo du stehst.</p><a class="appstore" href="https://apps.apple.com/de/app/zebra-read-music-theory/id6756319231"><svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><span class="small">Laden im</span><span class="big">App Store</span></span></a></div></section>
 </main>
 <footer class="site"><div class="foot-inner"><div class="foot-cols"><div><strong>Zebra Music</strong><a href="/de/noten-lesen-lernen/">Noten lesen lernen</a><a href="/de/bassschluessel/">Bassschlüssel lesen</a><a href="/de/rhythmus/">Rhythmus</a><a href="/de/gehoerbildung/">Gehörbildung</a><a href="/de/tonleitern-akkorde-vorzeichen/">Tonleitern, Akkorde, Vorzeichen</a><a href="/de/noten-lernen-kinder/">Noten lernen für Kinder</a><a href="/de/midi-keyboard/">Auf deinem Klavier spielen (MIDI)</a><a href="/de/faq/">Häufige Fragen</a></div><div><strong>Sprachen</strong><a href="/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a></div><div><strong>Hilfe</strong><a href="/de/#support">Support</a><a href="/de/#privacy">Datenschutz</a><a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></div></div><p>© 2026 Zebra Music. Apple, das Apple Logo, iPhone und iPad sind Marken der Apple Inc. App Store ist eine Dienstleistungsmarke der Apple Inc.</p></div></footer>
+<script>document.addEventListener("click",function(e){document.querySelectorAll("details.lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.open=false;});});</script>
 </body>
 </html>

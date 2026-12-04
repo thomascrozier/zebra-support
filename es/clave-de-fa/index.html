@@ -27,97 +27,121 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Zebra", "alternateName": "Zebra Music", "url": "https://zebra-musicapp.com/", "description": "Zebra es una app gratis para iPhone y iPad para aprender solfeo y teoría musical: leer notas en clave de sol y clave de fa, ritmo, oído musical, intervalos, escalas, acordes y armaduras, con 10 juegos y 52 lecciones. Sin anuncios, sin suscripción, sin cuenta.", "operatingSystem": "iOS 17.6+", "applicationCategory": "EducationalApplication", "applicationSubCategory": "Music education", "softwareVersion": "1.24", "dateModified": "2026-12-04", "inLanguage": ["en", "fr", "de", "es", "it"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "downloadUrl": "https://apps.apple.com/app/id6756319231", "installUrl": "https://apps.apple.com/app/id6756319231", "image": "https://zebra-musicapp.com/assets/app-icon.png", "screenshot": "https://zebra-musicapp.com/assets/screens/es/03_jeux.jpg", "publisher": {"@type": "Organization", "name": "Zebra Music", "url": "https://zebra-musicapp.com/", "email": "zebra.music@outlook.fr"}, "mainEntityOfPage": "https://zebra-musicapp.com/es/clave-de-fa/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Por qué cuesta más la clave de fa?", "acceptedAnswer": {"@type": "Answer", "text": "Porque casi siempre se aprende después de la clave de sol, y las mismas posiciones tienen otros nombres. Es cuestión de costumbre: con unos minutos al día, la clave de fa se lee tan rápido como la de sol."}}, {"@type": "Question", "name": "¿Qué instrumentos leen en clave de fa?", "acceptedAnswer": {"@type": "Answer", "text": "La mano izquierda del piano, el violonchelo, el contrabajo, el bajo, el fagot, el trombón, la tuba y las voces graves."}}]}</script>
 <style>
-:root{--orange:#FF5E00;--amber:#FFA600;--bg:#14100d;--bg-2:#1c1713;--card:#221c17;--card-2:#2a221c;--line:rgba(255,166,0,.14);--text:#f4ede6;--muted:#b6a99b;--grad:linear-gradient(135deg,var(--amber),var(--orange));--radius:20px}
+:root{--accent:#E85400;--accent-2:#FF7A1A;--amber:#FFA600;--bg:#FFFBF6;--bg-2:#FFF3E6;--card:#FFFFFF;--line:#EEDFCF;--text:#2A1E14;--muted:#6B5A4A;--link:#B8420A;--grad:linear-gradient(135deg,var(--amber),#FF5E00);--radius:16px}
 *{box-sizing:border-box}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:var(--amber);text-decoration:none}a:hover{text-decoration:underline}
-h1,h2,h3{line-height:1.2;margin:0}
-section{padding:44px 16px}section.tight{padding-top:0}
-.wrap{max-width:1080px;margin:0 auto}
-header.nav{position:sticky;top:0;z-index:50;backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);background:rgba(20,16,13,.82);border-bottom:1px solid var(--line)}
-.nav-inner{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:10px 16px;position:relative}
-.brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:700;font-size:18px}
-.brand:hover{text-decoration:none}.brand img{border-radius:9px}
-.nav-cta{margin-left:auto;background:var(--grad);color:#1a1208!important;padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
-.nav-cta:hover{text-decoration:none;filter:brightness(1.05)}
-.menu summary{list-style:none;cursor:pointer;color:var(--muted);font-weight:600;font-size:15px;padding:8px 12px;border:1px solid var(--line);border-radius:999px}
-.menu summary::-webkit-details-marker{display:none}
-.menu[open] summary{color:var(--text)}
-.menu-panel{position:absolute;top:100%;right:16px;left:16px;max-width:640px;margin:6px 0 0 auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
-.menu-panel>nav:first-child{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:2px}
-.menu-panel>nav:first-child a{color:var(--text);padding:8px 10px;border-radius:10px;font-size:15px}
-.menu-panel>nav:first-child a:hover,.menu-panel>nav:first-child a[aria-current]{background:var(--card-2);text-decoration:none}
-.langs-label{color:var(--muted);font-size:13px;margin:12px 0 0 10px}
-.lang-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.lang-row a{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--muted)}
-.lang-row a[aria-current]{color:var(--text);border-color:rgba(255,166,0,.5)}
-.hero{padding-top:44px}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
-.crumbs{color:var(--muted);font-size:14px;margin:0 0 10px}
-.hero h1{font-size:44px;font-weight:800;letter-spacing:-1px;margin-bottom:16px}
-.lead{font-size:19px;color:var(--text);opacity:.92;margin:0 0 26px}
-.updated{color:var(--muted);font-size:13px;margin:14px 0 0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--link)}a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.2;margin:0;color:var(--text)}
+section{padding:36px 16px}
+.wrap{max-width:1040px;margin:0 auto}
+/* En-tête : une ligne marque / langue / bouton, puis le menu, toujours visible */
+.site-head{position:sticky;top:0;z-index:50;background:rgba(255,251,246,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.head-row{max-width:1040px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:10px 16px 6px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:800;font-size:18px;text-decoration:none;margin-right:auto}
+.brand:hover{color:var(--text)}.brand img{border-radius:9px}
+.lang-menu{position:relative;z-index:60}
+.lang-menu summary{list-style:none;display:flex;align-items:center;gap:6px;cursor:pointer;color:var(--text);font-size:15px;font-weight:600;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.lang-menu summary::-webkit-details-marker{display:none}
+.lang-menu summary:hover{border-color:var(--accent)}
+.lang-menu .chev{opacity:.6}
+.lang-list{position:absolute;z-index:61;right:0;top:calc(100% + 6px);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;min-width:170px;box-shadow:0 12px 30px rgba(60,30,0,.12);display:flex;flex-direction:column}
+.lang-list a{padding:8px 12px;border-radius:8px;color:var(--text);text-decoration:none;font-size:15px}
+.lang-list a:hover{background:var(--bg-2)}
+.lang-list a[aria-current]{font-weight:700;color:var(--accent)}
+.head-cta{background:var(--accent);color:#fff;padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
+.head-cta:hover{background:#C94800;color:#fff}
+.topnav{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.topnav::-webkit-scrollbar{display:none}
+.topnav-inner{max-width:1040px;margin:0 auto;display:flex;gap:4px;padding:2px 12px 8px;white-space:nowrap}
+.topnav a{color:var(--muted);text-decoration:none;font-size:15px;font-weight:600;padding:6px 10px;border-radius:8px}
+.topnav a:hover{color:var(--text);background:var(--bg-2)}
+.topnav a[aria-current]{color:var(--accent);background:var(--bg-2)}
+/* Haut de page */
+.hero{padding-top:32px}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:36px;align-items:center}
+.crumbs{color:var(--muted);font-size:14px;margin:0 0 8px}
+.crumbs a{color:var(--muted)}
+.hero h1{font-size:40px;font-weight:800;letter-spacing:-.6px;margin-bottom:14px}
+.lead{font-size:19px;margin:0 0 22px}
+.updated{color:var(--muted);font-size:13px;margin:12px 0 0}
 .shot{margin:0;text-align:center}
-.shot img{width:100%;max-width:300px;height:auto;border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.55);border:1px solid var(--line)}
-.appstore{display:inline-flex;align-items:center;gap:12px;background:#000;color:#fff!important;padding:12px 20px 12px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.18)}
-.appstore:hover{text-decoration:none;filter:brightness(1.15)}
-.appstore svg{width:26px;height:26px;fill:#fff}
+.shot img{width:100%;max-width:260px;height:auto;border-radius:22px;box-shadow:0 14px 34px rgba(60,30,0,.18)}
+.appstore{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff!important;padding:10px 18px 10px 14px;border-radius:12px;text-decoration:none}
+.appstore:hover{background:#222}
+.appstore svg{width:24px;height:24px;fill:#fff}
 .appstore .small{font-size:11px;line-height:1;opacity:.85;display:block;margin-bottom:3px}
-.appstore .big{font-size:20px;font-weight:600;line-height:1}
-.pill-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-.price-pill{font-size:14px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-align:center}
-.stat .num{font-size:30px;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.stat .lbl{font-size:13px;color:var(--muted)}
-.prose{max-width:820px}
-.prose h2,.sec-title{font-size:28px;font-weight:800;letter-spacing:-.4px;margin-bottom:14px}
-.prose h3{font-size:19px;margin:22px 0 8px}
-.prose p,.prose li{color:#e6ddd4;font-size:17px}
+.appstore .big{font-size:19px;font-weight:600;line-height:1}
+.pill-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.price-pill{font-size:14px;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-align:center}
+.stat .num{font-size:28px;font-weight:800;color:var(--accent)}
+.stat .lbl{font-size:14px;color:var(--muted)}
+/* Texte et leçons */
+.prose{max-width:800px}
+.prose h2,.sec-title{font-size:26px;font-weight:800;letter-spacing:-.3px;margin-bottom:12px}
+.prose h3{font-size:19px;margin:20px 0 8px}
+.prose p,.prose li{font-size:17px}
 .prose ul,.prose ol{padding-left:22px}
-.prose table{width:100%;border-collapse:collapse;margin:14px 0;font-size:16px;display:block;overflow-x:auto}
-.prose th,.prose td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-.prose th{background:var(--card);color:var(--text)}
-.split{display:grid;grid-template-columns:1fr 260px;gap:36px;align-items:start}
-.note{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:12px;padding:14px 16px;margin:16px 0}
-.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.topic{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;color:var(--text)}
-.topic:hover{text-decoration:none;background:var(--card-2);border-color:rgba(255,166,0,.4)}
-.topic h3{font-size:18px;margin-bottom:6px;color:var(--amber)}
+.prose li{margin-bottom:4px}
+.prose table{width:100%;border-collapse:collapse;margin:14px 0;font-size:16px;background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+.prose th,.prose td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.prose th{background:var(--bg-2);font-weight:700}
+.prose tr:last-child td{border-bottom:0}
+.lesson{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-top:4px}
+.lesson-fig{margin:16px 0;padding:12px 8px;background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow-x:auto;text-align:center}
+.lesson-fig .row{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;align-items:flex-end}
+.lesson-fig svg{max-width:100%;height:auto}
+.lesson-fig figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+.remember{background:#FFF1E4;border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;margin:16px 0}
+.remember strong:first-child{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:2px}
+.note{background:#FFF1E4;border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;margin:16px 0}
+.rcards{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:16px 0}
+.rcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.rcard svg{width:100%;max-width:120px;height:auto}
+.rcard strong{font-size:15px}.rcard span{font-size:14px;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 240px;gap:32px;align-items:start}
+.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.topic{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;color:var(--text);text-decoration:none}
+.topic:hover{border-color:var(--accent);color:var(--text)}
+.topic h3{font-size:17px;margin-bottom:4px;color:var(--accent)}
 .topic p{color:var(--muted);font-size:15px;margin:0}
-.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:8px}
 .faq summary{cursor:pointer;font-weight:700;font-size:17px}
-.faq details>div{color:#e6ddd4;margin-top:8px}
-.faq details>div p{margin:0 0 8px}
-.facts{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(2,1fr);gap:8px 24px}
-.facts li{border-bottom:1px solid var(--line);padding:6px 0;font-size:16px!important}
-.facts strong{color:var(--amber);margin-right:6px}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;margin-bottom:18px}
-.panel h2{font-size:22px;margin-bottom:12px}.panel p{color:var(--muted);margin:0 0 10px}
-.contact-btn{display:inline-block;background:var(--grad);color:#1a1208;font-weight:700;padding:11px 22px;border-radius:999px}
-.final{text-align:center;background:var(--grad);border-radius:28px;padding:48px 24px;color:#1a1208;margin:0 auto;max-width:1080px}
-.final h2{font-size:30px;font-weight:800;margin-bottom:10px}
-.final p{font-size:18px;opacity:.85;margin:0 auto 24px;max-width:520px}
-.final .appstore{background:#1a1208}
-footer.site{border-top:1px solid var(--line);padding:32px 16px;color:var(--muted);font-size:14px}
-.foot-inner{max-width:1080px;margin:0 auto}
-.foot-inner a{color:var(--muted)}
-.foot-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:18px}
+.faq details>div{margin-top:6px}
+.faq details>div p{margin:0 0 6px}
+.facts{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(2,1fr);gap:0 24px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:8px 18px!important}
+.facts li{border-bottom:1px solid var(--line);padding:8px 0;font-size:16px!important;margin:0}
+.facts strong{margin-right:6px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:16px}
+.panel h2{font-size:22px;margin-bottom:10px}.panel p{color:var(--muted);margin:0 0 10px}
+.contact-btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:10px 20px;border-radius:999px;text-decoration:none}
+.contact-btn:hover{color:#fff;background:#C94800}
+.final{text-align:center;background:var(--bg-2);border:1px solid var(--line);border-radius:20px;padding:36px 20px;margin:0 auto;max-width:1040px}
+.final h2{font-size:26px;font-weight:800;margin-bottom:8px}
+.final p{font-size:17px;color:var(--muted);margin:0 auto 20px;max-width:520px}
+footer.site{border-top:1px solid var(--line);padding:28px 16px;color:var(--muted);font-size:14px;background:var(--bg-2)}
+.foot-inner{max-width:1040px;margin:0 auto}
+.foot-inner a{color:var(--muted);text-decoration:none}.foot-inner a:hover{color:var(--accent)}
+.foot-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:14px}
+.foot-cols strong{color:var(--text)}
 .foot-cols a{display:block;padding:2px 0}
-@media (max-width:860px){.hero-grid,.split{grid-template-columns:1fr;gap:24px}.hero h1{font-size:34px}.lead{font-size:18px}.topics{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.shot img{max-width:240px}.foot-cols{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.topics,.facts{grid-template-columns:1fr}.prose h2,.sec-title{font-size:24px}.brand span{display:none}}
+@media (max-width:860px){.hero-grid,.split{grid-template-columns:1fr;gap:20px}.hero h1{font-size:31px}.lead{font-size:18px}.topics{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.shot img{max-width:210px}.foot-cols{grid-template-columns:1fr 1fr}.rcards{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:900px){.topnav{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}.topnav-inner{padding-right:40px}}
+@media (max-width:560px){.prose th,.prose td{padding:8px;font-size:15px;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}.topics,.facts{grid-template-columns:1fr}.prose h2,.sec-title{font-size:23px}.brand span{display:none}.lesson{padding:16px}.rcards{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
-<header class="nav">
-  <div class="nav-inner">
+<header class="site-head">
+  <div class="head-row">
     <a class="brand" href="/es/"><img src="/assets/app-icon.png" alt="" width="36" height="36" /><span>Zebra Music</span></a>
-    <a class="nav-cta" href="https://apps.apple.com/es/app/zebra-read-music-theory/id6756319231">Descargar</a>
-    <details class="menu"><summary>Menú</summary>
-      <div class="menu-panel"><nav><a href="/es/leer-partituras/">Leer partituras</a><a href="/es/clave-de-fa/" aria-current="page">Clave de fa</a><a href="/es/ritmo/">El ritmo</a><a href="/es/oido-musical/">Oído musical</a><a href="/es/escalas-acordes-armaduras/">Escalas, acordes y armaduras</a><a href="/es/solfeo-para-ninos/">Solfeo para niños</a><a href="/es/teclado-midi/">Toca en tu piano (MIDI)</a><a href="/es/preguntas-frecuentes/">Preguntas frecuentes</a></nav>
-      <p class="langs-label">Idiomas</p><nav class="lang-row"><a href="/bass-clef/" hreflang="en" lang="en">English</a><a href="/fr/cle-de-fa/" hreflang="fr" lang="fr">Français</a><a href="/de/bassschluessel/" hreflang="de" lang="de">Deutsch</a><a href="/es/clave-de-fa/" hreflang="es" lang="es" aria-current="true">Español</a><a href="/it/chiave-di-basso/" hreflang="it" lang="it">Italiano</a></nav></div>
+    <details class="lang-menu"><summary aria-label="Idiomas"><svg class="globe" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.8 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.8-3.9-9.5S9.4 5.2 12 2.5z"/></svg><span>Español</span><svg class="chev" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <nav class="lang-list"><a href="/bass-clef/" hreflang="en" lang="en">English</a><a href="/fr/cle-de-fa/" hreflang="fr" lang="fr">Français</a><a href="/de/bassschluessel/" hreflang="de" lang="de">Deutsch</a><a href="/es/clave-de-fa/" hreflang="es" lang="es" aria-current="true">Español</a><a href="/it/chiave-di-basso/" hreflang="it" lang="it">Italiano</a></nav>
     </details>
+    <a class="head-cta" href="https://apps.apple.com/es/app/zebra-read-music-theory/id6756319231">Descargar</a>
   </div>
+  <nav class="topnav" aria-label="Menú"><div class="topnav-inner"><a href="/es/">Inicio</a><a href="/es/leer-partituras/">Leer partituras</a><a href="/es/clave-de-fa/" aria-current="page">Clave de fa</a><a href="/es/ritmo/">Ritmo</a><a href="/es/oido-musical/">Oído</a><a href="/es/escalas-acordes-armaduras/">Escalas y acordes</a><a href="/es/solfeo-para-ninos/">Niños</a><a href="/es/teclado-midi/">Piano (MIDI)</a><a href="/es/preguntas-frecuentes/">Preguntas</a></div></nav>
 </header>
 <main>
 <section class="hero"><div class="wrap hero-grid"><div>
@@ -127,14 +151,15 @@ footer.site{border-top:1px solid var(--line);padding:32px 16px;color:var(--muted
 <div class="pill-row"><a class="appstore" href="https://apps.apple.com/es/app/zebra-read-music-theory/id6756319231"><svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><span class="small">Descárgalo en el</span><span class="big">App Store</span></span></a><span class="price-pill">Gratis · Sin anuncios · iPhone y iPad</span></div>
 <p class="updated">Actualizado el 4 de diciembre de 2026 · Zebra 1.24</p>
 </div><figure class="shot"><img src="/assets/screens/es/06_partitions.jpg" width="540" height="1174" loading="lazy" alt="Una nota en clave de fa en Zebra" /></figure></div></section>
-<section><div class="wrap prose"><h2>Las notas en clave de fa</h2>
+<section><div class="wrap prose lesson"><h2>Las notas en clave de fa</h2>
 <p>La clave de fa sirve para los sonidos graves: la mano izquierda del piano, el violonchelo, el contrabajo, el fagot, el trombón, el bajo. Sus dos puntos rodean la 4.ª línea empezando por abajo: es el fa justo debajo del do central.</p>
-<table><tr><th>Clave de fa</th><th>De abajo arriba</th></tr>
-<tr><td>En las líneas</td><td>sol, si, re, fa, la</td></tr>
-<tr><td>En los espacios</td><td>la, do, mi, sol</td></tr></table>
-<p>El <strong>do central</strong> se escribe justo encima del pentagrama, en una línea adicional. Es el mismo do que en clave de sol se escribe debajo.</p></div></section>
-<section><div class="wrap prose"><h2>El truco para pasar de la clave de sol a la clave de fa</h2>
+<figure class="lesson-fig"><div class="row"><svg class="staff" viewBox="0 0 280 136" width="280" height="136" role="img" aria-label="En las líneas" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><line x1="4" y1="40" x2="276" y2="40" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="52" x2="276" y2="52" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="64" x2="276" y2="64" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="76" x2="276" y2="76" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="88" x2="276" y2="88" stroke="#5B4A3B" stroke-width="1.2"/><path d="M252 262C78 262 0 135 0 39C0 -41 42 -110 123 -110C186 -110 229 -66 229 -4C229 60 182 100 133 100C106 100 96 93 83 93C70 93 67 101 67 111C67 151 127 224 229 224C335 224 381 120 381 -37C381 -140 359 -260 297 -356C237 -449 134 -534 10 -605C1 -610 -5 -615 -5 -623C-5 -629 -1 -635 8 -635C13 -635 19 -633 25 -630C158 -565 286 -489 392 -375C479 -281 531 -159 531 -28C531 146 425 262 252 262ZM629 180C598 180 574 156 574 125C574 94 598 70 629 70C660 70 684 94 684 125C684 156 660 180 629 180ZM630 -71C599 -71 576 -94 576 -125C576 -156 599 -179 630 -179C661 -179 684 -156 684 -125C684 -94 661 -71 630 -71Z" transform="translate(10.0 52.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><text x="140.0" y="14" text-anchor="middle" font-size="13" font-weight="600" fill="#6B5A4A">En las líneas</text><path d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z" transform="translate(70.0 88.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><text x="74.0" y="126.0" text-anchor="middle" font-size="13" fill="#2A1E14">sol</text><path d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z" transform="translate(110.0 76.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><text x="114.0" y="126.0" text-anchor="middle" font-size="13" fill="#2A1E14">si</text><path d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z" transform="translate(150.0 64.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><text x="154.0" y="126.0" text-anchor="middle" font-size="13" fill="#2A1E14">re</text><path d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z" transform="translate(190.0 52.0) scale(0.0480 -0.0480)" fill="#E85400"/><text x="194.0" y="126.0" text-anchor="middle" font-size="13" fill="#E85400" font-weight="700">fa</text><path d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z" transform="translate(230.0 40.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><text x="234.0" y="126.0" text-anchor="middle" font-size="13" fill="#2A1E14">la</text></svg><svg class="staff" viewBox="0 0 240 136" width="240" height="136" role="img" aria-label="En los espacios" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><line x1="4" y1="40" x2="236" y2="40" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="52" x2="236" y2="52" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="64" x2="236" y2="64" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="76" x2="236" y2="76" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="88" x2="236" y2="88" stroke="#5B4A3B" stroke-width="1.2"/><path d="M252 262C78 262 0 135 0 39C0 -41 42 -110 123 -110C186 -110 229 -66 229 -4C229 60 182 100 133 100C106 100 96 93 83 93C70 93 67 101 67 111C67 151 127 224 229 224C335 224 381 120 381 -37C381 -140 359 -260 297 -356C237 -449 134 -534 10 -605C1 -610 -5 -615 -5 -623C-5 -629 -1 -635 8 -635C13 -635 19 -633 25 -630C158 -565 286 -489 392 -375C479 -281 531 -159 531 -28C531 146 425 262 252 262ZM629 180C598 180 574 156 574 125C574 94 598 70 629 70C660 70 684 94 684 125C684 156 660 180 629 180ZM630 -71C599 -71 576 -94 576 -125C576 -156 599 -179 630 -179C661 -179 684 -156 684 -125C684 -94 661 -71 630 -71Z" transform="translate(10.0 52.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><text x="120.0" y="14" text-anchor="middle" font-size="13" font-weight="600" fill="#6B5A4A">En los espacios</text><path d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z" transform="translate(70.0 82.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><text x="74.0" y="126.0" text-anchor="middle" font-size="13" fill="#2A1E14">la</text><path d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z" transform="translate(110.0 70.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><text x="114.0" y="126.0" text-anchor="middle" font-size="13" fill="#2A1E14">do</text><path d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z" transform="translate(150.0 58.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><text x="154.0" y="126.0" text-anchor="middle" font-size="13" fill="#2A1E14">mi</text><path d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z" transform="translate(190.0 46.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><text x="194.0" y="126.0" text-anchor="middle" font-size="13" fill="#2A1E14">sol</text></svg></div></figure>
+<p class="remember"><strong>Para recordar</strong>En las líneas: sol, si, re, fa, la. En los espacios: la, do, mi, sol.</p>
+<p>El <strong>do central</strong> se escribe justo encima del pentagrama, en una línea adicional. Es el mismo do que en clave de sol se escribe debajo.</p><figure class="lesson-fig"><div class="row"><svg class="staff" viewBox="0 0 130 136" width="130" height="136" role="img" aria-label="Clave de sol" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><line x1="4" y1="40" x2="126" y2="40" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="52" x2="126" y2="52" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="64" x2="126" y2="64" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="76" x2="126" y2="76" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="88" x2="126" y2="88" stroke="#5B4A3B" stroke-width="1.2"/><path d="M376 415C374 427 376 428 382 434C398 449 419 470 438 491C522 583 572 702 572 815C572 902 548 988 507 1048C492 1070 466 1098 455 1098C441 1098 410 1072 390 1050C316 968 292 843 292 739C292 681 299 616 306 575C308 563 309 561 297 551C233 498 164 437 112 373C43 287 0 194 0 87C0 -87 119 -252 364 -252C387 -252 413 -250 433 -246C444 -244 446 -243 448 -255C460 -322 475 -409 475 -456C475 -604 375 -622 316 -622C262 -622 236 -606 236 -593C236 -586 245 -583 268 -576C299 -567 335 -540 335 -482C335 -427 300 -380 239 -380C172 -380 132 -433 132 -495C132 -560 171 -658 322 -658C389 -658 519 -628 519 -458C519 -401 501 -306 490 -244C488 -232 489 -233 503 -227C604 -187 671 -102 671 11C671 139 577 252 430 252C404 252 404 252 401 270ZM470 943C503 943 530 916 530 861C530 792 497 728 419 650C403 634 379 611 356 591C349 585 345 586 343 599C339 625 337 659 337 691C337 847 409 943 470 943ZM361 262C364 243 364 244 346 238C258 208 201 129 201 44C201 -46 248 -110 316 -133C324 -136 336 -139 343 -139C351 -139 355 -134 355 -128C355 -121 347 -118 340 -115C298 -97 268 -54 268 -8C268 49 307 92 368 109C384 113 386 112 388 101L438 -197C440 -208 439 -208 424 -211C408 -214 388 -216 368 -216C193 -216 80 -119 80 20C80 79 90 158 173 252C233 319 279 356 326 394C336 402 338 401 340 390ZM430 103C428 115 429 118 441 117C522 110 589 42 589 -46C589 -109 551 -160 495 -188C483 -194 481 -194 479 -182Z" transform="translate(10.0 76.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><line x1="69.0" y1="100.0" x2="94.0" y2="100.0" stroke="#5B4A3B" stroke-width="1.4"/><path d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z" transform="translate(74.0 100.0) scale(0.0480 -0.0480)" fill="#E85400"/><text x="78.0" y="126.0" text-anchor="middle" font-size="13" fill="#E85400" font-weight="700">do central</text><text x="65.0" y="14" text-anchor="middle" font-size="13" font-weight="600" fill="#6B5A4A">Clave de sol</text></svg><svg class="staff" viewBox="0 0 130 136" width="130" height="136" role="img" aria-label="Clave de fa" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><line x1="4" y1="40" x2="126" y2="40" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="52" x2="126" y2="52" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="64" x2="126" y2="64" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="76" x2="126" y2="76" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="88" x2="126" y2="88" stroke="#5B4A3B" stroke-width="1.2"/><path d="M252 262C78 262 0 135 0 39C0 -41 42 -110 123 -110C186 -110 229 -66 229 -4C229 60 182 100 133 100C106 100 96 93 83 93C70 93 67 101 67 111C67 151 127 224 229 224C335 224 381 120 381 -37C381 -140 359 -260 297 -356C237 -449 134 -534 10 -605C1 -610 -5 -615 -5 -623C-5 -629 -1 -635 8 -635C13 -635 19 -633 25 -630C158 -565 286 -489 392 -375C479 -281 531 -159 531 -28C531 146 425 262 252 262ZM629 180C598 180 574 156 574 125C574 94 598 70 629 70C660 70 684 94 684 125C684 156 660 180 629 180ZM630 -71C599 -71 576 -94 576 -125C576 -156 599 -179 630 -179C661 -179 684 -156 684 -125C684 -94 661 -71 630 -71Z" transform="translate(10.0 52.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><line x1="69.0" y1="28.0" x2="94.0" y2="28.0" stroke="#5B4A3B" stroke-width="1.4"/><path d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z" transform="translate(74.0 28.0) scale(0.0480 -0.0480)" fill="#E85400"/><text x="78.0" y="126.0" text-anchor="middle" font-size="13" fill="#E85400" font-weight="700">do central</text><text x="65.0" y="14" text-anchor="middle" font-size="13" font-weight="600" fill="#6B5A4A">Clave de fa</text></svg></div></figure>
+</div></section>
+<section><div class="wrap prose lesson"><h2>El truco para pasar de la clave de sol a la clave de fa</h2>
 <p>En la misma posición del pentagrama, una nota en clave de fa se llama <strong>dos notas más arriba</strong> que en clave de sol. La primera línea es mi en clave de sol y sol en clave de fa. El primer espacio es fa en clave de sol y la en clave de fa.</p>
+<figure class="lesson-fig"><div class="row"><svg class="staff" viewBox="0 0 150 136" width="150" height="136" role="img" aria-label="Clave de sol" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><line x1="4" y1="40" x2="146" y2="40" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="52" x2="146" y2="52" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="64" x2="146" y2="64" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="76" x2="146" y2="76" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="88" x2="146" y2="88" stroke="#5B4A3B" stroke-width="1.2"/><path d="M376 415C374 427 376 428 382 434C398 449 419 470 438 491C522 583 572 702 572 815C572 902 548 988 507 1048C492 1070 466 1098 455 1098C441 1098 410 1072 390 1050C316 968 292 843 292 739C292 681 299 616 306 575C308 563 309 561 297 551C233 498 164 437 112 373C43 287 0 194 0 87C0 -87 119 -252 364 -252C387 -252 413 -250 433 -246C444 -244 446 -243 448 -255C460 -322 475 -409 475 -456C475 -604 375 -622 316 -622C262 -622 236 -606 236 -593C236 -586 245 -583 268 -576C299 -567 335 -540 335 -482C335 -427 300 -380 239 -380C172 -380 132 -433 132 -495C132 -560 171 -658 322 -658C389 -658 519 -628 519 -458C519 -401 501 -306 490 -244C488 -232 489 -233 503 -227C604 -187 671 -102 671 11C671 139 577 252 430 252C404 252 404 252 401 270ZM470 943C503 943 530 916 530 861C530 792 497 728 419 650C403 634 379 611 356 591C349 585 345 586 343 599C339 625 337 659 337 691C337 847 409 943 470 943ZM361 262C364 243 364 244 346 238C258 208 201 129 201 44C201 -46 248 -110 316 -133C324 -136 336 -139 343 -139C351 -139 355 -134 355 -128C355 -121 347 -118 340 -115C298 -97 268 -54 268 -8C268 49 307 92 368 109C384 113 386 112 388 101L438 -197C440 -208 439 -208 424 -211C408 -214 388 -216 368 -216C193 -216 80 -119 80 20C80 79 90 158 173 252C233 319 279 356 326 394C336 402 338 401 340 390ZM430 103C428 115 429 118 441 117C522 110 589 42 589 -46C589 -109 551 -160 495 -188C483 -194 481 -194 479 -182Z" transform="translate(10.0 76.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><text x="75.0" y="14" text-anchor="middle" font-size="13" font-weight="600" fill="#6B5A4A">Clave de sol</text><path d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z" transform="translate(70.0 88.0) scale(0.0480 -0.0480)" fill="#E85400"/><text x="74.0" y="126.0" text-anchor="middle" font-size="13" fill="#E85400" font-weight="700">mi</text><path d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z" transform="translate(114.0 82.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><text x="118.0" y="126.0" text-anchor="middle" font-size="13" fill="#2A1E14" font-weight="700">fa</text></svg><svg class="staff" viewBox="0 0 150 136" width="150" height="136" role="img" aria-label="Clave de fa" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><line x1="4" y1="40" x2="146" y2="40" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="52" x2="146" y2="52" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="64" x2="146" y2="64" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="76" x2="146" y2="76" stroke="#5B4A3B" stroke-width="1.2"/><line x1="4" y1="88" x2="146" y2="88" stroke="#5B4A3B" stroke-width="1.2"/><path d="M252 262C78 262 0 135 0 39C0 -41 42 -110 123 -110C186 -110 229 -66 229 -4C229 60 182 100 133 100C106 100 96 93 83 93C70 93 67 101 67 111C67 151 127 224 229 224C335 224 381 120 381 -37C381 -140 359 -260 297 -356C237 -449 134 -534 10 -605C1 -610 -5 -615 -5 -623C-5 -629 -1 -635 8 -635C13 -635 19 -633 25 -630C158 -565 286 -489 392 -375C479 -281 531 -159 531 -28C531 146 425 262 252 262ZM629 180C598 180 574 156 574 125C574 94 598 70 629 70C660 70 684 94 684 125C684 156 660 180 629 180ZM630 -71C599 -71 576 -94 576 -125C576 -156 599 -179 630 -179C661 -179 684 -156 684 -125C684 -94 661 -71 630 -71Z" transform="translate(10.0 52.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><text x="75.0" y="14" text-anchor="middle" font-size="13" font-weight="600" fill="#6B5A4A">Clave de fa</text><path d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z" transform="translate(70.0 88.0) scale(0.0480 -0.0480)" fill="#E85400"/><text x="74.0" y="126.0" text-anchor="middle" font-size="13" fill="#E85400" font-weight="700">sol</text><path d="M97 -125C186 -125 295 -43 295 42C295 93 255 125 198 125C88 125 0 44 0 -42C0 -94 43 -125 97 -125Z" transform="translate(114.0 82.0) scale(0.0480 -0.0480)" fill="#2A1E14"/><text x="118.0" y="126.0" text-anchor="middle" font-size="13" fill="#2A1E14" font-weight="700">la</text></svg></div><figcaption>Mismo lugar, dos nombres</figcaption></figure>
 <p>El truco ayuda al principio. Después, lo mejor es leer la clave de fa con sus propias referencias: el <strong>fa</strong> de la clave, el <strong>do central</strong> encima del pentagrama y el <strong>sol</strong> de la primera línea.</p></div></section>
 <section><div class="wrap prose"><h2>Cómo te entrena Zebra</h2>
 <p>En el juego <strong>Leer las notas</strong>, la clave de fa llega después de la clave de sol. Nombras la nota, la encuentras en el teclado y luego lees las dos claves mezcladas, como en una partitura de piano. Después vienen las alteraciones y las armaduras.</p>
@@ -144,5 +169,6 @@ footer.site{border-top:1px solid var(--line);padding:32px 16px;color:var(--muted
 <section><div class="final"><h2>Una partida dura un minuto</h2><p>Descarga Zebra y juega tu primera partida: verás enseguida en qué punto estás.</p><a class="appstore" href="https://apps.apple.com/es/app/zebra-read-music-theory/id6756319231"><svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><span class="small">Descárgalo en el</span><span class="big">App Store</span></span></a></div></section>
 </main>
 <footer class="site"><div class="foot-inner"><div class="foot-cols"><div><strong>Zebra Music</strong><a href="/es/leer-partituras/">Leer partituras</a><a href="/es/clave-de-fa/">Clave de fa</a><a href="/es/ritmo/">El ritmo</a><a href="/es/oido-musical/">Oído musical</a><a href="/es/escalas-acordes-armaduras/">Escalas, acordes y armaduras</a><a href="/es/solfeo-para-ninos/">Solfeo para niños</a><a href="/es/teclado-midi/">Toca en tu piano (MIDI)</a><a href="/es/preguntas-frecuentes/">Preguntas frecuentes</a></div><div><strong>Idiomas</strong><a href="/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a></div><div><strong>Ayuda</strong><a href="/es/#support">Soporte</a><a href="/es/#privacy">Privacidad</a><a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></div></div><p>© 2026 Zebra Music. Apple, el logotipo de Apple, iPhone e iPad son marcas comerciales de Apple Inc. App Store es una marca de servicio de Apple Inc.</p></div></footer>
+<script>document.addEventListener("click",function(e){document.querySelectorAll("details.lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.open=false;});});</script>
 </body>
 </html>

@@ -17,6 +17,10 @@ music-theory trainer.
   accueil (support et confidentialité en bas, ancres `#support` et
   `#privacy`), lire les notes, clé de fa, rythme, oreille, gammes-accords-armures,
   enfants, MIDI, FAQ.
+- `tools/music.py` dessine les leçons (portées, clavier, cartes de rythme) en SVG,
+  avec les signes de la police **Bravura** (SIL Open Font License, Steinberg),
+  extraits en tracés dans `tools/glyphs.json` : aucune police à charger.
+  Dans le contenu, un dessin s'insère par `[[fig:nom]]`.
 - `sitemap.xml` (avec les `hreflang`) et `robots.txt` (ouvert à tous les
   robots, IA comprises) sont générés aussi.
 - `assets/screens/<langue>/` — captures de la version, réduites par

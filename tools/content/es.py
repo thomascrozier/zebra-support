@@ -7,6 +7,7 @@ C["app_description"] = ("Zebra es una app gratis para iPhone y iPad para aprende
 
 C["ui"] = {
     "lang_name": "Español",
+    "nav": {'home': 'Inicio', 'read': 'Leer partituras', 'bass': 'Clave de fa', 'rhythm': 'Ritmo', 'ear': 'Oído', 'theory': 'Escalas y acordes', 'kids': 'Niños', 'midi': 'Piano (MIDI)', 'faq': 'Preguntas'},
     "menu": "Menú",
     "cta": "Descargar",
     "badge_small": "Descárgalo en el",
@@ -30,7 +31,7 @@ C["ui"] = {
         ("Progreso:", "sincronizado con iCloud"),
         ("Datos personales:", "no se recogen"),
     ],
-    "stats": [("10", "juegos"), ("52", "lecciones"), ("600+", "niveles"), ("0 €", "para siempre")],
+    "stats": [("10", "juegos"), ("52", "lecciones"), ("600+", "niveles"), ("0 €", "gratis")],
     "final_title": "Una partida dura un minuto",
     "final_text": "Descarga Zebra y juega tu primera partida: verás enseguida en qué punto estás.",
     "help": "Ayuda",
@@ -114,9 +115,8 @@ P["read"] = {
         ("El pentagrama y la clave de sol", """
 <p>La música se escribe en un <strong>pentagrama</strong> de cinco líneas. Las notas se colocan en las líneas o en los espacios. Cuanto más arriba está una nota, más aguda suena.</p>
 <p>La <strong>clave</strong>, al principio del pentagrama, da nombre a una línea. La clave de sol se enrosca en la 2.ª línea empezando por abajo: esa línea es el <strong>sol</strong>. Las demás notas se leen a partir de ella.</p>
-<table><tr><th>Clave de sol</th><th>De abajo arriba</th></tr>
-<tr><td>En las líneas</td><td>mi, sol, si, re, fa</td></tr>
-<tr><td>En los espacios</td><td>fa, la, do, mi</td></tr></table>
+[[fig:treble_lines]]
+<p class="remember"><strong>Para recordar</strong>En las líneas: mi, sol, si, re, fa. En los espacios: fa, la, do, mi.</p>
 <p>El <strong>do central</strong> del piano se escribe justo debajo del pentagrama, en una línea adicional.</p>"""),
         ("Leer rápido con notas de referencia", """
 <p>Quien lee bien no cuenta líneas. Memoriza unas pocas <strong>notas de referencia</strong> y lee el resto a partir de ellas:</p>
@@ -125,6 +125,7 @@ P["read"] = {
 <li>el <strong>do central</strong>, debajo del pentagrama;</li>
 <li>el <strong>fa</strong> de arriba, en la 5.ª línea.</li>
 </ul>
+[[fig:treble_landmarks]]
 <p>Luego todo va por pasos: de una línea al espacio de al lado se sube una nota; de una línea a la siguiente, dos (una tercera).</p>
 <p class="note">Cinco minutos al día valen más que una hora el domingo. La lectura se vuelve un reflejo a base de sesiones cortas.</p>"""),
         ("Cómo te entrena Zebra", """
@@ -157,12 +158,13 @@ P["bass"] = {
     "sections": [
         ("Las notas en clave de fa", """
 <p>La clave de fa sirve para los sonidos graves: la mano izquierda del piano, el violonchelo, el contrabajo, el fagot, el trombón, el bajo. Sus dos puntos rodean la 4.ª línea empezando por abajo: es el fa justo debajo del do central.</p>
-<table><tr><th>Clave de fa</th><th>De abajo arriba</th></tr>
-<tr><td>En las líneas</td><td>sol, si, re, fa, la</td></tr>
-<tr><td>En los espacios</td><td>la, do, mi, sol</td></tr></table>
-<p>El <strong>do central</strong> se escribe justo encima del pentagrama, en una línea adicional. Es el mismo do que en clave de sol se escribe debajo.</p>"""),
+[[fig:bass_lines]]
+<p class="remember"><strong>Para recordar</strong>En las líneas: sol, si, re, fa, la. En los espacios: la, do, mi, sol.</p>
+<p>El <strong>do central</strong> se escribe justo encima del pentagrama, en una línea adicional. Es el mismo do que en clave de sol se escribe debajo.</p>[[fig:middle_c]]
+"""),
         ("El truco para pasar de la clave de sol a la clave de fa", """
 <p>En la misma posición del pentagrama, una nota en clave de fa se llama <strong>dos notas más arriba</strong> que en clave de sol. La primera línea es mi en clave de sol y sol en clave de fa. El primer espacio es fa en clave de sol y la en clave de fa.</p>
+[[fig:bass_vs_treble]]
 <p>El truco ayuda al principio. Después, lo mejor es leer la clave de fa con sus propias referencias: el <strong>fa</strong> de la clave, el <strong>do central</strong> encima del pentagrama y el <strong>sol</strong> de la primera línea.</p>"""),
         ("Cómo te entrena Zebra", """
 <p>En el juego <strong>Leer las notas</strong>, la clave de fa llega después de la clave de sol. Nombras la nota, la encuentras en el teclado y luego lees las dos claves mezcladas, como en una partitura de piano. Después vienen las alteraciones y las armaduras.</p>
@@ -186,15 +188,11 @@ P["rhythm"] = {
     "shot_alt": "El juego de ritmo en Zebra",
     "sections": [
         ("La duración de las figuras y los silencios", """
-<table><tr><th>Figura</th><th>Duración (en negras)</th><th>Silencio equivalente</th></tr>
-<tr><td>Redonda</td><td>4 tiempos</td><td>Silencio de redonda</td></tr>
-<tr><td>Blanca</td><td>2 tiempos</td><td>Silencio de blanca</td></tr>
-<tr><td>Negra</td><td>1 tiempo</td><td>Silencio de negra</td></tr>
-<tr><td>Corchea</td><td>½ tiempo</td><td>Silencio de corchea</td></tr>
-<tr><td>Semicorchea</td><td>¼ de tiempo</td><td>Silencio de semicorchea</td></tr></table>
+[[fig:rhythm_cards]]
 <p>Cada figura vale la mitad que la anterior. Un <strong>puntillo</strong> detrás de una nota le añade la mitad de su valor: una blanca con puntillo dura 3 tiempos.</p>"""),
         ("Leer el compás", """
 <p>Al principio de la partitura, dos números indican el compás. El de arriba dice cuántos tiempos hay en cada compás; el de abajo, qué figura vale un tiempo (4 para la negra). En 4/4 caben cuatro negras por compás; en 3/4, tres, como en un vals.</p>
+[[fig:time_signatures]]
 <p class="note">Cuenta en voz alta («1, 2, 3, 4») mientras marcas: es la base de cualquier clase de ritmo.</p>"""),
         ("Cómo te entrena Zebra", """
 <ul>
@@ -222,6 +220,7 @@ P["ear"] = {
     "sections": [
         ("Reconocer los intervalos con canciones conocidas", """
 <p>Un intervalo es la distancia entre dos notas. Para reconocerlos, asocia cada uno con el comienzo de una canción que conozcas:</p>
+[[fig:intervals]]
 <table><tr><th>Intervalo (ascendente)</th><th>Semitonos</th><th>Comienzo de…</th></tr>
 <tr><td>Segunda mayor</td><td>2</td><td>Martinillo</td></tr>
 <tr><td>Tercera mayor</td><td>4</td><td>Oh When the Saints</td></tr>
@@ -229,7 +228,8 @@ P["ear"] = {
 <tr><td>Quinta justa</td><td>7</td><td>Estrellita, ¿dónde estás?</td></tr>
 <tr><td>Octava</td><td>12</td><td>Over the Rainbow</td></tr></table>"""),
         ("¿Mayor o menor?", """
-<p>Un acorde mayor suena luminoso; uno menor, más oscuro. La diferencia está en una sola nota: la tercera. Do-mi-sol es mayor, do-mi♭-sol es menor. Si los escuchas juntos a menudo, tu oído los distingue sin pensar.</p>"""),
+<p>Un acorde mayor suena luminoso; uno menor, más oscuro. La diferencia está en una sola nota: la tercera. Do-mi-sol es mayor, do-mi♭-sol es menor. Si los escuchas juntos a menudo, tu oído los distingue sin pensar.</p>[[fig:chords]]
+"""),
         ("Cómo te entrena Zebra", """
 <ul>
 <li><strong>El oído</strong>: reconoces una nota o un acorde solo con escucharlo.</li>
@@ -250,23 +250,26 @@ P["theory"] = {
     "card": "La escala mayor, el orden de sostenidos y bemoles, los acordes.",
     "title": "Escalas, acordes y armaduras, explicado fácil | App gratis de teoría musical Zebra",
     "description": "Cómo se construye la escala mayor, el orden de los sostenidos y los bemoles, el truco para saber la tonalidad por la armadura, y los acordes mayores y menores. Con una app gratis para practicar.",
-    "h1": "Escalas, acordes y armaduras, fácil",
+    "h1": "Escalas, acordes y armaduras explicados de forma sencilla",
     "lead": "Una escala mayor sigue siempre el mismo esquema: tono, tono, semitono, tono, tono, tono, semitono. La armadura, al principio del pentagrama, indica qué sostenidos o bemoles usa. Zebra es una app gratis para iPhone y iPad en la que construyes escalas y acordes en el teclado y los reconoces en el pentagrama, en todas las tonalidades.",
     "shot": "05_lecons",
     "shot_alt": "Las lecciones de teoría en Zebra",
     "sections": [
         ("La escala mayor", """
 <p>Entre dos teclas vecinas del piano (blancas o negras) hay un <strong>semitono</strong>; dos semitonos forman un <strong>tono</strong>. La escala de do mayor se toca con las teclas blancas de do a do: tono, tono, semitono, tono, tono, tono, semitono. Todas las escalas mayores mantienen este esquema; si empiezas en otra nota, necesitas sostenidos o bemoles.</p>
+[[fig:major_scale]]
 <p>Cada escala mayor tiene una <strong>relativa menor</strong>, que empieza tres semitonos más abajo y usa la misma armadura: la menor para do mayor.</p>"""),
         ("El orden de los sostenidos y los bemoles", """
-<table><tr><th>Sostenidos</th><td>fa, do, sol, re, la, mi, si</td></tr>
-<tr><th>Bemoles</th><td>si, mi, la, re, sol, do, fa</td></tr></table>
+[[fig:sharps]]
+[[fig:flats]]
+<p class="remember"><strong>Para recordar</strong>Sostenidos: fa, do, sol, re, la, mi, si. Bemoles: si, mi, la, re, sol, do, fa.</p>
 <ul>
 <li>Con <strong>sostenidos</strong>, la tonalidad mayor está un semitono por encima del último sostenido. Tres sostenidos (fa, do, sol): la mayor.</li>
 <li>Con <strong>bemoles</strong>, la tonalidad mayor es el penúltimo bemol. Tres bemoles (si, mi, la): mi♭ mayor. Con un solo bemol, es fa mayor.</li>
 </ul>"""),
         ("Los acordes", """
-<p>Un acorde de tres notas apila dos terceras. <strong>Mayor</strong>: una tercera mayor y luego una menor (do-mi-sol). <strong>Menor</strong>: una tercera menor y luego una mayor (la-do-mi).</p>"""),
+<p>Un acorde de tres notas apila dos terceras. <strong>Mayor</strong>: una tercera mayor y luego una menor (do-mi-sol). <strong>Menor</strong>: una tercera menor y luego una mayor (la-do-mi).</p>[[fig:chords]]
+"""),
         ("Cómo te entrena Zebra", """
 <p>Los juegos <strong>Los intervalos</strong>, <strong>Escalas y armaduras</strong> y <strong>Los acordes</strong> te hacen construir cada tema en el teclado y luego reconocerlo en el pentagrama, en todas las tonalidades. Las lecciones explican cada paso antes de jugar.</p>"""),
     ],
@@ -281,7 +284,7 @@ P["kids"] = {
     "card": "Un juego de solfeo sin anuncios, sin compras y sin cuenta.",
     "title": "App de solfeo para niños, gratis y sin anuncios | Zebra",
     "description": "Zebra es una app de solfeo para niños gratis, sin anuncios, sin compras dentro de la app y sin cuenta, que no recoge datos. Partidas de un minuto para aprender a leer notas y ritmo.",
-    "h1": "Una app de solfeo para niños, gratis y sin anuncios",
+    "h1": "Una app de solfeo gratis y sin anuncios para niños",
     "lead": "Zebra es una app de solfeo <strong>sin anuncios, sin compras dentro de la app, sin cuenta y sin recogida de datos</strong>, para iPhone y iPad. Los niños aprenden a leer notas, ritmo y oído musical en partidas de un minuto, con respuesta inmediata.",
     "shot": "10_bilan",
     "shot_alt": "El resumen de la semana en Zebra",

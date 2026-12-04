@@ -7,6 +7,7 @@ C["app_description"] = ("Zebra ist eine kostenlose App für iPhone und iPad zum 
 
 C["ui"] = {
     "lang_name": "Deutsch",
+    "nav": {'home': 'Start', 'read': 'Noten lesen', 'bass': 'Bassschlüssel', 'rhythm': 'Rhythmus', 'ear': 'Gehörbildung', 'theory': 'Tonleitern & Akkorde', 'kids': 'Für Kinder', 'midi': 'Klavier (MIDI)', 'faq': 'FAQ'},
     "menu": "Menü",
     "cta": "Laden",
     "badge_small": "Laden im",
@@ -30,7 +31,7 @@ C["ui"] = {
         ("Fortschritt:", "per iCloud synchronisiert"),
         ("Persönliche Daten:", "werden nicht erhoben"),
     ],
-    "stats": [("10", "Spiele"), ("52", "Lektionen"), ("600+", "Level"), ("0 €", "für immer")],
+    "stats": [("10", "Spiele"), ("52", "Lektionen"), ("600+", "Level"), ("0 €", "kostenlos")],
     "final_title": "Eine Runde dauert eine Minute",
     "final_text": "Lade Zebra und spiel deine erste Runde: Du siehst schnell, wo du stehst.",
     "help": "Hilfe",
@@ -58,7 +59,7 @@ P["home"] = {
     "card": "",
     "title": "Zebra: Noten lesen lernen und Musiktheorie, kostenlose App für iPhone und iPad",
     "description": "Zebra ist eine kostenlose App ohne Werbung und ohne Abo: Noten lesen lernen im Violin- und Bassschlüssel, Rhythmus, Gehörbildung und Musiktheorie. 10 Spiele, 52 Lektionen, für iPhone und iPad.",
-    "h1": "Noten lesen lernen und Musiktheorie, spielerisch",
+    "h1": "Spielerisch Noten lesen und Musiktheorie lernen",
     "lead": "Zebra ist eine <strong>kostenlose</strong> App für iPhone und iPad, mit der du Noten lesen, Rhythmus und Musiktheorie lernst, fünf Minuten am Tag. Sie hat 10 Spiele, 52 Lektionen und über 600 Level, im Violin- und im Bassschlüssel, auf dem Bildschirm oder auf deinem echten Klavier. Keine Werbung, kein Abo, kein Konto.",
     "shot": "03_jeux",
     "shot_alt": "Die Spiele von Zebra auf dem iPhone",
@@ -114,9 +115,8 @@ P["read"] = {
         ("Das Notensystem und der Violinschlüssel", """
 <p>Musik wird in einem <strong>Notensystem</strong> aus fünf Linien geschrieben. Die Noten stehen auf den Linien oder in den Zwischenräumen. Je höher eine Note steht, desto höher klingt sie.</p>
 <p>Der <strong>Schlüssel</strong> am Anfang gibt einer Linie ihren Namen. Der Violinschlüssel (G-Schlüssel) windet sich um die 2. Linie von unten: Das ist das <strong>G</strong>. Alle anderen Noten liest du von dort aus.</p>
-<table><tr><th>Violinschlüssel</th><th>Von unten nach oben</th></tr>
-<tr><td>Auf den Linien</td><td>E, G, H, D, F</td></tr>
-<tr><td>In den Zwischenräumen</td><td>F, A, C, E</td></tr></table>
+[[fig:treble_lines]]
+<p class="remember"><strong>Merke</strong>Auf den Linien: E, G, H, D, F. In den Zwischenräumen: F, A, C, E.</p>
 <p>Das <strong>eingestrichene C</strong> (das mittlere C des Klaviers) steht direkt unter dem Notensystem, auf einer Hilfslinie.</p>
 <p class="note">Im Deutschen heißt der Ton zwischen A und C <strong>H</strong>. Ein <strong>B</strong> ist ein H mit einem ♭.</p>"""),
         ("Schneller lesen mit Orientierungsnoten", """
@@ -126,6 +126,7 @@ P["read"] = {
 <li>das <strong>mittlere C</strong> unter dem System;</li>
 <li>das obere <strong>F</strong> auf der 5. Linie.</li>
 </ul>
+[[fig:treble_landmarks]]
 <p>Danach geht alles in Schritten: von einer Linie zum nächsten Zwischenraum eine Note höher, von einer Linie zur nächsten Linie zwei Noten höher (eine Terz).</p>
 <p class="note">Fünf Minuten am Tag bringen mehr als eine Stunde am Sonntag. Notenlesen wird durch viele kurze Einheiten zum Reflex.</p>"""),
         ("So trainiert dich Zebra", """
@@ -158,12 +159,13 @@ P["bass"] = {
     "sections": [
         ("Die Noten im Bassschlüssel", """
 <p>Der Bassschlüssel (F-Schlüssel) gilt für tiefe Töne: die linke Hand am Klavier, Cello, Kontrabass, Fagott, Posaune, E-Bass. Seine zwei Punkte umschließen die 4. Linie von unten: das F direkt unter dem mittleren C.</p>
-<table><tr><th>Bassschlüssel</th><th>Von unten nach oben</th></tr>
-<tr><td>Auf den Linien</td><td>G, H, D, F, A</td></tr>
-<tr><td>In den Zwischenräumen</td><td>A, C, E, G</td></tr></table>
-<p>Das <strong>mittlere C</strong> steht direkt über dem System, auf einer Hilfslinie. Es ist dasselbe C, das im Violinschlüssel unter dem System steht.</p>"""),
+[[fig:bass_lines]]
+<p class="remember"><strong>Merke</strong>Auf den Linien: G, H, D, F, A. In den Zwischenräumen: A, C, E, G.</p>
+<p>Das <strong>mittlere C</strong> steht direkt über dem System, auf einer Hilfslinie. Es ist dasselbe C, das im Violinschlüssel unter dem System steht.</p>[[fig:middle_c]]
+"""),
         ("Der Trick für den Wechsel vom Violin- zum Bassschlüssel", """
 <p>An derselben Stelle im System heißt eine Note im Bassschlüssel <strong>zwei Buchstaben höher</strong> als im Violinschlüssel. Die unterste Linie ist im Violinschlüssel ein E, im Bassschlüssel ein G. Der unterste Zwischenraum ist F im Violinschlüssel und A im Bassschlüssel.</p>
+[[fig:bass_vs_treble]]
 <p>Der Trick hilft am Anfang. Danach liest du den Bassschlüssel am besten mit eigenen Orientierungsnoten: dem <strong>F</strong> des Schlüssels, dem <strong>mittleren C</strong> über dem System und dem <strong>G</strong> auf der untersten Linie.</p>"""),
         ("So trainiert dich Zebra", """
 <p>Im Spiel <strong>Noten lesen</strong> kommt der Bassschlüssel nach dem Violinschlüssel. Du benennst die Note, findest sie auf der Klaviatur und liest dann beide Schlüssel gemischt, wie in Klaviernoten. Danach kommen Versetzungszeichen und Vorzeichen.</p>
@@ -187,15 +189,11 @@ P["rhythm"] = {
     "shot_alt": "Das Rhythmusspiel in Zebra",
     "sections": [
         ("Notenwerte und Pausen", """
-<table><tr><th>Note</th><th>Dauer (in Vierteln)</th><th>Pause gleicher Länge</th></tr>
-<tr><td>Ganze Note</td><td>4 Schläge</td><td>Ganze Pause</td></tr>
-<tr><td>Halbe Note</td><td>2 Schläge</td><td>Halbe Pause</td></tr>
-<tr><td>Viertelnote</td><td>1 Schlag</td><td>Viertelpause</td></tr>
-<tr><td>Achtelnote</td><td>½ Schlag</td><td>Achtelpause</td></tr>
-<tr><td>Sechzehntelnote</td><td>¼ Schlag</td><td>Sechzehntelpause</td></tr></table>
+[[fig:rhythm_cards]]
 <p>Jeder Wert ist halb so lang wie der vorige. Ein <strong>Punkt</strong> hinter einer Note verlängert sie um die Hälfte: Eine punktierte Halbe dauert 3 Schläge.</p>"""),
         ("Die Taktart lesen", """
 <p>Zwei Zahlen am Anfang der Noten geben die Taktart an. Die obere sagt, wie viele Schläge ein Takt hat, die untere, welcher Notenwert einen Schlag bekommt (4 für die Viertel). Im 4/4-Takt passen vier Viertel in einen Takt, im 3/4-Takt drei, wie beim Walzer.</p>
+[[fig:time_signatures]]
 <p class="note">Zähl laut mit („1, 2, 3, 4“), während du klopfst: Das ist die Grundlage jedes Rhythmusunterrichts.</p>"""),
         ("So trainiert dich Zebra", """
 <ul>
@@ -223,6 +221,7 @@ P["ear"] = {
     "sections": [
         ("Intervalle mit bekannten Liedern erkennen", """
 <p>Ein Intervall ist der Abstand zwischen zwei Tönen. Verbinde jedes mit dem Anfang eines Liedes, das du kennst:</p>
+[[fig:intervals]]
 <table><tr><th>Intervall (aufwärts)</th><th>Halbtöne</th><th>Anfang von …</th></tr>
 <tr><td>Große Sekunde</td><td>2</td><td>Bruder Jakob</td></tr>
 <tr><td>Große Terz</td><td>4</td><td>Oh When the Saints</td></tr>
@@ -230,7 +229,8 @@ P["ear"] = {
 <tr><td>Reine Quinte</td><td>7</td><td>Morgen kommt der Weihnachtsmann</td></tr>
 <tr><td>Oktave</td><td>12</td><td>Somewhere Over the Rainbow</td></tr></table>"""),
         ("Dur oder Moll?", """
-<p>Ein Durakkord klingt hell, ein Mollakkord dunkler. Der Unterschied liegt in einem einzigen Ton: der Terz. C-E-G ist Dur, C-Es-G ist Moll. Wenn du beide oft genug nebeneinander hörst, unterscheidet dein Ohr sie ohne Nachdenken.</p>"""),
+<p>Ein Durakkord klingt hell, ein Mollakkord dunkler. Der Unterschied liegt in einem einzigen Ton: der Terz. C-E-G ist Dur, C-Es-G ist Moll. Wenn du beide oft genug nebeneinander hörst, unterscheidet dein Ohr sie ohne Nachdenken.</p>[[fig:chords]]
+"""),
         ("So trainiert dich Zebra", """
 <ul>
 <li><strong>Gehörbildung</strong>: Du erkennst einen Ton oder einen Akkord nur am Klang.</li>
@@ -251,23 +251,26 @@ P["theory"] = {
     "card": "Die Durtonleiter, die Reihenfolge der Vorzeichen, Akkorde.",
     "title": "Tonleitern, Akkorde und Vorzeichen einfach erklärt | Kostenlose Musiktheorie-App Zebra",
     "description": "Wie die Durtonleiter aufgebaut ist, die Reihenfolge der Kreuze und Bs, der Trick, die Tonart an den Vorzeichen zu erkennen, und Dur- und Mollakkorde. Mit einer kostenlosen App zum Üben.",
-    "h1": "Tonleitern, Akkorde und Vorzeichen, einfach erklärt",
+    "h1": "Tonleitern, Akkorde und Vorzeichen einfach erklärt",
     "lead": "Eine Durtonleiter folgt immer demselben Muster: Ganzton, Ganzton, Halbton, Ganzton, Ganzton, Ganzton, Halbton. Die Vorzeichen am Anfang der Zeile zeigen, welche Kreuze oder Bs die Tonleiter braucht. Zebra ist eine kostenlose App für iPhone und iPad, in der du Tonleitern und Akkorde auf der Klaviatur bildest und im Notensystem erkennst, in allen Tonarten.",
     "shot": "05_lecons",
     "shot_alt": "Musiktheorie-Lektionen in Zebra",
     "sections": [
         ("Die Durtonleiter", """
 <p>Zwischen zwei benachbarten Klaviertasten (weiß oder schwarz) liegt ein <strong>Halbton</strong>; zwei Halbtöne ergeben einen <strong>Ganzton</strong>. Die C-Dur-Tonleiter liegt auf den weißen Tasten von C bis C: Ganzton, Ganzton, Halbton, Ganzton, Ganzton, Ganzton, Halbton. Alle Durtonleitern behalten dieses Muster; von einem anderen Ton aus brauchst du dafür Kreuze oder Bs.</p>
+[[fig:major_scale]]
 <p>Jede Durtonleiter hat eine <strong>parallele Molltonart</strong>, die eine kleine Terz tiefer beginnt und dieselben Vorzeichen hat: a-Moll zu C-Dur.</p>"""),
         ("Die Reihenfolge der Kreuze und Bs", """
-<table><tr><th>Kreuze</th><td>Fis, Cis, Gis, Dis, Ais, Eis, His</td></tr>
-<tr><th>Bs</th><td>B, Es, As, Des, Ges, Ces, Fes</td></tr></table>
+[[fig:sharps]]
+[[fig:flats]]
+<p class="remember"><strong>Merke</strong>Kreuze: Fis, Cis, Gis, Dis, Ais, Eis, His. Bs: B, Es, As, Des, Ges, Ces, Fes.</p>
 <ul>
 <li>Mit <strong>Kreuzen</strong> liegt die Durtonart einen Halbton über dem letzten Kreuz. Drei Kreuze (Fis, Cis, Gis): A-Dur.</li>
 <li>Mit <strong>Bs</strong> ist das vorletzte B die Durtonart. Drei Bs (B, Es, As): Es-Dur. Mit nur einem B ist es F-Dur.</li>
 </ul>"""),
         ("Akkorde", """
-<p>Ein Dreiklang schichtet zwei Terzen. <strong>Dur</strong>: große Terz, dann kleine Terz (C-E-G). <strong>Moll</strong>: kleine Terz, dann große Terz (A-C-E).</p>"""),
+<p>Ein Dreiklang schichtet zwei Terzen. <strong>Dur</strong>: große Terz, dann kleine Terz (C-E-G). <strong>Moll</strong>: kleine Terz, dann große Terz (A-C-E).</p>[[fig:chords]]
+"""),
         ("So trainiert dich Zebra", """
 <p>In den Spielen <strong>Intervalle</strong>, <strong>Tonleitern und Vorzeichen</strong> und <strong>Akkorde</strong> bildest du jedes Thema auf der Klaviatur und erkennst es dann im Notensystem, in allen Tonarten. Die Lektionen erklären jeden Schritt, bevor du spielst.</p>"""),
     ],
@@ -282,7 +285,7 @@ P["kids"] = {
     "card": "Ein Musikspiel ohne Werbung, ohne Käufe und ohne Konto.",
     "title": "Noten lernen für Kinder: kostenlose App ohne Werbung | Zebra",
     "description": "Zebra ist eine kostenlose Musik-App für Kinder ohne Werbung, ohne In-App-Käufe und ohne Konto, die keine Daten erhebt. Einminütige Runden, um Noten und Rhythmus zu lernen.",
-    "h1": "Noten lernen für Kinder: kostenlos und ohne Werbung",
+    "h1": "Kostenlos Noten lernen für Kinder, ganz ohne Werbung",
     "lead": "Zebra ist eine Musiktheorie-App <strong>ohne Werbung, ohne In-App-Käufe, ohne Konto und ohne Datenerhebung</strong>, für iPhone und iPad. Kinder lernen darin Noten lesen, Rhythmus und Gehörbildung in Runden von einer Minute, mit sofortiger Rückmeldung.",
     "shot": "10_bilan",
     "shot_alt": "Der Wochenrückblick in Zebra",
