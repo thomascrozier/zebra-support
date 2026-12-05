@@ -1,0 +1,35 @@
+[
+  {
+    "id": "14673920123",
+    "country": "de",
+    "lang": "de",
+    "stars": 5,
+    "author": "JüngsterHero",
+    "date": "2026-10-16",
+    "title": "Tolle App",
+    "text": "Super zum lernen von Noten",
+    "show": true
+  },
+  {
+    "id": "14661622885",
+    "country": "us",
+    "lang": "en",
+    "stars": 5,
+    "author": "PerryAvidan",
+    "date": "2026-10-13",
+    "title": "Great basic music learning app",
+    "text": "I find Zebra Music very friendly and fun.",
+    "show": true
+  },
+  {
+    "id": "13771004478",
+    "country": "fr",
+    "lang": "fr",
+    "stars": 5,
+    "author": "oceane.mp3",
+    "date": "2026-02-20",
+    "title": "Parfaite pour apprendre le solfège !",
+    "text": "Pleins d’exercices différents et un bon suivi de progression.",
+    "show": true
+  }
+]

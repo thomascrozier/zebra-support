@@ -201,6 +201,9 @@ def render(lang, key, C, ALL):
         body.append('<section><div class="%s">%s</div></section>' % (cls, inner))
 
     if key == "home":
+        body.append(reviews_html(lang))
+
+    if key == "home":
         cards = "".join(
             '<a class="topic" href="%s"><h3>%s</h3><p>%s</p></a>' % (
                 page_path(lang, k, C), esc(C["pages"][k]["nav"]), esc(C["pages"][k]["card"]))
@@ -239,6 +242,40 @@ def render(lang, key, C, ALL):
         body=with_figures("\n".join(body), lang), footer=C["footer_html"], css=CSS, menu=esc(ui["menu"]),
         langs_label=esc(ui["langs_label"]), app_id=APP_ID, globe=GLOBE_SVG,
         lang_current=esc(ui["lang_name"]))
+
+
+# Les avis de l'App Store, tirés par tools/fetch_reviews.py. Chacun reste dans sa
+# langue d'origine (on ne traduit pas les mots d'un joueur), signé de son pseudonyme.
+REVIEWS_UI = {
+    "fr": ("Ce qu'en disent les joueurs", "Lire les avis sur l'App Store"),
+    "en": ("What players say", "Read the reviews on the App Store"),
+    "de": ("Das sagen Spieler", "Alle Bewertungen im App Store"),
+    "es": ("Lo que dicen los jugadores", "Leer las opiniones en el App Store"),
+    "it": ("Cosa dicono i giocatori", "Leggi le recensioni sull'App Store"),
+}
+
+
+def reviews_html(lang):
+    path = os.path.join(ROOT, "tools", "reviews.json")
+    if not os.path.exists(path):
+        return ""
+    reviews = [r for r in json.load(open(path, encoding="utf-8")) if r.get("show")]
+    if not reviews:
+        return ""
+    # La langue de la page d'abord, puis les plus récents.
+    reviews = sorted(reviews, key=lambda r: r["lang"] != lang)[:6]
+    title, link = REVIEWS_UI[lang]
+    cards = "".join(
+        '<figure class="review" lang="%s"><div class="stars" aria-label="%d/5">%s</div>'
+        '<blockquote><strong>%s</strong><p>%s</p></blockquote>'
+        '<figcaption>%s · App Store %s</figcaption></figure>' % (
+            r["lang"], r["stars"], "★" * r["stars"] + "☆" * (5 - r["stars"]),
+            esc(r["title"]), esc(r["text"]), esc(r["author"]), r["country"].upper())
+        for r in reviews)
+    url = "https://apps.apple.com/%s/app/id%s?see-all=reviews" % (STORE_CC[lang], APP_ID)
+    return ('<section><div class="wrap"><h2 class="sec-title">%s</h2><div class="reviews">%s</div>'
+            '<p class="reviews-more"><a href="%s">%s</a></p></div></section>') % (
+        esc(title), cards, esc(url), esc(link))
 
 
 def with_figures(text, lang):
@@ -371,6 +408,13 @@ section{padding:36px 16px}
 .rcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center;display:flex;flex-direction:column;align-items:center}
 .rcard svg{width:100%;max-width:120px;height:auto}
 .rcard strong{font-size:15px}.rcard span{font-size:14px;color:var(--muted)}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.review{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.review .stars{color:#F5A300;font-size:18px;letter-spacing:2px}
+.review blockquote{margin:6px 0 10px}
+.review blockquote p{margin:4px 0 0;font-size:16px}
+.review figcaption{color:var(--muted);font-size:14px}
+.reviews-more{margin:12px 0 0}
 .split{display:grid;grid-template-columns:1fr 240px;gap:32px;align-items:start}
 .topics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .topic{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;color:var(--text);text-decoration:none}
@@ -398,7 +442,7 @@ footer.site{border-top:1px solid var(--line);padding:28px 16px;color:var(--muted
 .foot-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:14px}
 .foot-cols strong{color:var(--text)}
 .foot-cols a{display:block;padding:2px 0}
-@media (max-width:860px){.hero-grid,.split{grid-template-columns:1fr;gap:20px}.hero h1{font-size:31px}.lead{font-size:18px}.topics{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.shot img{max-width:210px}.foot-cols{grid-template-columns:1fr 1fr}.rcards{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:860px){.reviews{grid-template-columns:1fr}.hero-grid,.split{grid-template-columns:1fr;gap:20px}.hero h1{font-size:31px}.lead{font-size:18px}.topics{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.shot img{max-width:210px}.foot-cols{grid-template-columns:1fr 1fr}.rcards{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:900px){.topnav{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}.topnav-inner{padding-right:40px}}
 @media (max-width:560px){.prose th,.prose td{padding:8px;font-size:15px;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}.topics,.facts{grid-template-columns:1fr}.prose h2,.sec-title{font-size:23px}.brand span{display:none}.lesson{padding:16px}.rcards{grid-template-columns:repeat(2,1fr)}}
 """
