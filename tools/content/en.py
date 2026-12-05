@@ -3,7 +3,7 @@ C = {}
 
 C["app_description"] = ("Zebra is a free iPhone and iPad app that teaches music theory: reading notes in "
     "treble and bass clef, rhythm, ear training, intervals, scales, chords and key signatures, through 10 games "
-    "and 52 lessons. No ads, no subscription, no account.")
+    "and 67 lessons. No ads, no subscription, no account.")
 
 C["ui"] = {
     "lang_name": "English",
@@ -12,7 +12,7 @@ C["ui"] = {
     "cta": "Get the app",
     "badge_small": "Download on the",
     "price_pill": "Free · No ads · iPhone & iPad",
-    "updated": "Updated December 4, 2026 · Zebra 1.24",
+    "updated": "Updated December 16, 2026 · Zebra 1.25",
     "langs_label": "Languages",
     "topics_title": "What you can learn with Zebra",
     "faq_title": "Frequently asked questions",
@@ -24,14 +24,14 @@ C["ui"] = {
         ("Account:", "none needed"),
         ("Devices:", "iPhone and iPad, iOS 17.6 or later"),
         ("Languages:", "English, French, German, Spanish, Italian"),
-        ("Content:", "10 games, 52 lessons, 600+ levels, 17 tunes"),
+        ("Content:", "10 games, 67 lessons, 717 levels, 20 tunes"),
         ("Piano:", "digital piano or MIDI keyboard, USB or Bluetooth (optional)"),
         ("Note names:", "C D E or Do Re Mi, your choice"),
         ("Offline:", "yes, everything works without a connection"),
         ("Progress:", "synced with iCloud"),
-        ("Personal data:", "none collected"),
+        ("Personal data:", "none; anonymous statistics you can turn off"),
     ],
-    "stats": [("10", "games"), ("52", "lessons"), ("600+", "levels"), ("$0", "free")],
+    "stats": [("10", "games"), ("67", "lessons"), ("717", "levels"), ("$0", "free")],
     "final_title": "A round takes one minute",
     "final_text": "Download Zebra and play your first round.",
     "help": "Help",
@@ -47,9 +47,9 @@ P["home"] = {
     "nav": "Home",
     "card": "",
     "title": "Zebra: free app to learn to read music and music theory, for iPhone and iPad",
-    "description": "Zebra is a free app with no ads and no subscription to learn to read music in treble and bass clef, rhythm, ear training and music theory. 10 games, 52 lessons, for iPhone and iPad.",
+    "description": "Zebra is a free app with no ads and no subscription to learn to read music in treble and bass clef, rhythm, ear training and music theory. 10 games, 67 lessons, for iPhone and iPad.",
     "h1": "Learn to read music and music theory by playing",
-    "lead": "Zebra is a <strong>free</strong> iPhone and iPad app that teaches you to read music, rhythm and music theory in five minutes a day. It has 10 games, 52 lessons and more than 600 levels, in treble and bass clef, on screen or on your real piano. No ads, no subscription, no account.",
+    "lead": "Zebra is a <strong>free</strong> iPhone and iPad app that teaches you to read music, rhythm and music theory in five minutes a day. It has 10 games, 67 lessons and 717 levels, in treble and bass clef, on screen or on your real piano. No ads, no subscription, no account.",
     "shot": "03_jeux",
     "shot_alt": "Zebra's games on iPhone",
     "sections": [
@@ -57,7 +57,7 @@ P["home"] = {
 <p>The games go from the simplest to the most demanding. Each one levels up gently, and the way you play changes as you progress.</p>
 <ol>
 <li><strong>The keyboard</strong>: find notes on the piano keys.</li>
-<li><strong>Little melodies</strong>: play 17 tunes you know from the first chapters.</li>
+<li><strong>Little melodies</strong>: play 20 tunes you know, chapter after chapter.</li>
 <li><strong>Reading notes</strong>: in <a href="/read-sheet-music/">treble clef</a>, in <a href="/bass-clef/">bass clef</a>, then both, with sharps, flats and key signatures.</li>
 <li><strong>Rhythm</strong>: read the bar on cards and tap it with the metronome, with one hand and then both.</li>
 <li><strong>Rhythm by ear</strong>: hear a bar and play it back (rhythm dictation).</li>
@@ -70,7 +70,7 @@ P["home"] = {
         ("How it works", """
 <p>A round takes about a minute, and you know right away if you got it: the note turns green, or red. Win five rounds and you've hit your daily goal.</p>
 <ul>
-<li><strong>52 short lessons</strong> explain each idea, and each one ends with a game.</li>
+<li><strong>67 short lessons</strong> explain each idea, and each one ends with a game.</li>
 <li><strong>A daily challenge</strong>, the same for everyone, opens from your first Monday. Send it to a friend: they see your score and try to beat it.</li>
 <li><strong>Every Monday</strong>, Zebra looks back at your week: what you played and what's improving.</li>
 <li><strong>As you level up</strong>, Zebra tells you in plain words what you can now do.</li>
@@ -272,16 +272,16 @@ P["kids"] = {
     "nav": "Music theory for kids",
     "card": "A music game with no ads, no purchases and no account.",
     "title": "Free music theory app for kids with no ads | Zebra",
-    "description": "Zebra is a free music app for kids with no ads, no in-app purchases and no account, and it collects no data. One-minute rounds to learn to read notes and rhythm.",
+    "description": "Zebra is a free music app for kids with no ads, no in-app purchases, no account and no tracking. One-minute rounds to learn to read notes and rhythm.",
     "h1": "A free music theory app for kids with no ads",
-    "lead": "Zebra is a music theory app with <strong>no ads, no in-app purchases, no account and no data collection</strong>, for iPhone and iPad. Kids learn to read notes, rhythm and ear training in one-minute rounds, with instant feedback.",
+    "lead": "Zebra is a music theory app with <strong>no ads, no in-app purchases, no account and no tracking</strong>, for iPhone and iPad. Kids learn to read notes, rhythm and ear training in one-minute rounds, with instant feedback.",
     "shot": "10_bilan",
     "shot_alt": "The weekly review in Zebra",
     "sections": [
         ("Why Zebra suits kids", """
 <ul>
 <li><strong>Nothing to buy, nothing to tap by mistake</strong>: no ads, no in-app purchases, no subscription.</li>
-<li><strong>No account, no data</strong>: Zebra collects no personal data. Progress stays on the device and in iCloud.</li>
+<li><strong>No account, no tracking</strong>: Zebra doesn't know who you are. Progress stays on the device and in iCloud.</li>
 <li><strong>One-minute rounds</strong>: the note turns green or red right away. Five rounds won and the daily goal is done.</li>
 <li><strong>Short lessons</strong> that always end with a game.</li>
 <li><strong>Offline</strong>: everything works without a connection, in the car or on holiday.</li>
@@ -335,7 +335,7 @@ P["faq"] = {
     "title": "Frequently asked questions about Zebra, the free music theory app",
     "description": "Price, ads, devices, age, piano, languages, data: answers to questions about Zebra, the free app to learn music theory and read music on iPhone and iPad.",
     "h1": "Frequently asked questions",
-    "lead": "Zebra is a free iPhone and iPad app that teaches music theory: reading notes, rhythm, ear training and theory, through 10 games and 52 lessons. Here are answers to the questions we get most.",
+    "lead": "Zebra is a free iPhone and iPad app that teaches music theory: reading notes, rhythm, ear training and theory, through 10 games and 67 lessons. Here are answers to the questions we get most.",
     "shot": "",
     "sections": [],
     "faq_title": "Answers",
@@ -343,8 +343,8 @@ P["faq"] = {
         ("Is Zebra really free?", "<p>Yes. No ads, no subscription, no in-app purchases. Everything is in the app from day one, and you unlock it by playing.</p>"),
         ("Do I need an account?", "<p>No. Your progress stays on your device and syncs with iCloud if you use it.</p>"),
         ("Which devices does Zebra run on?", "<p>iPhone and iPad, with iOS 17.6 or later. There's no Android version yet.</p>"),
-        ("I'm a complete beginner. Is it for me?", "<p>Yes. 52 short lessons start from the piano keyboard and the staff. The first levels only ask you to name a white key.</p>"),
-        ("What if I already read music?", "<p>The levels go up to both clefs mixed, key signatures full of sharps and flats, sight reading in time and ear training. There are more than 600 levels.</p>"),
+        ("I'm a complete beginner. Is it for me?", "<p>Yes. 67 short lessons start from the piano keyboard and the staff. The first levels only ask you to name a white key.</p>"),
+        ("What if I already read music?", "<p>The levels go up to both clefs mixed, key signatures full of sharps and flats, sight reading in time and ear training. There are 717 levels.</p>"),
         ("Do I need a piano?", "<p>No, Zebra shows a keyboard on screen. With a digital piano or a MIDI keyboard (USB or Bluetooth), you answer on your real keys.</p>"),
         ("What age is it for?", "<p>Any age, kids and adults. Zebra has no ads and no purchases, which makes it safe for young players.</p>"),
         ("How much time a day?", "<p>Five minutes is enough. A round takes about a minute; five rounds won complete the daily goal.</p>"),
@@ -352,12 +352,12 @@ P["faq"] = {
         ("Which languages?", "<p>English, French, German, Spanish and Italian.</p>"),
         ("Does Zebra work offline?", "<p>Yes, everything works without a connection.</p>"),
         ("Can teachers use Zebra?", "<p>Yes: students review between lessons, and the daily challenge, the same for everyone, can be shared by link to compare scores.</p>"),
-        ("What data does Zebra collect?", "<p>No personal data. If you allow it in your device settings, Apple shares anonymous, aggregated statistics.</p>"),
+        ("What data does Zebra collect?", "<p>No personal data. Zebra sends anonymous statistics, with no name and no identifier: the days the app is opened and a few steps reached. You can turn them off in Zebra's Settings. If you allow it in your device settings, Apple also shares anonymous, aggregated statistics.</p>"),
         ("How can I contact you?", "<p>By email at <a href=\"mailto:zebra.music@outlook.fr\">zebra.music@outlook.fr</a>.</p>"),
     ],
 }
 
-P["teachers"] = {'slug': 'for-teachers', 'nav': 'Teachers', 'card': 'Help your students practice between lessons, and send them a specific exercise.', 'title': 'Zebra for music teachers: a free theory app for your students', 'description': 'A free app with no ads and no account that lets your students practice music theory between lessons: note reading, rhythm, ear training, theory. Plus links that open a specific exercise.', 'h1': 'Zebra for teachers', 'lead': 'Zebra is a <strong>free</strong> iPhone and iPad app that lets your students practice what you teach between lessons: note reading, rhythm, ear training and theory. No ads, no purchases, no account, no data collected: you can recommend it to a whole class.', 'shot': '', 'sections': [('What your students practice', '\n<table><tr><th>Area</th><th>In Zebra</th></tr>\n<tr><td>Note reading</td><td>Treble clef, bass clef, both together; sharps, flats, naturals and key signatures; sight reading in time</td></tr>\n<tr><td>Rhythm</td><td>Whole notes to sixteenths, rests, 2/4, 3/4 and 4/4; rhythm dictation</td></tr>\n<tr><td>Ear training</td><td>Notes, intervals and chords by ear</td></tr>\n<tr><td>Theory</td><td>Intervals, major and minor scales, key signatures, triads and seventh chords</td></tr>\n<tr><td>Keyboard</td><td>Finding notes on the keyboard; playing on a digital piano over MIDI</td></tr></table>\n<p>Each game climbs in small levels, from the white keys up to busy key signatures. 52 short lessons explain each idea before playing.</p>'), ('Between lessons', "\n<ul>\n<li><strong>Five minutes a day</strong>: a round takes a minute, and five rounds won make the daily goal.</li>\n<li><strong>The daily challenge</strong> is the same for everyone: the whole class can play it, and each student can send their score by link.</li>\n<li><strong>Every Monday</strong>, Zebra shows the student what they played that week and what's improving: they can show you in class.</li>\n<li><strong>C D E or Do Re Mi</strong>, the student's choice, in five languages.</li>\n</ul>"), ('Send a specific exercise', '\n<p>Pick a game and a level to get a link for your students. On an iPhone or iPad with Zebra installed (version 1.24 or later), it opens that game at that level if the student has already reached it, otherwise where they are: a link never skips progress. Without the app, it leads to the App Store.</p>\n[[teacher_links]]')], 'faq': [("Can I track my students' progress?", "<p>Not yet: Zebra has no accounts, and nothing leaves the student's device. They can show you their Monday review or send you their challenge score.</p>"), ('Does it fit graded theory exams?', "<p>It covers the foundations of the early grades: treble and bass clef reading, rhythm, intervals, scales, key signatures, chords and ear training. It's not a full course: it's the practice between lessons.</p>"), ('My students use Android.', '<p>Zebra is only on iPhone and iPad for now.</p>'), ("I'd like to give feedback.", '<p>Please do: write to <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>. Teachers\' feedback shapes Zebra.</p>')]}
+P["teachers"] = {'slug': 'for-teachers', 'nav': 'Teachers', 'card': 'Help your students practice between lessons, and send them a specific exercise.', 'title': 'Zebra for music teachers: a free theory app for your students', 'description': 'A free app with no ads and no account that lets your students practice music theory between lessons: note reading, rhythm, ear training, theory. Plus links that open a specific exercise.', 'h1': 'Zebra for teachers', 'lead': 'Zebra is a <strong>free</strong> iPhone and iPad app that lets your students practice what you teach between lessons: note reading, rhythm, ear training and theory. No ads, no purchases, no account, no tracking: you can recommend it to a whole class.', 'shot': '', 'sections': [('What your students practice', '\n<table><tr><th>Area</th><th>In Zebra</th></tr>\n<tr><td>Note reading</td><td>Treble clef, bass clef, both together; sharps, flats, naturals and key signatures; sight reading in time</td></tr>\n<tr><td>Rhythm</td><td>Whole notes to sixteenths, rests, 2/4, 3/4 and 4/4; rhythm dictation</td></tr>\n<tr><td>Ear training</td><td>Notes, intervals and chords by ear</td></tr>\n<tr><td>Theory</td><td>Intervals, major and minor scales (natural, harmonic, melodic), scale degrees, key signatures, triads and seventh chords, inversions</td></tr>\n<tr><td>Keyboard</td><td>Finding notes on the keyboard; playing on a digital piano over MIDI</td></tr></table>\n<p>Each game climbs in small levels, from the white keys up to busy key signatures. 67 short lessons explain each idea before playing.</p>'), ('Between lessons', "\n<ul>\n<li><strong>Five minutes a day</strong>: a round takes a minute, and five rounds won make the daily goal.</li>\n<li><strong>The daily challenge</strong> is the same for everyone: the whole class can play it, and each student can send their score by link.</li>\n<li><strong>Every Monday</strong>, Zebra shows the student what they played that week and what's improving: they can show you in class.</li>\n<li><strong>C D E or Do Re Mi</strong>, the student's choice, in five languages.</li>\n</ul>"), ('Send a specific exercise', '\n<p>Pick a game and a level to get a link for your students. On an iPhone or iPad with Zebra installed (version 1.24 or later), it opens that game at that level if the student has already reached it, otherwise where they are: a link never skips progress. Without the app, it leads to the App Store.</p>\n[[teacher_links]]')], 'faq': [("Can I track my students' progress?", "<p>Not yet: Zebra has no accounts, and the student's progress stays on their device. They can show you their Monday review or send you their challenge score.</p>"), ('Does it fit graded theory exams?', "<p>It covers the foundations of the early grades: treble and bass clef reading, rhythm, intervals, scales, key signatures, chords and ear training. It's not a full course: it's the practice between lessons.</p>"), ('My students use Android.', '<p>Zebra is only on iPhone and iPad for now.</p>'), ("I'd like to give feedback.", '<p>Please do: write to <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>. Teachers\' feedback shapes Zebra.</p>')]}
 
 P["support"] = {
     "slug": 'support', "nav": 'Support', "card": "", "h1": 'Support',
@@ -369,8 +369,8 @@ P["support"] = {
 P["privacy"] = {
     "slug": 'privacy', "nav": 'Privacy', "card": "", "h1": 'Privacy Policy',
     "title": 'Privacy Policy · Zebra',
-    "description": "Zebra's privacy policy: no personal data is collected, stored or shared.",
-    "html": '<p>Last updated: November 2026.</p>\n<p>Zebra Music does not collect, store, or share any personal information. Your progress and settings stay on your device and, if you use iCloud, in your own iCloud account. The developer has no access to them.</p>\n<p>If you allow it in your device settings, Apple shares anonymous, aggregated App Store statistics with developers. They do not identify you.</p>\n<p>Questions about this policy? Email <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>.</p>',
+    "description": "Zebra's privacy policy: no personal data, anonymous statistics you can turn off.",
+    "html": '<p>Last updated: December 2026.</p>\n<p>Zebra Music does not collect, store, or share any personal information. Your progress and settings stay on your device and, if you use iCloud, in your own iCloud account. The developer has no access to them.</p>\n<p>To learn where the app helps players and where it loses them, Zebra sends anonymous statistics: the app version, the language, the week it was installed, the number of days since, and a few steps reached (first game, first lesson, daily session). No text, no name and no identifier is sent with them. They go to TelemetryDeck, a German company that hosts them in the European Union and does not keep IP addresses. You can turn them off at any time in Zebra\'s Settings.</p>\n<p>If you allow it in your device settings, Apple shares anonymous, aggregated App Store statistics with developers. They do not identify you.</p>\n<p>Questions about this policy? Email <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>.</p>',
 }
 
 C["pages"] = P

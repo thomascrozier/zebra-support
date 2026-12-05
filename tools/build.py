@@ -32,11 +32,11 @@ APP_ID = "6756319231"
 # lien »). Vide : les liens vers l'App Store partent sans jeton de campagne.
 PROVIDER_TOKEN = os.environ.get("ZEBRA_PT", "")
 
-UPDATED_ISO = "2026-12-04"
-VERSION = "1.24"
+UPDATED_ISO = "2026-12-16"
+VERSION = "1.25"
 MIN_IOS = "17.6"
 
-# Captures de la 1.24, iPhone 6,3 pouces, générées par scripts/app_store_assets.sh
+# Captures de la version, iPhone 6,3 pouces, générées par scripts/app_store_assets.sh
 # dans le dépôt de l'app. Chemin relatif : les deux dépôts sont voisins.
 SHOTS_SRC = os.path.join(ROOT, "..", "..", "Zebra-iOS", "Zebra", "fastlane",
                          "appstore", VERSION, "captures", "iphone-6.3")
@@ -545,7 +545,7 @@ def footer_html(lang, C, ALL):
 
 
 def make_shots():
-    """Réduit les captures de la 1.24 (1206 px) à 540 px en JPEG, par langue."""
+    """Réduit les captures de la version (1206 px) à 540 px en JPEG, par langue."""
     out_root = os.path.join(ROOT, "assets", "screens")
     if not os.path.isdir(SHOTS_SRC):
         print("captures introuvables (%s) : on garde celles déjà générées" % SHOTS_SRC)
