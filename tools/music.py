@@ -185,33 +185,63 @@ def keyboard(lang, first_octave=4, octaves=1, highlight=(), marks=None, labels=T
     """Clavier : touches blanches de do(first_octave) à do(first_octave+octaves).
     highlight : indices de touches blanches (0 = do) à colorer.
     marks : liste de textes entre touches blanches successives (pour la gamme)."""
-    wk, hk = 34, 120
+    # Le dessin reprend celui de l'app (PianoWhiteKey, PianoBlackKey,
+    # KeyboardGeometry) : une blanche quatre fois plus haute que large, en
+    # dégradé blanc → gris clair, bord sombre et coins arrondis ; une noire de
+    # 0,6 fois la largeur et la hauteur d'une blanche, en dégradé noir, arrondie
+    # en bas ; la touche mise en avant en dégradé jaune → orange → rouge. Le
+    # clavier est posé dans un boîtier sombre, comme sur l'écran de l'app.
+    global _KB_SEQ
+    _KB_SEQ += 1
+    uid = "kb%d" % _KB_SEQ
+    wk, hk, gap, pad = 40, 160, 2, 7
+    bw, bh = wk * 0.6, hk * 0.6
     n_white = 7 * octaves + (1 if extra_c else 0)
-    top = 26 if marks else 4
-    width = wk * n_white + 8
-    parts = []
+    top = 28 if marks else 0
+    kx, ky = pad, top + pad  # coin des touches dans le boîtier
+    width = wk * n_white + 2 * pad
+    height = top + hk + 2 * pad
+    defs = (
+        '<defs>'
+        '<linearGradient id="%(u)sw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E6E6E6"/></linearGradient>'
+        '<linearGradient id="%(u)son" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFCC00"/><stop offset=".5" stop-color="#FF9500"/><stop offset="1" stop-color="#FF3B30"/></linearGradient>'
+        '<linearGradient id="%(u)sb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000000"/><stop offset="1" stop-color="#262626"/></linearGradient>'
+        '<linearGradient id="%(u)sedge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".3"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></linearGradient>'
+        '<filter id="%(u)ssh" x="-20%%" y="-10%%" width="140%%" height="130%%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity=".35"/></filter>'
+        '<filter id="%(u)sglow" x="-30%%" y="-10%%" width="160%%" height="140%%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#E85400" flood-opacity=".45"/></filter>'
+        '</defs>') % {"u": uid}
+    parts = [defs, '<rect x="0" y="%d" width="%d" height="%d" rx="14" fill="#1C1C1E"/>' % (top, width, hk + 2 * pad)]
     for i in range(n_white):
-        x = 4 + i * wk
+        x = kx + i * wk + gap / 2.0
         on = i in highlight
-        parts.append('<rect x="%d" y="%d" width="%d" height="%d" rx="4" fill="%s" stroke="%s" stroke-width="1.2"/>' % (
-            x, top, wk, hk, ACCENT if on else "#fff", LINE))
+        m = midi(i) + 12 * (first_octave - 4)  # data-m : la touche s'allume à l'écoute
+        parts.append('<rect data-m="%d" x="%.1f" y="%d" width="%.1f" height="%d" rx="7" fill="url(#%s%s)" stroke="%s" '
+                     'stroke-width="1.5" filter="url(#%s%s)"/>' % (
+                         m, x, ky, wk - gap, hk, uid, "on" if on else "w",
+                         "rgba(255,255,255,.45)" if on else "url(#%sedge)" % uid, uid, "glow" if on else "sh"))
         if labels:
-            parts.append('<text x="%d" y="%d" text-anchor="middle" font-size="12" fill="%s"%s>%s</text>' % (
-                x + wk / 2, top + hk - 10, "#fff" if on else INK, ' font-weight="700"' if on else "",
+            parts.append('<text data-m="%d" x="%.1f" y="%.1f" text-anchor="middle" font-size="13" font-weight="700" fill="%s">%s</text>' % (
+                m, kx + i * wk + wk / 2.0, ky + hk * 0.85 + 4, "#fff" if on else "rgba(0,0,0,.7)",
                 esc(NAMES[lang][i % 7])))
+    r = 5  # arrondi du bas des noires
     for i in range(n_white - 1):
         if i % 7 in (0, 1, 3, 4, 5):
-            x = 4 + (i + 1) * wk - 11
-            parts.append('<rect x="%d" y="%d" width="22" height="74" rx="3" fill="%s"/>' % (x, top, INK))
+            x = kx + (i + 1) * wk - bw / 2.0
+            d = "M%.1f %d h%.1f v%.1f q0 %d -%d %d h-%.1f q-%d 0 -%d -%d z" % (
+                x, ky, bw, bh - r, r, r, r, bw - 2 * r, r, r, r)
+            parts.append('<path data-m="%d" d="%s" fill="url(#%sb)" stroke="rgba(255,255,255,.18)" stroke-width="1.2" '
+                         'filter="url(#%ssh)"/>' % (midi(i) + 1 + 12 * (first_octave - 4), d, uid, uid))
     if marks:
         for i, m in enumerate(marks):
-            x = 4 + (i + 1) * wk
-            parts.append('<text x="%d" y="16" text-anchor="middle" font-size="13" font-weight="700" fill="%s">%s</text>' % (
+            x = kx + (i + 1) * wk
+            parts.append('<text x="%d" y="18" text-anchor="middle" font-size="14" font-weight="700" fill="%s">%s</text>' % (
                 x, ACCENT if m in ("½", "H", "S") else INK, esc(m)))
-    height = top + hk + 4
     return ('<svg class="keys" viewBox="0 0 %d %d" width="%d" height="%d" role="img" '
             'font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">%s</svg>') % (
         width, height, width, height, "".join(parts))
+
+
+_KB_SEQ = 0
 
 
 def rhythm_cards(lang):

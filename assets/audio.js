@@ -1,57 +1,99 @@
-// L'écoute des dessins des leçons : un petit synthé dans le navigateur, sans
-// fichier son. Chaque bouton .play porte son programme dans data-play :
+// L'écoute des dessins des leçons, avec le piano de l'app. Chaque bouton .play
+// porte son programme dans data-play :
 // {"bpm": 80, "ev": [[temps, [notes MIDI], durée], ...], "clk": [[temps, accent], ...]}
 // (temps et durées en battements). Un second appui arrête l'écoute.
+//
+// Les notes viennent de la banque de sons de l'app (assets/piano/, une note
+// sur trois demi-tons, de do2 à do6, enregistrées par tools/render_piano.swift) :
+// le navigateur transpose les autres d'un demi-ton au plus. Le clic du
+// métronome est le « tac » de l'app. Seules les notes utiles sont chargées,
+// au premier appui.
 (function () {
   "use strict";
-  var ctx = null, playing = null;
+  var BASE = "/assets/piano/", LOW = 36, HIGH = 84, STEP = 3;
+  var ctx = null, bus = null, playing = null, buffers = {}, loading = {};
 
   function audio() {
     if (!ctx) {
       var AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return null;
       ctx = new AC();
+      // Un compresseur doux : un accord de quatre notes ne sature pas.
+      var comp = ctx.createDynamicsCompressor();
+      comp.threshold.value = -12;
+      comp.knee.value = 12;
+      comp.ratio.value = 4;
+      bus = ctx.createGain();
+      bus.gain.value = 2.2; // les enregistrements sont à -14 dB
+      bus.connect(comp);
+      comp.connect(ctx.destination);
     }
     if (ctx.state === "suspended") ctx.resume();
     return ctx;
   }
 
-  function freq(m) { return 440 * Math.pow(2, (m - 69) / 12); }
-
-  // Une note proche d'un piano : un fondamental et deux harmoniques qui s'éteignent.
-  function note(out, m, t, dur) {
-    var g = ctx.createGain();
-    g.gain.setValueAtTime(0.0001, t);
-    g.gain.exponentialRampToValueAtTime(0.22, t + 0.008);
-    g.gain.exponentialRampToValueAtTime(0.08, t + 0.25);
-    g.gain.setValueAtTime(0.08, t + Math.max(dur - 0.05, 0.26));
-    g.gain.exponentialRampToValueAtTime(0.0001, t + dur + 0.35);
-    g.connect(out);
-    [[1, "triangle", 1], [2, "sine", 0.35], [3, "sine", 0.12]].forEach(function (h) {
-      var o = ctx.createOscillator(), hg = ctx.createGain();
-      o.type = h[1];
-      o.frequency.value = freq(m) * h[0];
-      hg.gain.value = h[2];
-      o.connect(hg); hg.connect(g);
-      o.start(t); o.stop(t + dur + 0.4);
-    });
+  function sampleFor(m) {
+    var s = LOW + Math.round((m - LOW) / STEP) * STEP;
+    return Math.min(HIGH, Math.max(LOW, s));
   }
 
-  // Le clic du métronome, plus aigu sur le premier temps.
+  function load(name) {
+    if (buffers[name]) return Promise.resolve(buffers[name]);
+    if (!loading[name]) {
+      loading[name] = fetch(BASE + name)
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
+        .then(function (data) {
+          // Safari ancien n'a que la forme à rappels de decodeAudioData.
+          return new Promise(function (ok, ko) { ctx.decodeAudioData(data, ok, ko); });
+        })
+        .then(function (b) { buffers[name] = b; return b; })
+        .catch(function () { delete loading[name]; return null; });
+    }
+    return loading[name];
+  }
+
+  // Une note de piano, relâchée en douceur à la fin de sa durée.
+  function note(out, m, t, dur) {
+    var s = sampleFor(m), buf = buffers[s + ".m4a"];
+    if (!buf) return;
+    var src = ctx.createBufferSource(), g = ctx.createGain();
+    src.buffer = buf;
+    src.playbackRate.value = Math.pow(2, (m - s) / 12);
+    var end = t + Math.max(dur, 0.15);
+    g.gain.setValueAtTime(1, t);
+    g.gain.setValueAtTime(1, end);
+    g.gain.setTargetAtTime(0.0001, end, 0.12);
+    src.connect(g); g.connect(out);
+    src.start(t);
+    src.stop(Math.min(end + 0.8, t + buf.duration / src.playbackRate.value));
+  }
+
+  // Le clic du métronome : plus fort et un peu plus aigu sur le premier temps.
   function click(out, t, accent) {
-    var o = ctx.createOscillator(), g = ctx.createGain();
-    o.type = "square";
-    o.frequency.value = accent ? 1600 : 1100;
-    g.gain.setValueAtTime(0.0001, t);
-    g.gain.exponentialRampToValueAtTime(accent ? 0.12 : 0.07, t + 0.002);
-    g.gain.exponentialRampToValueAtTime(0.0001, t + 0.04);
-    o.connect(g); g.connect(out);
-    o.start(t); o.stop(t + 0.05);
+    var buf = buffers["tac.mp3"];
+    if (!buf) return;
+    var src = ctx.createBufferSource(), g = ctx.createGain();
+    src.buffer = buf;
+    src.playbackRate.value = accent ? 1.25 : 1;
+    g.gain.value = accent ? 0.5 : 0.25;
+    src.connect(g); g.connect(out);
+    src.start(t);
+  }
+
+  // Les touches du dessin (data-m = note MIDI) s'allument pendant leur note.
+  function light(token, m, t, dur) {
+    var keys = token.keys.filter(function (k) { return +k.getAttribute("data-m") === m; });
+    if (!keys.length) return;
+    var on = Math.max(0, (t - ctx.currentTime) * 1000), off = on + Math.max(dur, 0.15) * 1000 - 30;
+    token.lights.push(setTimeout(function () { keys.forEach(function (k) { k.classList.add("lit"); }); }, on));
+    token.lights.push(setTimeout(function () { keys.forEach(function (k) { k.classList.remove("lit"); }); }, off));
   }
 
   function stop() {
     if (!playing) return;
-    try { playing.out.gain.setTargetAtTime(0.0001, ctx.currentTime, 0.02); } catch (e) {}
+    playing.lights.forEach(clearTimeout);
+    playing.keys.forEach(function (k) { k.classList.remove("lit"); });
+    try { playing.out.gain.setTargetAtTime(0.0001, ctx.currentTime, 0.03); } catch (e) {}
     playing.button.classList.remove("is-playing");
     clearTimeout(playing.timer);
     playing = null;
@@ -63,20 +105,36 @@
     if (same || !audio()) return;
     var prog;
     try { prog = JSON.parse(button.getAttribute("data-play")); } catch (e) { return; }
-    var beat = 60 / (prog.bpm || 80), t0 = ctx.currentTime + 0.08, end = 0;
-    var out = ctx.createGain();
-    out.gain.value = 1;
-    out.connect(ctx.destination);
+    var names = {};
     (prog.ev || []).forEach(function (e) {
-      e[1].forEach(function (m) { note(out, m, t0 + e[0] * beat, e[2] * beat); });
-      end = Math.max(end, (e[0] + e[2]) * beat);
+      e[1].forEach(function (m) { names[sampleFor(m) + ".m4a"] = 1; });
     });
-    (prog.clk || []).forEach(function (c) {
-      click(out, t0 + c[0] * beat, c[1]);
-      end = Math.max(end, c[0] * beat);
-    });
+    if ((prog.clk || []).length) names["tac.mp3"] = 1;
+
+    var out = ctx.createGain();
+    out.connect(bus);
+    var fig = button.closest("figure");
+    var token = { button: button, out: out, timer: null, lights: [],
+                  keys: fig ? [].slice.call(fig.querySelectorAll("[data-m]")) : [] };
+    playing = token;
     button.classList.add("is-playing");
-    playing = { button: button, out: out, timer: setTimeout(stop, (end + 0.6) * 1000) };
+
+    Promise.all(Object.keys(names).map(load)).then(function () {
+      if (playing !== token) return; // arrêté pendant le chargement
+      var beat = 60 / (prog.bpm || 80), t0 = ctx.currentTime + 0.06, end = 0;
+      (prog.ev || []).forEach(function (e) {
+        e[1].forEach(function (m) {
+          note(out, m, t0 + e[0] * beat, e[2] * beat);
+          light(token, m, t0 + e[0] * beat, e[2] * beat);
+        });
+        end = Math.max(end, (e[0] + e[2]) * beat);
+      });
+      (prog.clk || []).forEach(function (c) {
+        click(out, t0 + c[0] * beat, c[1]);
+        end = Math.max(end, c[0] * beat);
+      });
+      token.timer = setTimeout(stop, (end + 0.8) * 1000);
+    });
   }
 
   document.addEventListener("click", function (ev) {

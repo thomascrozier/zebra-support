@@ -455,6 +455,8 @@ section{padding:36px 16px}
 .play:hover{background:#FFF1E4}
 .play.is-playing{background:var(--accent);color:#fff}
 .rcard .play{margin-top:8px}
+.keys .lit{fill:#FF9500;transition:fill .05s}
+.keys text.lit{fill:#fff}
 .linkmaker{display:grid;grid-template-columns:1fr 140px;gap:12px;align-items:end;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin:14px 0}
 .linkmaker label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
 .linkmaker label,.linkmaker select,.linkmaker input{min-width:0;width:100%}
