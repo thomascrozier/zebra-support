@@ -169,7 +169,7 @@ def render(lang, key, C, ALL):
             alternates=alternates, og_locale=OG_LOCALE[lang], og_image=SITE + "/assets/og-home.jpg",
             jsonld="", home=page_path(lang, "home", C), nav_topics=nav_topics,
             lang_links=lang_links, cta=esc(ui["cta"]), store=esc(store_url(lang, campaign + "-menu")),
-            body="\n".join(body), footer=C["footer_html"], css=CSS, menu=esc(ui["menu"]),
+            body="\n".join(body), footer=C["footer_html"], audio_v=AUDIO_V, css=CSS, menu=esc(ui["menu"]),
             langs_label=esc(ui["langs_label"]), app_id=APP_ID, globe=GLOBE_SVG,
             lang_current=esc(ui["lang_name"]))
     # En-tête de la page : la question en titre, la réponse tout de suite.
@@ -239,7 +239,7 @@ def render(lang, key, C, ALL):
         alternates=alternates, og_locale=OG_LOCALE[lang], og_image=og_image,
         jsonld=jsonld, home=page_path(lang, "home", C), nav_topics=nav_topics,
         lang_links=lang_links, cta=esc(ui["cta"]), store=esc(store_url(lang, campaign + "-menu")),
-        body=with_figures("\n".join(body), lang), footer=C["footer_html"], css=CSS, menu=esc(ui["menu"]),
+        body=with_figures("\n".join(body), lang), footer=C["footer_html"], audio_v=AUDIO_V, css=CSS, menu=esc(ui["menu"]),
         langs_label=esc(ui["langs_label"]), app_id=APP_ID, globe=GLOBE_SVG,
         lang_current=esc(ui["lang_name"]))
 
@@ -331,6 +331,11 @@ GLOBE_SVG = ('<svg class="globe" viewBox="0 0 24 24" width="20" height="20" aria
              '<path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.8 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.8-3.9-9.5S9.4 5.2 12 2.5z"/></svg>')
 
 
+# Version du script d'écoute, dans son adresse : le site le sert avec 4 h de
+# cache, et sans elle un navigateur garde l'ancien son après une mise à jour.
+import hashlib  # noqa: E402
+AUDIO_V = hashlib.sha1(open(os.path.join(ROOT, "assets", "audio.js"), "rb").read()).hexdigest()[:8]
+
 TEMPLATE = """<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -370,7 +375,7 @@ TEMPLATE = """<!DOCTYPE html>
 {body}
 </main>
 {footer}
-<script src="/assets/audio.js" defer></script>
+<script src="/assets/audio.js?v={audio_v}" defer></script>
 <script>document.addEventListener("click",function(e){{document.querySelectorAll("details.lang-menu[open]").forEach(function(d){{if(!d.contains(e.target))d.open=false;}});}});</script>
 </body>
 </html>
