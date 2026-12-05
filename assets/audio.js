@@ -81,12 +81,28 @@
   }
 
   // Les touches du dessin (data-m = note MIDI) s'allument pendant leur note.
-  function light(token, m, t, dur) {
-    var keys = token.keys.filter(function (k) { return +k.getAttribute("data-m") === m; });
+  // Ce qui s'allume pour la note m jouée au temps beatT : les touches et les
+  // halos des notes (data-m), seulement dans la partie du dessin qui sonne à
+  // ce moment (data-seg), et seulement à leurs temps quand ils en ont (data-t).
+  function light(token, prog, m, beatT, t, dur) {
+    var part = null;
+    (prog.seg || []).forEach(function (sg, i) {
+      if (beatT >= sg[0] && beatT < sg[1]) part = segEls(token, sg.length > 2 ? sg[2] : i);
+    });
+    var keys = token.keys.filter(function (k) {
+      if (+k.getAttribute("data-m") !== m) return false;
+      var times = k.getAttribute("data-t");
+      if (times && times.split(" ").map(Number).indexOf(beatT) < 0) return false;
+      return !part || part.some(function (p) { return p.contains(k); });
+    });
     if (!keys.length) return;
     var on = Math.max(0, (t - ctx.currentTime) * 1000), off = on + Math.max(dur, 0.15) * 1000 - 30;
     token.lights.push(setTimeout(function () { keys.forEach(function (k) { k.classList.add("lit"); }); }, on));
     token.lights.push(setTimeout(function () { keys.forEach(function (k) { k.classList.remove("lit"); }); }, off));
+  }
+
+  function segEls(token, i) {
+    return token.segs.filter(function (k) { return +k.getAttribute("data-seg") === i; });
   }
 
   function stop() {
@@ -114,7 +130,7 @@
 
     var out = ctx.createGain();
     out.connect(bus);
-    var fig = button.closest("figure");
+    var fig = button.closest(".rcard, figure");
     var token = { button: button, out: out, timer: null, lights: [],
                   keys: fig ? [].slice.call(fig.querySelectorAll("[data-m]")) : [],
                   segs: fig ? [].slice.call(fig.querySelectorAll("[data-seg]")) : [] };
@@ -127,7 +143,7 @@
       (prog.ev || []).forEach(function (e) {
         e[1].forEach(function (m) {
           note(out, m, t0 + e[0] * beat, e[2] * beat);
-          light(token, m, t0 + e[0] * beat, e[2] * beat);
+          light(token, prog, m, e[0], t0 + e[0] * beat, e[2] * beat);
         });
         end = Math.max(end, (e[0] + e[2]) * beat);
       });
@@ -137,7 +153,7 @@
       });
       // La partie du dessin qui sonne (un intervalle, par exemple) est encadrée.
       (prog.seg || []).forEach(function (sg, i) {
-        var el = token.segs.filter(function (k) { return +k.getAttribute("data-seg") === i; });
+        var el = segEls(token, sg.length > 2 ? sg[2] : i);
         var on = Math.max(0, (t0 + sg[0] * beat - ctx.currentTime) * 1000);
         var off = Math.max(0, (t0 + sg[1] * beat - ctx.currentTime) * 1000);
         token.lights.push(setTimeout(function () { el.forEach(function (k) { k.classList.add("is-now"); }); }, on));

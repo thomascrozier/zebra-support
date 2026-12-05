@@ -88,6 +88,20 @@ def glyph(name, x, y, size=GAP, fill=INK):
         G[name]["d"], x, y, s, -s, fill)
 
 
+def halo(x, y, m, size=GAP, times=None):
+    """Un halo derrière une tête de note (origine du signe en x, y), éteint par
+    défaut : assets/audio.js l'allume pendant que la note m sonne. times : les
+    seuls temps (en battements) où il s'allume, quand la même note revient."""
+    t = ' data-t="%s"' % " ".join("%g" % v for v in times) if times else ""
+    return '<ellipse class="halo" data-m="%d"%s cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f"/>' % (
+        m, t, x + size * 0.59, y, size * 0.95, size * 0.8)
+
+
+def seg_svg(svg, i):
+    """Marque un dessin comme la partie i de sa figure, encadrée quand elle sonne."""
+    return svg.replace("<svg ", '<svg data-seg="%d" ' % i, 1)
+
+
 def step_of(letter_index, octave):
     """Position diatonique : do4 = 0, ré4 = 1… (une unité = une demi-interligne)."""
     return (octave - 4) * 7 + letter_index
@@ -138,6 +152,7 @@ class Staff:
                 x - 5, y, x + 20, y, LINE))
 
     def note(self, x, step, color=INK, glyph_name="noteheadBlack", acc=None):
+        self.parts.append(halo(x, self.y(step), midi(step)))
         self.ledgers(x, step)
         if acc:
             self.parts.append(glyph(acc, x - 13, self.y(step), fill=color))
@@ -253,8 +268,8 @@ def rhythm_cards(lang):
         unit = t["beat"] if dur in ("1", "½", "¼") else t["beats"]
         # Une interligne de 14 px ; la ronde et les silences longs se posent sur une ligne.
         svg = ('<svg viewBox="0 0 120 80" width="120" height="80" aria-hidden="true">'
-               '<line x1="6" y1="56" x2="114" y2="56" stroke="#d9c7b5" stroke-width="1"/>%s%s</svg>') % (
-            glyph(n, 22, 56, size=14), glyph(r, 84, 56 if r in ("restWhole", "restHalf") else 42, size=14))
+               '<line x1="6" y1="56" x2="114" y2="56" stroke="#d9c7b5" stroke-width="1"/>%s%s%s</svg>') % (
+            halo(22, 56, 67, size=14), glyph(n, 22, 56, size=14), glyph(r, 84, 56 if r in ("restWhole", "restHalf") else 42, size=14))
         length = {"4": 4.0, "2": 2.0, "1": 1.0, "½": 0.5, "¼": 0.25}[dur]
         events = [[i * length, [67], length * 0.92] for i in range(int(4 / length))]
         clicks = [[float(b), b == 0] for b in range(4)]
@@ -267,11 +282,13 @@ def time_signatures(lang):
     out = []
     for up in (4, 3):
         st = Staff("treble", 90 + 40 * up, timesig=(up, 4))
+        first = 0 if up == 4 else 9  # début de la mesure dans program("time_signatures")
         for i in range(up):
+            st.parts.append(halo(90 + i * 40, st.y(4), 67, times=[first + i + k * up for k in range(2)]))
             st.parts.append(glyph("noteQuarterUp", 90 + i * 40, st.y(4)))
         st.parts.append('<line x1="%d" y1="%d" x2="%d" y2="%d" stroke="%s" stroke-width="1.6"/>' % (
             st.width - 6, st.top, st.width - 6, st.bottom_y, LINE))
-        out.append(st.svg(height=96, title="%d/4" % up))
+        out.append(seg_svg(st.svg(height=96, title="%d/4" % up), len(out)))
     return fig('<div class="row">%s</div>' % "".join(out))
 
 
@@ -332,13 +349,15 @@ def play_button(lang, events, bpm=80, clicks=None, segments=None):
 def program(name):
     """Ce que joue le bouton d'un dessin, ou None."""
     if name == "treble_lines":
-        return {"ev": seq([2, 4, 6, 8, 10]) + seq([3, 5, 7, 9], start=6)}
+        return {"ev": seq([2, 4, 6, 8, 10]) + seq([3, 5, 7, 9], start=6), "seg": [[0, 5], [6, 10]]}
     if name == "treble_landmarks":
         return {"ev": seq([0, 4, 10], dur=1, gap=0.5)}
     if name == "bass_lines":
-        return {"ev": seq([-10, -8, -6, -4, -2]) + seq([-9, -7, -5, -3], start=6)}
+        return {"ev": seq([-10, -8, -6, -4, -2]) + seq([-9, -7, -5, -3], start=6), "seg": [[0, 5], [6, 10]]}
     if name == "bass_vs_treble":
-        return {"ev": seq([2, -10], dur=1.5, gap=0.5) + seq([3, -9], dur=1.5, gap=0.5, start=5)}
+        # Les deux portées jouent chacune à leur tour : [début, fin, rang de la partie].
+        return {"ev": seq([2, -10], dur=1.5, gap=0.5) + seq([3, -9], dur=1.5, gap=0.5, start=5),
+                "seg": [[0, 1.5, 0], [2, 3.5, 1], [5, 6.5, 0], [7, 8.5, 1]]}
     if name == "middle_c":
         return {"ev": [[0, [60], 2]]}
     if name == "keyboard_names":
@@ -348,7 +367,8 @@ def program(name):
     if name == "chords":
         maj, mino = [7, 9, 11], [5, 7, 9]
         return {"ev": seq(maj, dur=0.5) + [[1.75, [midi(x) for x in maj], 2]]
-                + seq(mino, dur=0.5, start=4.5) + [[6.25, [midi(x) for x in mino], 2]]}
+                + seq(mino, dur=0.5, start=4.5) + [[6.25, [midi(x) for x in mino], 2]],
+                "seg": [[0, 3.75], [4.5, 8.25]]}
     if name == "intervals":
         ev, seg, t = [], [], 0.0
         for tg in [1, 2, 3, 4, 7]:
@@ -359,7 +379,7 @@ def program(name):
     if name == "time_signatures":
         ev = [[float(i), [67], 0.9] for i in range(8)] + [[9.0 + i, [67], 0.9] for i in range(6)]
         clk = [[float(i), i % 4 == 0] for i in range(8)] + [[9.0 + i, i % 3 == 0] for i in range(6)]
-        return {"ev": ev, "clk": clk, "bpm": 92}
+        return {"ev": ev, "clk": clk, "bpm": 92, "seg": [[0, 8], [9, 15]]}
     return None
 
 
@@ -368,14 +388,14 @@ def _figure(name, lang):
     nm = NAMES[lang]
     if name == "treble_lines":
         return fig('<div class="row">%s%s</div>' % (
-            staff_notes(lang, "treble", [2, 4, 6, 8, 10], t["lines"], highlight=[4], heading=t["lines"]),
-            staff_notes(lang, "treble", [3, 5, 7, 9], t["spaces"], heading=t["spaces"])))
+            seg_svg(staff_notes(lang, "treble", [2, 4, 6, 8, 10], t["lines"], highlight=[4], heading=t["lines"]), 0),
+            seg_svg(staff_notes(lang, "treble", [3, 5, 7, 9], t["spaces"], heading=t["spaces"]), 1)))
     if name == "treble_landmarks":
         return fig(staff_notes(lang, "treble", [0, 4, 10], t["treble"], highlight=[0, 4, 10], spacing=60))
     if name == "bass_lines":
         return fig('<div class="row">%s%s</div>' % (
-            staff_notes(lang, "bass", [-10, -8, -6, -4, -2], t["lines"], highlight=[-4], heading=t["lines"]),
-            staff_notes(lang, "bass", [-9, -7, -5, -3], t["spaces"], heading=t["spaces"])))
+            seg_svg(staff_notes(lang, "bass", [-10, -8, -6, -4, -2], t["lines"], highlight=[-4], heading=t["lines"]), 0),
+            seg_svg(staff_notes(lang, "bass", [-9, -7, -5, -3], t["spaces"], heading=t["spaces"]), 1)))
     if name == "bass_vs_treble":
         a = Staff("treble", 150)
         b = Staff("bass", 150)
@@ -385,7 +405,7 @@ def _figure(name, lang):
             for i, s in enumerate(steps):
                 st.note(70 + i * 44, s, color=ACCENT if i == 0 else INK)
                 st.label(74 + i * 44, nm[s % 7], color=ACCENT if i == 0 else INK, bold=True)
-        return fig('<div class="row">%s%s</div>' % (a.svg(title=t["treble"]), b.svg(title=t["bass"])), t["same_place"])
+        return fig('<div class="row">%s%s</div>' % (seg_svg(a.svg(title=t["treble"]), 0), seg_svg(b.svg(title=t["bass"]), 1)), t["same_place"])
     if name == "middle_c":
         a = Staff("treble", 130)
         b = Staff("bass", 130)
@@ -411,7 +431,7 @@ def _figure(name, lang):
         return fig(key_signature(lang, "flats"))
     if name == "chords":
         return fig('<div class="row">%s%s</div>' % (
-            chord(lang, [7, 9, 11], t["major"]), chord(lang, [5, 7, 9], t["minor"])))
+            seg_svg(chord(lang, [7, 9, 11], t["major"]), 0), seg_svg(chord(lang, [5, 7, 9], t["minor"]), 1)))
     if name == "intervals":
         # Une petite portée par intervalle : elles passent à la ligne sur téléphone.
         svgs = []
@@ -421,7 +441,7 @@ def _figure(name, lang):
             st.note(84, tg, color=ACCENT)
             st.label(74, lab, bold=True, y=st.bottom_y + 40)
             # data-seg : la portée s'encadre pendant que son intervalle sonne.
-            svgs.append(st.svg(height=140, title=lab).replace('<svg ', '<svg data-seg="%d" ' % len(svgs), 1))
+            svgs.append(seg_svg(st.svg(height=140, title=lab), len(svgs)))
         return fig('<div class="row">%s</div>' % "".join(svgs))
     raise KeyError(name)
 
