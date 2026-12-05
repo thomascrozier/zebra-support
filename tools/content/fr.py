@@ -7,7 +7,7 @@ C["app_description"] = ("Zebra est une application gratuite pour iPhone et iPad 
 
 C["ui"] = {
     "lang_name": "Français",
-    "nav": {'home': 'Accueil', 'read': 'Lire les notes', 'bass': 'Clé de fa', 'rhythm': 'Rythme', 'ear': 'Oreille', 'theory': 'Gammes et accords', 'kids': 'Enfants', 'midi': 'Piano (MIDI)', 'teachers': 'Profs', 'faq': 'FAQ'},
+    "nav": {'home': 'Accueil', 'read': 'Lire les notes', 'bass': 'Clé de fa', 'rhythm': 'Rythme', 'ear': 'Écoute', 'theory': 'Gammes et accords', 'kids': 'Enfants', 'midi': 'Piano (MIDI)', 'teachers': 'Profs', 'faq': 'FAQ'},
     "menu": "Menu",
     "cta": "Télécharger",
     "badge_small": "Télécharger dans l'",

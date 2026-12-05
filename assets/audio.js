@@ -93,6 +93,7 @@
     if (!playing) return;
     playing.lights.forEach(clearTimeout);
     playing.keys.forEach(function (k) { k.classList.remove("lit"); });
+    playing.segs.forEach(function (k) { k.classList.remove("is-now"); });
     try { playing.out.gain.setTargetAtTime(0.0001, ctx.currentTime, 0.03); } catch (e) {}
     playing.button.classList.remove("is-playing");
     clearTimeout(playing.timer);
@@ -115,7 +116,8 @@
     out.connect(bus);
     var fig = button.closest("figure");
     var token = { button: button, out: out, timer: null, lights: [],
-                  keys: fig ? [].slice.call(fig.querySelectorAll("[data-m]")) : [] };
+                  keys: fig ? [].slice.call(fig.querySelectorAll("[data-m]")) : [],
+                  segs: fig ? [].slice.call(fig.querySelectorAll("[data-seg]")) : [] };
     playing = token;
     button.classList.add("is-playing");
 
@@ -132,6 +134,14 @@
       (prog.clk || []).forEach(function (c) {
         click(out, t0 + c[0] * beat, c[1]);
         end = Math.max(end, c[0] * beat);
+      });
+      // La partie du dessin qui sonne (un intervalle, par exemple) est encadrée.
+      (prog.seg || []).forEach(function (sg, i) {
+        var el = token.segs.filter(function (k) { return +k.getAttribute("data-seg") === i; });
+        var on = Math.max(0, (t0 + sg[0] * beat - ctx.currentTime) * 1000);
+        var off = Math.max(0, (t0 + sg[1] * beat - ctx.currentTime) * 1000);
+        token.lights.push(setTimeout(function () { el.forEach(function (k) { k.classList.add("is-now"); }); }, on));
+        token.lights.push(setTimeout(function () { el.forEach(function (k) { k.classList.remove("is-now"); }); }, off));
       });
       token.timer = setTimeout(stop, (end + 0.8) * 1000);
     });

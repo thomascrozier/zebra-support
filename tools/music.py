@@ -315,8 +315,13 @@ def seq(steps, dur=1.0, gap=0.0, start=0.0):
     return [[start + i * (dur + gap), [midi(x)], dur] for i, x in enumerate(steps)]
 
 
-def play_button(lang, events, bpm=80, clicks=None):
-    data = json.dumps({"bpm": bpm, "ev": events, "clk": clicks or []}, separators=(",", ":"))
+def play_button(lang, events, bpm=80, clicks=None, segments=None):
+    """segments : [début, fin] en battements de chaque partie du dessin
+    (data-seg = son rang), encadrée pendant qu'elle sonne."""
+    prog = {"bpm": bpm, "ev": events, "clk": clicks or []}
+    if segments:
+        prog["seg"] = segments
+    data = json.dumps(prog, separators=(",", ":"))
     return ('<button class="play" type="button" data-play=\'%s\'>'
             '<svg class="i-play" viewBox="0 0 10 12" width="10" height="12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>'
             '<svg class="i-pause" viewBox="0 0 10 12" width="10" height="12" aria-hidden="true"><path d="M0 0h3.5v12H0zM6.5 0H10v12H6.5z" fill="currentColor"/></svg>'
@@ -345,11 +350,12 @@ def program(name):
         return {"ev": seq(maj, dur=0.5) + [[1.75, [midi(x) for x in maj], 2]]
                 + seq(mino, dur=0.5, start=4.5) + [[6.25, [midi(x) for x in mino], 2]]}
     if name == "intervals":
-        ev, t = [], 0.0
+        ev, seg, t = [], [], 0.0
         for tg in [1, 2, 3, 4, 7]:
             ev += seq([0, tg], dur=0.75, start=t) + [[t + 1.6, [midi(0), midi(tg)], 1.2]]
+            seg.append([t, t + 2.8])
             t += 3.6
-        return {"ev": ev, "bpm": 90}
+        return {"ev": ev, "bpm": 90, "seg": seg}
     if name == "time_signatures":
         ev = [[float(i), [67], 0.9] for i in range(8)] + [[9.0 + i, [67], 0.9] for i in range(6)]
         clk = [[float(i), i % 4 == 0] for i in range(8)] + [[9.0 + i, i % 3 == 0] for i in range(6)]
@@ -414,7 +420,8 @@ def _figure(name, lang):
             st.note(56, 0)
             st.note(84, tg, color=ACCENT)
             st.label(74, lab, bold=True, y=st.bottom_y + 40)
-            svgs.append(st.svg(height=140, title=lab))
+            # data-seg : la portée s'encadre pendant que son intervalle sonne.
+            svgs.append(st.svg(height=140, title=lab).replace('<svg ', '<svg data-seg="%d" ' % len(svgs), 1))
         return fig('<div class="row">%s</div>' % "".join(svgs))
     raise KeyError(name)
 
@@ -424,5 +431,5 @@ def figure(name, lang):
     out = _figure(name, lang)
     prog = program(name)
     if prog and out.endswith("</figure>"):
-        out = out[:-len("</figure>")] + play_button(lang, prog["ev"], prog.get("bpm", 80), prog.get("clk")) + "</figure>"
+        out = out[:-len("</figure>")] + play_button(lang, prog["ev"], prog.get("bpm", 80), prog.get("clk"), prog.get("seg")) + "</figure>"
     return out
