@@ -25,6 +25,14 @@
 <meta property="og:url" content="https://zebra-musicapp.com/it/assistenza/" />
 <meta name="twitter:card" content="summary_large_image" />
 
+<script>(function(){try{
+if(document.documentElement.lang!=="en"||localStorage.getItem("zebra-lang"))return;
+var ls=navigator.languages||[navigator.language||""];
+for(var i=0;i<ls.length;i++){var l=String(ls[i]).slice(0,2).toLowerCase();
+if(l==="en")return;
+if(["fr","de","es","it"].indexOf(l)>=0){var a=document.querySelector('link[rel=alternate][hreflang="'+l+'"]');
+if(a)location.replace(new URL(a.href).pathname+location.search+location.hash);return;}}
+}catch(e){}})();</script>
 <style>
 :root{--accent:#E85400;--accent-2:#FF7A1A;--amber:#FFA600;--bg:#FFFBF6;--bg-2:#FFF3E6;--card:#FFFFFF;--line:#EEDFCF;--text:#2A1E14;--muted:#6B5A4A;--link:#B8420A;--grad:linear-gradient(135deg,var(--amber),#FF5E00);--radius:16px}
 *{box-sizing:border-box}
@@ -175,6 +183,6 @@ footer.site{border-top:1px solid var(--line);padding:28px 16px;color:var(--muted
 </main>
 <footer class="site"><div class="foot-inner"><div class="foot-cols"><div><strong>Zebra Music</strong><a href="/it/leggere-le-note/">Leggere le note</a><a href="/it/chiave-di-basso/">Chiave di basso</a><a href="/it/ritmo/">Il ritmo</a><a href="/it/orecchio-musicale/">Orecchio musicale</a><a href="/it/scale-accordi-armature/">Scale, accordi e armature</a><a href="/it/solfeggio-per-bambini/">Solfeggio per bambini</a><a href="/it/tastiera-midi/">Suona sul tuo pianoforte (MIDI)</a><a href="/it/insegnanti/">Insegnanti</a><a href="/it/domande-frequenti/">Domande frequenti</a></div><div><strong>Lingue</strong><a href="/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a></div><div><strong>Aiuto</strong><a href="/it/assistenza/">Assistenza</a><a href="/it/privacy/">Privacy</a><a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></div></div><p>© 2026 Zebra Music. Apple, il logo Apple, iPhone e iPad sono marchi di Apple Inc. App Store è un marchio di servizio di Apple Inc.</p></div></footer>
 <script src="/assets/audio.js?v=62715ea7" defer></script>
-<script>document.addEventListener("click",function(e){document.querySelectorAll("details.lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.open=false;});});</script>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".lang-list a[lang]");if(a){try{localStorage.setItem("zebra-lang",a.getAttribute("lang"));}catch(x){}}document.querySelectorAll("details.lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.open=false;});});</script>
 </body>
 </html>

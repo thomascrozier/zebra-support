@@ -169,7 +169,7 @@ def render(lang, key, C, ALL):
             alternates=alternates, og_locale=OG_LOCALE[lang], og_image=SITE + "/assets/og-home.jpg",
             jsonld="", home=page_path(lang, "home", C), nav_topics=nav_topics,
             lang_links=lang_links, cta=esc(ui["cta"]), store=esc(store_url(lang, campaign + "-menu")),
-            body="\n".join(body), footer=C["footer_html"], audio_v=AUDIO_V, css=CSS, menu=esc(ui["menu"]),
+            body="\n".join(body), footer=C["footer_html"], audio_v=AUDIO_V, lang_js=LANG_JS, css=CSS, menu=esc(ui["menu"]),
             langs_label=esc(ui["langs_label"]), app_id=APP_ID, globe=GLOBE_SVG,
             lang_current=esc(ui["lang_name"]))
     # En-tête de la page : la question en titre, la réponse tout de suite.
@@ -239,7 +239,7 @@ def render(lang, key, C, ALL):
         alternates=alternates, og_locale=OG_LOCALE[lang], og_image=og_image,
         jsonld=jsonld, home=page_path(lang, "home", C), nav_topics=nav_topics,
         lang_links=lang_links, cta=esc(ui["cta"]), store=esc(store_url(lang, campaign + "-menu")),
-        body=with_figures("\n".join(body), lang), footer=C["footer_html"], audio_v=AUDIO_V, css=CSS, menu=esc(ui["menu"]),
+        body=with_figures("\n".join(body), lang), footer=C["footer_html"], audio_v=AUDIO_V, lang_js=LANG_JS, css=CSS, menu=esc(ui["menu"]),
         langs_label=esc(ui["langs_label"]), app_id=APP_ID, globe=GLOBE_SVG,
         lang_current=esc(ui["lang_name"]))
 
@@ -336,6 +336,20 @@ GLOBE_SVG = ('<svg class="globe" viewBox="0 0 24 24" width="20" height="20" aria
 import hashlib  # noqa: E402
 AUDIO_V = hashlib.sha1(open(os.path.join(ROOT, "assets", "audio.js"), "rb").read()).hexdigest()[:8]
 
+# La langue du navigateur. Les pages anglaises (la racine du site) envoient
+# vers la même page en français, allemand, espagnol ou italien quand c'est la
+# langue préférée du navigateur, sauf si le visiteur a déjà choisi une langue
+# dans le menu du globe (retenu dans localStorage). Les robots, qui lisent la
+# page en anglais ou sans JavaScript, voient toujours chaque langue à sa place.
+LANG_JS = """<script>(function(){try{
+if(document.documentElement.lang!=="en"||localStorage.getItem("zebra-lang"))return;
+var ls=navigator.languages||[navigator.language||""];
+for(var i=0;i<ls.length;i++){var l=String(ls[i]).slice(0,2).toLowerCase();
+if(l==="en")return;
+if(["fr","de","es","it"].indexOf(l)>=0){var a=document.querySelector('link[rel=alternate][hreflang="'+l+'"]');
+if(a)location.replace(new URL(a.href).pathname+location.search+location.hash);return;}}
+}catch(e){}})();</script>"""
+
 TEMPLATE = """<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -358,6 +372,7 @@ TEMPLATE = """<!DOCTYPE html>
 <meta property="og:url" content="{url}" />
 <meta name="twitter:card" content="summary_large_image" />
 {jsonld}
+{lang_js}
 <style>{css}</style>
 </head>
 <body>
@@ -376,7 +391,7 @@ TEMPLATE = """<!DOCTYPE html>
 </main>
 {footer}
 <script src="/assets/audio.js?v={audio_v}" defer></script>
-<script>document.addEventListener("click",function(e){{document.querySelectorAll("details.lang-menu[open]").forEach(function(d){{if(!d.contains(e.target))d.open=false;}});}});</script>
+<script>document.addEventListener("click",function(e){{var a=e.target.closest&&e.target.closest(".lang-list a[lang]");if(a){{try{{localStorage.setItem("zebra-lang",a.getAttribute("lang"));}}catch(x){{}}}}document.querySelectorAll("details.lang-menu[open]").forEach(function(d){{if(!d.contains(e.target))d.open=false;}});}});</script>
 </body>
 </html>
 """

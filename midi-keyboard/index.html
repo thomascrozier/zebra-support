@@ -26,6 +26,14 @@
 <meta name="twitter:card" content="summary_large_image" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Zebra", "alternateName": "Zebra Music", "url": "https://zebra-musicapp.com/", "description": "Zebra is a free iPhone and iPad app that teaches music theory: reading notes in treble and bass clef, rhythm, ear training, intervals, scales, chords and key signatures, through 10 games and 52 lessons. No ads, no subscription, no account.", "operatingSystem": "iOS 17.6+", "applicationCategory": "EducationalApplication", "applicationSubCategory": "Music education", "softwareVersion": "1.24", "dateModified": "2026-12-04", "inLanguage": ["en", "fr", "de", "es", "it"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "downloadUrl": "https://apps.apple.com/app/id6756319231", "installUrl": "https://apps.apple.com/app/id6756319231", "image": "https://zebra-musicapp.com/assets/app-icon.png", "screenshot": "https://zebra-musicapp.com/assets/screens/en/03_jeux.jpg", "publisher": {"@type": "Organization", "name": "Zebra Music", "url": "https://zebra-musicapp.com/", "email": "zebra.music@outlook.fr"}, "mainEntityOfPage": "https://zebra-musicapp.com/midi-keyboard/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which pianos work?", "acceptedAnswer": {"@type": "Answer", "text": "Any digital piano or keyboard that sends MIDI over USB or Bluetooth, with no special driver. Zebra has been tried with a Yamaha P-145 over USB, among others."}}, {"@type": "Question", "name": "Does MIDI cost extra?", "acceptedAnswer": {"@type": "Answer", "text": "No, it's free like everything else in Zebra."}}]}</script>
+<script>(function(){try{
+if(document.documentElement.lang!=="en"||localStorage.getItem("zebra-lang"))return;
+var ls=navigator.languages||[navigator.language||""];
+for(var i=0;i<ls.length;i++){var l=String(ls[i]).slice(0,2).toLowerCase();
+if(l==="en")return;
+if(["fr","de","es","it"].indexOf(l)>=0){var a=document.querySelector('link[rel=alternate][hreflang="'+l+'"]');
+if(a)location.replace(new URL(a.href).pathname+location.search+location.hash);return;}}
+}catch(e){}})();</script>
 <style>
 :root{--accent:#E85400;--accent-2:#FF7A1A;--amber:#FFA600;--bg:#FFFBF6;--bg-2:#FFF3E6;--card:#FFFFFF;--line:#EEDFCF;--text:#2A1E14;--muted:#6B5A4A;--link:#B8420A;--grad:linear-gradient(135deg,var(--amber),#FF5E00);--radius:16px}
 *{box-sizing:border-box}
@@ -192,6 +200,6 @@ footer.site{border-top:1px solid var(--line);padding:28px 16px;color:var(--muted
 </main>
 <footer class="site"><div class="foot-inner"><div class="foot-cols"><div><strong>Zebra Music</strong><a href="/read-sheet-music/">Read sheet music</a><a href="/bass-clef/">Bass clef</a><a href="/rhythm/">Rhythm</a><a href="/ear-training/">Ear training</a><a href="/scales-chords-key-signatures/">Scales, chords &amp; key signatures</a><a href="/music-for-kids/">Music theory for kids</a><a href="/midi-keyboard/">Play on your piano (MIDI)</a><a href="/for-teachers/">Teachers</a><a href="/faq/">FAQ</a></div><div><strong>Languages</strong><a href="/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a></div><div><strong>Help</strong><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></div></div><p>© 2026 Zebra Music. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</p></div></footer>
 <script src="/assets/audio.js?v=62715ea7" defer></script>
-<script>document.addEventListener("click",function(e){document.querySelectorAll("details.lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.open=false;});});</script>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".lang-list a[lang]");if(a){try{localStorage.setItem("zebra-lang",a.getAttribute("lang"));}catch(x){}}document.querySelectorAll("details.lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.open=false;});});</script>
 </body>
 </html>
