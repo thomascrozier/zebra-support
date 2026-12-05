@@ -49,9 +49,9 @@ STORE_CC = {"en": "us", "fr": "fr", "de": "de", "es": "es", "it": "it"}
 OG_LOCALE = {"en": "en_US", "fr": "fr_FR", "de": "de_DE", "es": "es_ES", "it": "it_IT"}
 
 # Les pages, dans l'ordre du menu. Chaque langue donne son adresse (slug).
-PAGE_KEYS = ["home", "read", "bass", "rhythm", "ear", "theory", "kids", "midi", "faq", "support", "privacy"]
+PAGE_KEYS = ["home", "read", "bass", "rhythm", "ear", "theory", "kids", "midi", "teachers", "faq", "support", "privacy"]
 # Les pages du menu ; Support et Confidentialité sont dans le pied de page.
-NAV_KEYS = PAGE_KEYS[:9]
+NAV_KEYS = [k for k in PAGE_KEYS if k not in ("support", "privacy")]
 LEGAL_KEYS = ("support", "privacy")
 
 APPLE_SVG = ('<svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>')
@@ -279,9 +279,51 @@ def reviews_html(lang):
 
 
 def with_figures(text, lang):
-    """Remplace chaque [[fig:nom]] par son dessin (tools/music.py)."""
+    """Remplace chaque [[fig:nom]] par son dessin (tools/music.py), et
+    [[teacher_links]] par le générateur de liens de la page des profs."""
     import re
+    text = text.replace("[[teacher_links]]", teacher_links_html(lang))
     return re.sub(r"\[\[fig:([a-z_]+)\]\]", lambda m: music.figure(m.group(1), lang), text)
+
+
+# Le générateur de liens pour les profs : un groupe et un niveau donnent
+# https://zebra-musicapp.com/group/?id=<groupe>&level=<n>, que l'app (1.24 et
+# plus) ouvre à ce niveau si l'élève l'a déjà atteint, sinon là où il en est.
+# Les noms des groupes sont lus dans assets/link.js (recopiés du String Catalog).
+LINKS_UI = {
+    "fr": ("Le jeu", "Le niveau", "Copier le lien", "Copié !"),
+    "en": ("Game", "Level", "Copy link", "Copied!"),
+    "de": ("Spiel", "Level", "Link kopieren", "Kopiert!"),
+    "es": ("El juego", "El nivel", "Copiar el enlace", "¡Copiado!"),
+    "it": ("Il gioco", "Il livello", "Copia il link", "Copiato!"),
+}
+
+
+def group_names():
+    import re
+    src = open(os.path.join(ROOT, "assets", "link.js"), encoding="utf-8").read()
+    block = src[src.index("var GROUPS = {"):]
+    block = block[:block.index("};")]
+    out = []
+    for gid, body in re.findall(r"(\w+):\s*\{([^}]*)\}", block):
+        out.append((gid, dict(re.findall(r"(\w\w):\s*\"([^\"]*)\"", body))))
+    return out
+
+
+def teacher_links_html(lang):
+    game, level, copy, copied = LINKS_UI[lang]
+    options = "".join('<option value="%s">%s</option>' % (gid, esc(names.get(lang, names["en"])))
+                      for gid, names in group_names())
+    return ('<div class="linkmaker" data-copied="%s"><label>%s<select name="group">%s</select></label>'
+            '<label>%s<input name="level" type="number" min="1" max="200" value="1" inputmode="numeric"></label>'
+            '<output></output><button type="button" class="contact-btn">%s</button></div>'
+            '<script>(function(){var b=document.currentScript.previousElementSibling;'
+            'var g=b.querySelector("select"),l=b.querySelector("input"),o=b.querySelector("output"),c=b.querySelector("button");'
+            'function u(){var n=Math.max(1,parseInt(l.value,10)||1);o.textContent="https://zebra-musicapp.com/group/?id="+g.value+"&level="+n;}'
+            'g.addEventListener("change",u);l.addEventListener("input",u);u();'
+            'c.addEventListener("click",function(){var t=c.textContent;'
+            'if(navigator.clipboard){navigator.clipboard.writeText(o.textContent).then(function(){c.textContent=b.dataset.copied;setTimeout(function(){c.textContent=t;},1500);});}});'
+            '})();</script>') % (esc(copied), esc(game), options, esc(level), esc(copy))
 
 
 GLOBE_SVG = ('<svg class="globe" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" '
@@ -328,6 +370,7 @@ TEMPLATE = """<!DOCTYPE html>
 {body}
 </main>
 {footer}
+<script src="/assets/audio.js" defer></script>
 <script>document.addEventListener("click",function(e){{document.querySelectorAll("details.lang-menu[open]").forEach(function(d){{if(!d.contains(e.target))d.open=false;}});}});</script>
 </body>
 </html>
@@ -408,6 +451,16 @@ section{padding:36px 16px}
 .rcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center;display:flex;flex-direction:column;align-items:center}
 .rcard svg{width:100%;max-width:120px;height:auto}
 .rcard strong{font-size:15px}.rcard span{font-size:14px;color:var(--muted)}
+.play{display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:var(--card);color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.play:hover{background:#FFF1E4}
+.play.is-playing{background:var(--accent);color:#fff}
+.rcard .play{margin-top:8px}
+.linkmaker{display:grid;grid-template-columns:1fr 140px;gap:12px;align-items:end;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin:14px 0}
+.linkmaker label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+.linkmaker label,.linkmaker select,.linkmaker input{min-width:0;width:100%}
+.linkmaker select,.linkmaker input{font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.linkmaker output{grid-column:1/-1;font-family:ui-monospace,Menlo,monospace;font-size:14px;background:var(--bg-2);border-radius:10px;padding:10px;overflow-wrap:anywhere}
+.linkmaker button{grid-column:1/-1;justify-self:start;border:0;cursor:pointer;font:inherit;font-weight:700}
 .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .review{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
 .review .stars{color:#F5A300;font-size:18px;letter-spacing:2px}
@@ -444,7 +497,7 @@ footer.site{border-top:1px solid var(--line);padding:28px 16px;color:var(--muted
 .foot-cols a{display:block;padding:2px 0}
 @media (max-width:860px){.reviews{grid-template-columns:1fr}.hero-grid,.split{grid-template-columns:1fr;gap:20px}.hero h1{font-size:31px}.lead{font-size:18px}.topics{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.shot img{max-width:210px}.foot-cols{grid-template-columns:1fr 1fr}.rcards{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:900px){.topnav{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}.topnav-inner{padding-right:40px}}
-@media (max-width:560px){.prose th,.prose td{padding:8px;font-size:15px;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}.topics,.facts{grid-template-columns:1fr}.prose h2,.sec-title{font-size:23px}.brand span{display:none}.lesson{padding:16px}.rcards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.linkmaker{grid-template-columns:1fr}.prose th,.prose td{padding:8px;font-size:15px;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}.topics,.facts{grid-template-columns:1fr}.prose h2,.sec-title{font-size:23px}.brand span{display:none}.lesson{padding:16px}.rcards{grid-template-columns:repeat(2,1fr)}}
 """
 
 

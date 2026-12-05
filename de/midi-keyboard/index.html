@@ -101,6 +101,16 @@ section{padding:36px 16px}
 .rcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center;display:flex;flex-direction:column;align-items:center}
 .rcard svg{width:100%;max-width:120px;height:auto}
 .rcard strong{font-size:15px}.rcard span{font-size:14px;color:var(--muted)}
+.play{display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:var(--card);color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.play:hover{background:#FFF1E4}
+.play.is-playing{background:var(--accent);color:#fff}
+.rcard .play{margin-top:8px}
+.linkmaker{display:grid;grid-template-columns:1fr 140px;gap:12px;align-items:end;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin:14px 0}
+.linkmaker label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+.linkmaker label,.linkmaker select,.linkmaker input{min-width:0;width:100%}
+.linkmaker select,.linkmaker input{font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.linkmaker output{grid-column:1/-1;font-family:ui-monospace,Menlo,monospace;font-size:14px;background:var(--bg-2);border-radius:10px;padding:10px;overflow-wrap:anywhere}
+.linkmaker button{grid-column:1/-1;justify-self:start;border:0;cursor:pointer;font:inherit;font-weight:700}
 .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .review{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
 .review .stars{color:#F5A300;font-size:18px;letter-spacing:2px}
@@ -137,7 +147,7 @@ footer.site{border-top:1px solid var(--line);padding:28px 16px;color:var(--muted
 .foot-cols a{display:block;padding:2px 0}
 @media (max-width:860px){.reviews{grid-template-columns:1fr}.hero-grid,.split{grid-template-columns:1fr;gap:20px}.hero h1{font-size:31px}.lead{font-size:18px}.topics{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.shot img{max-width:210px}.foot-cols{grid-template-columns:1fr 1fr}.rcards{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:900px){.topnav{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}.topnav-inner{padding-right:40px}}
-@media (max-width:560px){.prose th,.prose td{padding:8px;font-size:15px;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}.topics,.facts{grid-template-columns:1fr}.prose h2,.sec-title{font-size:23px}.brand span{display:none}.lesson{padding:16px}.rcards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.linkmaker{grid-template-columns:1fr}.prose th,.prose td{padding:8px;font-size:15px;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}.topics,.facts{grid-template-columns:1fr}.prose h2,.sec-title{font-size:23px}.brand span{display:none}.lesson{padding:16px}.rcards{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -149,7 +159,7 @@ footer.site{border-top:1px solid var(--line);padding:28px 16px;color:var(--muted
     </details>
     <a class="head-cta" href="https://apps.apple.com/de/app/zebra-read-music-theory/id6756319231">Laden</a>
   </div>
-  <nav class="topnav" aria-label="Menü"><div class="topnav-inner"><a href="/de/">Start</a><a href="/de/noten-lesen-lernen/">Noten lesen</a><a href="/de/bassschluessel/">Bassschlüssel</a><a href="/de/rhythmus/">Rhythmus</a><a href="/de/gehoerbildung/">Gehörbildung</a><a href="/de/tonleitern-akkorde-vorzeichen/">Tonleitern &amp; Akkorde</a><a href="/de/noten-lernen-kinder/">Für Kinder</a><a href="/de/midi-keyboard/" aria-current="page">Klavier (MIDI)</a><a href="/de/faq/">FAQ</a></div></nav>
+  <nav class="topnav" aria-label="Menü"><div class="topnav-inner"><a href="/de/">Start</a><a href="/de/noten-lesen-lernen/">Noten lesen</a><a href="/de/bassschluessel/">Bassschlüssel</a><a href="/de/rhythmus/">Rhythmus</a><a href="/de/gehoerbildung/">Gehörbildung</a><a href="/de/tonleitern-akkorde-vorzeichen/">Tonleitern &amp; Akkorde</a><a href="/de/noten-lernen-kinder/">Für Kinder</a><a href="/de/midi-keyboard/" aria-current="page">Klavier (MIDI)</a><a href="/de/lehrkraefte/">Lehrkräfte</a><a href="/de/faq/">FAQ</a></div></nav>
 </header>
 <main>
 <section class="hero"><div class="wrap hero-grid"><div>
@@ -172,7 +182,8 @@ footer.site{border-top:1px solid var(--line);padding:28px 16px;color:var(--muted
 <section><div class="wrap prose"><h2>Zebra auf einen Blick</h2><ul class="facts"><li><strong>Preis:</strong> 0 €, wirklich kostenlos</li><li><strong>Werbung:</strong> keine</li><li><strong>Abo und Käufe:</strong> keine</li><li><strong>Konto:</strong> keins nötig</li><li><strong>Geräte:</strong> iPhone und iPad, ab iOS 17.6</li><li><strong>Sprachen:</strong> Deutsch, Englisch, Französisch, Spanisch, Italienisch</li><li><strong>Inhalt:</strong> 10 Spiele, 52 Lektionen, über 600 Level, 17 Melodien</li><li><strong>Klavier:</strong> Digitalpiano oder MIDI-Keyboard, per USB oder Bluetooth (optional)</li><li><strong>Notennamen:</strong> C D E (mit H) oder Do Re Mi, wie du willst</li><li><strong>Offline:</strong> ja, alles läuft ohne Internet</li><li><strong>Fortschritt:</strong> per iCloud synchronisiert</li><li><strong>Persönliche Daten:</strong> werden nicht erhoben</li></ul></div></section>
 <section><div class="final"><h2>Eine Runde dauert eine Minute</h2><p>Lade Zebra und spiel deine erste Runde.</p><a class="appstore" href="https://apps.apple.com/de/app/zebra-read-music-theory/id6756319231"><svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><span class="small">Laden im</span><span class="big">App Store</span></span></a></div></section>
 </main>
-<footer class="site"><div class="foot-inner"><div class="foot-cols"><div><strong>Zebra Music</strong><a href="/de/noten-lesen-lernen/">Noten lesen lernen</a><a href="/de/bassschluessel/">Bassschlüssel lesen</a><a href="/de/rhythmus/">Rhythmus</a><a href="/de/gehoerbildung/">Gehörbildung</a><a href="/de/tonleitern-akkorde-vorzeichen/">Tonleitern, Akkorde, Vorzeichen</a><a href="/de/noten-lernen-kinder/">Noten lernen für Kinder</a><a href="/de/midi-keyboard/">Auf deinem Klavier spielen (MIDI)</a><a href="/de/faq/">Häufige Fragen</a></div><div><strong>Sprachen</strong><a href="/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a></div><div><strong>Hilfe</strong><a href="/de/support/">Support</a><a href="/de/datenschutz/">Datenschutz</a><a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></div></div><p>© 2026 Zebra Music. Apple, das Apple Logo, iPhone und iPad sind Marken der Apple Inc. App Store ist eine Dienstleistungsmarke der Apple Inc.</p></div></footer>
+<footer class="site"><div class="foot-inner"><div class="foot-cols"><div><strong>Zebra Music</strong><a href="/de/noten-lesen-lernen/">Noten lesen lernen</a><a href="/de/bassschluessel/">Bassschlüssel lesen</a><a href="/de/rhythmus/">Rhythmus</a><a href="/de/gehoerbildung/">Gehörbildung</a><a href="/de/tonleitern-akkorde-vorzeichen/">Tonleitern, Akkorde, Vorzeichen</a><a href="/de/noten-lernen-kinder/">Noten lernen für Kinder</a><a href="/de/midi-keyboard/">Auf deinem Klavier spielen (MIDI)</a><a href="/de/lehrkraefte/">Lehrkräfte</a><a href="/de/faq/">Häufige Fragen</a></div><div><strong>Sprachen</strong><a href="/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a></div><div><strong>Hilfe</strong><a href="/de/support/">Support</a><a href="/de/datenschutz/">Datenschutz</a><a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></div></div><p>© 2026 Zebra Music. Apple, das Apple Logo, iPhone und iPad sind Marken der Apple Inc. App Store ist eine Dienstleistungsmarke der Apple Inc.</p></div></footer>
+<script src="/assets/audio.js" defer></script>
 <script>document.addEventListener("click",function(e){document.querySelectorAll("details.lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.open=false;});});</script>
 </body>
 </html>

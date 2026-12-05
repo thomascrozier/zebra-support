@@ -100,6 +100,16 @@ section{padding:36px 16px}
 .rcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center;display:flex;flex-direction:column;align-items:center}
 .rcard svg{width:100%;max-width:120px;height:auto}
 .rcard strong{font-size:15px}.rcard span{font-size:14px;color:var(--muted)}
+.play{display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:var(--card);color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.play:hover{background:#FFF1E4}
+.play.is-playing{background:var(--accent);color:#fff}
+.rcard .play{margin-top:8px}
+.linkmaker{display:grid;grid-template-columns:1fr 140px;gap:12px;align-items:end;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin:14px 0}
+.linkmaker label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+.linkmaker label,.linkmaker select,.linkmaker input{min-width:0;width:100%}
+.linkmaker select,.linkmaker input{font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.linkmaker output{grid-column:1/-1;font-family:ui-monospace,Menlo,monospace;font-size:14px;background:var(--bg-2);border-radius:10px;padding:10px;overflow-wrap:anywhere}
+.linkmaker button{grid-column:1/-1;justify-self:start;border:0;cursor:pointer;font:inherit;font-weight:700}
 .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .review{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
 .review .stars{color:#F5A300;font-size:18px;letter-spacing:2px}
@@ -136,7 +146,7 @@ footer.site{border-top:1px solid var(--line);padding:28px 16px;color:var(--muted
 .foot-cols a{display:block;padding:2px 0}
 @media (max-width:860px){.reviews{grid-template-columns:1fr}.hero-grid,.split{grid-template-columns:1fr;gap:20px}.hero h1{font-size:31px}.lead{font-size:18px}.topics{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.shot img{max-width:210px}.foot-cols{grid-template-columns:1fr 1fr}.rcards{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:900px){.topnav{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}.topnav-inner{padding-right:40px}}
-@media (max-width:560px){.prose th,.prose td{padding:8px;font-size:15px;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}.topics,.facts{grid-template-columns:1fr}.prose h2,.sec-title{font-size:23px}.brand span{display:none}.lesson{padding:16px}.rcards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.linkmaker{grid-template-columns:1fr}.prose th,.prose td{padding:8px;font-size:15px;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}.topics,.facts{grid-template-columns:1fr}.prose h2,.sec-title{font-size:23px}.brand span{display:none}.lesson{padding:16px}.rcards{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -148,7 +158,7 @@ footer.site{border-top:1px solid var(--line);padding:28px 16px;color:var(--muted
     </details>
     <a class="head-cta" href="https://apps.apple.com/fr/app/zebra-read-music-theory/id6756319231">Télécharger</a>
   </div>
-  <nav class="topnav" aria-label="Menu"><div class="topnav-inner"><a href="/fr/">Accueil</a><a href="/fr/lire-les-notes/">Lire les notes</a><a href="/fr/cle-de-fa/">Clé de fa</a><a href="/fr/rythme/">Rythme</a><a href="/fr/oreille-musicale/">Oreille</a><a href="/fr/gammes-accords-armures/">Gammes et accords</a><a href="/fr/solfege-enfant/">Enfants</a><a href="/fr/clavier-midi/">Piano (MIDI)</a><a href="/fr/faq/">FAQ</a></div></nav>
+  <nav class="topnav" aria-label="Menu"><div class="topnav-inner"><a href="/fr/">Accueil</a><a href="/fr/lire-les-notes/">Lire les notes</a><a href="/fr/cle-de-fa/">Clé de fa</a><a href="/fr/rythme/">Rythme</a><a href="/fr/oreille-musicale/">Oreille</a><a href="/fr/gammes-accords-armures/">Gammes et accords</a><a href="/fr/solfege-enfant/">Enfants</a><a href="/fr/clavier-midi/">Piano (MIDI)</a><a href="/fr/professeurs/">Profs</a><a href="/fr/faq/">FAQ</a></div></nav>
 </header>
 <main>
 <section class="hero"><div class="wrap prose"><p class="crumbs"><a href="/fr/">Zebra</a> › Confidentialité</p><h1>Politique de confidentialité</h1></div></section>
@@ -157,7 +167,8 @@ footer.site{border-top:1px solid var(--line);padding:28px 16px;color:var(--muted
 <p>Si tu l'autorises dans les réglages de ton appareil, Apple partage avec les développeurs des statistiques App Store anonymes et agrégées. Elles ne permettent pas de t'identifier.</p>
 <p>Une question sur cette politique ? Écris à <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>.</p></div></section>
 </main>
-<footer class="site"><div class="foot-inner"><div class="foot-cols"><div><strong>Zebra Music</strong><a href="/fr/lire-les-notes/">Lire les notes</a><a href="/fr/cle-de-fa/">La clé de fa</a><a href="/fr/rythme/">Le rythme</a><a href="/fr/oreille-musicale/">L&#x27;oreille musicale</a><a href="/fr/gammes-accords-armures/">Gammes, accords et armures</a><a href="/fr/solfege-enfant/">Solfège pour enfants</a><a href="/fr/clavier-midi/">Jouer sur ton piano (MIDI)</a><a href="/fr/faq/">Questions fréquentes</a></div><div><strong>Langues</strong><a href="/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a></div><div><strong>Aide</strong><a href="/fr/support/">Support</a><a href="/fr/confidentialite/">Confidentialité</a><a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></div></div><p>© 2026 Zebra Music. Apple, le logo Apple, iPhone et iPad sont des marques d&#x27;Apple Inc. App Store est une marque de service d&#x27;Apple Inc.</p></div></footer>
+<footer class="site"><div class="foot-inner"><div class="foot-cols"><div><strong>Zebra Music</strong><a href="/fr/lire-les-notes/">Lire les notes</a><a href="/fr/cle-de-fa/">La clé de fa</a><a href="/fr/rythme/">Le rythme</a><a href="/fr/oreille-musicale/">L&#x27;oreille musicale</a><a href="/fr/gammes-accords-armures/">Gammes, accords et armures</a><a href="/fr/solfege-enfant/">Solfège pour enfants</a><a href="/fr/clavier-midi/">Jouer sur ton piano (MIDI)</a><a href="/fr/professeurs/">Profs</a><a href="/fr/faq/">Questions fréquentes</a></div><div><strong>Langues</strong><a href="/" hreflang="en" lang="en">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a></div><div><strong>Aide</strong><a href="/fr/support/">Support</a><a href="/fr/confidentialite/">Confidentialité</a><a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a></div></div><p>© 2026 Zebra Music. Apple, le logo Apple, iPhone et iPad sont des marques d&#x27;Apple Inc. App Store est une marque de service d&#x27;Apple Inc.</p></div></footer>
+<script src="/assets/audio.js" defer></script>
 <script>document.addEventListener("click",function(e){document.querySelectorAll("details.lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.open=false;});});</script>
 </body>
 </html>

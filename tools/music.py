@@ -44,31 +44,31 @@ FLATS = {
 
 # Légendes des dessins, par langue.
 T = {
-    "en": {"rests": ["Whole rest","Half rest","Quarter rest","Eighth rest","Sixteenth rest"], "lines": "Lines", "spaces": "Spaces", "middle_c": "middle C", "treble": "Treble clef",
+    "en": {"listen": "Listen", "rests": ["Whole rest","Half rest","Quarter rest","Eighth rest","Sixteenth rest"], "lines": "Lines", "spaces": "Spaces", "middle_c": "middle C", "treble": "Treble clef",
            "bass": "Bass clef", "whole": "W", "half": "H", "steps_legend": "W = whole step, H = half step",
            "major": "Major", "minor": "Minor", "same_place": "Same place, two names",
            "intervals": ["2nd", "3rd", "4th", "5th", "octave"],
            "figures": [("Whole note (semibreve)", "4"), ("Half note (minim)", "2"), ("Quarter note (crotchet)", "1"), ("Eighth note (quaver)", "½"), ("Sixteenth note (semiquaver)", "¼")],
            "beats": "beats", "beat": "beat", "rest": "rest"},
-    "fr": {"rests": ["pause","demi-pause","soupir","demi-soupir","quart de soupir"], "lines": "Sur les lignes", "spaces": "Dans les interlignes", "middle_c": "do du milieu", "treble": "Clé de sol",
+    "fr": {"listen": "Écouter", "rests": ["pause","demi-pause","soupir","demi-soupir","quart de soupir"], "lines": "Sur les lignes", "spaces": "Dans les interlignes", "middle_c": "do du milieu", "treble": "Clé de sol",
            "bass": "Clé de fa", "whole": "T", "half": "½", "steps_legend": "T = ton, ½ = demi-ton",
            "major": "Majeur", "minor": "Mineur", "same_place": "Même place, deux noms",
            "intervals": ["seconde", "tierce", "quarte", "quinte", "octave"],
            "figures": [("Ronde", "4"), ("Blanche", "2"), ("Noire", "1"), ("Croche", "½"), ("Double croche", "¼")],
            "beats": "temps", "beat": "temps", "rest": "silence"},
-    "de": {"rests": ["Ganze Pause","Halbe Pause","Viertelpause","Achtelpause","Sechzehntelpause"], "lines": "Auf den Linien", "spaces": "In den Zwischenräumen", "middle_c": "mittleres C", "treble": "Violinschlüssel",
+    "de": {"listen": "Anhören", "rests": ["Ganze Pause","Halbe Pause","Viertelpause","Achtelpause","Sechzehntelpause"], "lines": "Auf den Linien", "spaces": "In den Zwischenräumen", "middle_c": "mittleres C", "treble": "Violinschlüssel",
            "bass": "Bassschlüssel", "whole": "G", "half": "H", "steps_legend": "G = Ganzton, H = Halbton",
            "major": "Dur", "minor": "Moll", "same_place": "Gleiche Stelle, zwei Namen",
            "intervals": ["Sekunde", "Terz", "Quarte", "Quinte", "Oktave"],
            "figures": [("Ganze", "4"), ("Halbe", "2"), ("Viertel", "1"), ("Achtel", "½"), ("Sechzehntel", "¼")],
            "beats": "Schläge", "beat": "Schlag", "rest": "Pause"},
-    "es": {"rests": ["silencio de redonda","silencio de blanca","silencio de negra","silencio de corchea","silencio de semicorchea"], "lines": "En las líneas", "spaces": "En los espacios", "middle_c": "do central", "treble": "Clave de sol",
+    "es": {"listen": "Escuchar", "rests": ["silencio de redonda","silencio de blanca","silencio de negra","silencio de corchea","silencio de semicorchea"], "lines": "En las líneas", "spaces": "En los espacios", "middle_c": "do central", "treble": "Clave de sol",
            "bass": "Clave de fa", "whole": "T", "half": "S", "steps_legend": "T = tono, S = semitono",
            "major": "Mayor", "minor": "Menor", "same_place": "Mismo lugar, dos nombres",
            "intervals": ["segunda", "tercera", "cuarta", "quinta", "octava"],
            "figures": [("Redonda", "4"), ("Blanca", "2"), ("Negra", "1"), ("Corchea", "½"), ("Semicorchea", "¼")],
            "beats": "tiempos", "beat": "tiempo", "rest": "silencio"},
-    "it": {"rests": ["pausa di semibreve","pausa di minima","pausa di semiminima","pausa di croma","pausa di semicroma"], "lines": "Sui righi", "spaces": "Negli spazi", "middle_c": "do centrale", "treble": "Chiave di violino",
+    "it": {"listen": "Ascolta", "rests": ["pausa di semibreve","pausa di minima","pausa di semiminima","pausa di croma","pausa di semicroma"], "lines": "Sui righi", "spaces": "Negli spazi", "middle_c": "do centrale", "treble": "Chiave di violino",
            "bass": "Chiave di basso", "whole": "T", "half": "S", "steps_legend": "T = tono, S = semitono",
            "major": "Maggiore", "minor": "Minore", "same_place": "Stesso posto, due nomi",
            "intervals": ["seconda", "terza", "quarta", "quinta", "ottava"],
@@ -225,8 +225,11 @@ def rhythm_cards(lang):
         svg = ('<svg viewBox="0 0 120 80" width="120" height="80" aria-hidden="true">'
                '<line x1="6" y1="56" x2="114" y2="56" stroke="#d9c7b5" stroke-width="1"/>%s%s</svg>') % (
             glyph(n, 22, 56, size=14), glyph(r, 84, 56 if r in ("restWhole", "restHalf") else 42, size=14))
-        cards.append('<div class="rcard">%s<strong>%s</strong><span>%s %s</span><span class="rest">%s</span></div>' % (
-            svg, esc(name), dur, esc(unit), esc(rname)))
+        length = {"4": 4.0, "2": 2.0, "1": 1.0, "½": 0.5, "¼": 0.25}[dur]
+        events = [[i * length, [67], length * 0.92] for i in range(int(4 / length))]
+        clicks = [[float(b), b == 0] for b in range(4)]
+        cards.append('<div class="rcard">%s<strong>%s</strong><span>%s %s</span><span class="rest">%s</span>%s</div>' % (
+            svg, esc(name), dur, esc(unit), esc(rname), play_button(lang, events, 72, clicks)))
     return '<div class="rcards">%s</div>' % "".join(cards)
 
 
@@ -264,7 +267,65 @@ def chord(lang, steps, title):
     return st.svg(height=160, title=title)
 
 
-def figure(name, lang):
+# --- L'écoute ---------------------------------------------------------------
+# Chaque dessin peut porter un bouton ▶ : assets/audio.js joue les notes avec
+# un petit synthé du navigateur (aucun fichier son). Le programme est une liste
+# d'événements [temps en battements, [notes MIDI], durée en battements] et de
+# clics de métronome [temps, accent].
+SEMI = [0, 2, 4, 5, 7, 9, 11]
+
+
+def midi(step):
+    """Position diatonique (do4 = 0) vers note MIDI (do4 = 60), sans altération."""
+    return 60 + 12 * (step // 7) + SEMI[step % 7]
+
+
+def seq(steps, dur=1.0, gap=0.0, start=0.0):
+    """Des notes l'une après l'autre."""
+    return [[start + i * (dur + gap), [midi(x)], dur] for i, x in enumerate(steps)]
+
+
+def play_button(lang, events, bpm=80, clicks=None):
+    data = json.dumps({"bpm": bpm, "ev": events, "clk": clicks or []}, separators=(",", ":"))
+    return ('<button class="play" type="button" data-play=\'%s\'>'
+            '<svg viewBox="0 0 10 12" width="10" height="12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>'
+            '<span>%s</span></button>') % (esc(data), esc(T[lang]["listen"]))
+
+
+def program(name):
+    """Ce que joue le bouton d'un dessin, ou None."""
+    if name == "treble_lines":
+        return {"ev": seq([2, 4, 6, 8, 10]) + seq([3, 5, 7, 9], start=6)}
+    if name == "treble_landmarks":
+        return {"ev": seq([0, 4, 10], dur=1, gap=0.5)}
+    if name == "bass_lines":
+        return {"ev": seq([-10, -8, -6, -4, -2]) + seq([-9, -7, -5, -3], start=6)}
+    if name == "bass_vs_treble":
+        return {"ev": seq([2, -10], dur=1.5, gap=0.5) + seq([3, -9], dur=1.5, gap=0.5, start=5)}
+    if name == "middle_c":
+        return {"ev": [[0, [60], 2]]}
+    if name == "keyboard_names":
+        return {"ev": seq(range(0, 8), dur=0.75)}
+    if name == "major_scale":
+        return {"ev": seq(range(0, 8), dur=0.75) + [[6.5, [60, 64, 67, 72], 2]]}
+    if name == "chords":
+        maj, mino = [7, 9, 11], [5, 7, 9]
+        return {"ev": seq(maj, dur=0.5) + [[1.75, [midi(x) for x in maj], 2]]
+                + seq(mino, dur=0.5, start=4.5) + [[6.25, [midi(x) for x in mino], 2]]}
+    if name == "intervals":
+        ev, t = [], 0.0
+        for tg in [1, 2, 3, 4, 7]:
+            ev += seq([0, tg], dur=0.75, start=t) + [[t + 1.6, [midi(0), midi(tg)], 1.2]]
+            t += 3.6
+        return {"ev": ev, "bpm": 90}
+    if name == "time_signatures":
+        ev = [[float(i), [67], 0.9] for i in range(8)] + [[9.0 + i, [67], 0.9] for i in range(6)]
+        clk = [[float(i), i % 4 == 0] for i in range(8)] + [[9.0 + i, i % 3 == 0] for i in range(6)]
+        return {"ev": ev, "clk": clk, "bpm": 92}
+    return None
+
+
+def _figure(name, lang):
     t = T[lang]
     nm = NAMES[lang]
     if name == "treble_lines":
@@ -324,3 +385,12 @@ def figure(name, lang):
             svgs.append(st.svg(height=140, title=lab))
         return fig('<div class="row">%s</div>' % "".join(svgs))
     raise KeyError(name)
+
+
+def figure(name, lang):
+    """Le dessin, avec son bouton d'écoute quand il y en a un."""
+    out = _figure(name, lang)
+    prog = program(name)
+    if prog and out.endswith("</figure>"):
+        out = out[:-len("</figure>")] + play_button(lang, prog["ev"], prog.get("bpm", 80), prog.get("clk")) + "</figure>"
+    return out
