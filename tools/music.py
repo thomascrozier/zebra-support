@@ -44,31 +44,31 @@ FLATS = {
 
 # Légendes des dessins, par langue.
 T = {
-    "en": {"listen": "Listen", "rests": ["Whole rest","Half rest","Quarter rest","Eighth rest","Sixteenth rest"], "lines": "Lines", "spaces": "Spaces", "middle_c": "middle C", "treble": "Treble clef",
+    "en": {"pause": "Pause", "listen": "Listen", "rests": ["Whole rest","Half rest","Quarter rest","Eighth rest","Sixteenth rest"], "lines": "Lines", "spaces": "Spaces", "middle_c": "middle C", "treble": "Treble clef",
            "bass": "Bass clef", "whole": "W", "half": "H", "steps_legend": "W = whole step, H = half step",
            "major": "Major", "minor": "Minor", "same_place": "Same place, two names",
            "intervals": ["2nd", "3rd", "4th", "5th", "octave"],
            "figures": [("Whole note (semibreve)", "4"), ("Half note (minim)", "2"), ("Quarter note (crotchet)", "1"), ("Eighth note (quaver)", "½"), ("Sixteenth note (semiquaver)", "¼")],
            "beats": "beats", "beat": "beat", "rest": "rest"},
-    "fr": {"listen": "Écouter", "rests": ["pause","demi-pause","soupir","demi-soupir","quart de soupir"], "lines": "Sur les lignes", "spaces": "Dans les interlignes", "middle_c": "do du milieu", "treble": "Clé de sol",
+    "fr": {"pause": "Pause", "listen": "Écouter", "rests": ["pause","demi-pause","soupir","demi-soupir","quart de soupir"], "lines": "Sur les lignes", "spaces": "Dans les interlignes", "middle_c": "do du milieu", "treble": "Clé de sol",
            "bass": "Clé de fa", "whole": "T", "half": "½", "steps_legend": "T = ton, ½ = demi-ton",
            "major": "Majeur", "minor": "Mineur", "same_place": "Même place, deux noms",
            "intervals": ["seconde", "tierce", "quarte", "quinte", "octave"],
            "figures": [("Ronde", "4"), ("Blanche", "2"), ("Noire", "1"), ("Croche", "½"), ("Double croche", "¼")],
            "beats": "temps", "beat": "temps", "rest": "silence"},
-    "de": {"listen": "Anhören", "rests": ["Ganze Pause","Halbe Pause","Viertelpause","Achtelpause","Sechzehntelpause"], "lines": "Auf den Linien", "spaces": "In den Zwischenräumen", "middle_c": "mittleres C", "treble": "Violinschlüssel",
+    "de": {"pause": "Pause", "listen": "Anhören", "rests": ["Ganze Pause","Halbe Pause","Viertelpause","Achtelpause","Sechzehntelpause"], "lines": "Auf den Linien", "spaces": "In den Zwischenräumen", "middle_c": "mittleres C", "treble": "Violinschlüssel",
            "bass": "Bassschlüssel", "whole": "G", "half": "H", "steps_legend": "G = Ganzton, H = Halbton",
            "major": "Dur", "minor": "Moll", "same_place": "Gleiche Stelle, zwei Namen",
            "intervals": ["Sekunde", "Terz", "Quarte", "Quinte", "Oktave"],
            "figures": [("Ganze", "4"), ("Halbe", "2"), ("Viertel", "1"), ("Achtel", "½"), ("Sechzehntel", "¼")],
            "beats": "Schläge", "beat": "Schlag", "rest": "Pause"},
-    "es": {"listen": "Escuchar", "rests": ["silencio de redonda","silencio de blanca","silencio de negra","silencio de corchea","silencio de semicorchea"], "lines": "En las líneas", "spaces": "En los espacios", "middle_c": "do central", "treble": "Clave de sol",
+    "es": {"pause": "Pausa", "listen": "Escuchar", "rests": ["silencio de redonda","silencio de blanca","silencio de negra","silencio de corchea","silencio de semicorchea"], "lines": "En las líneas", "spaces": "En los espacios", "middle_c": "do central", "treble": "Clave de sol",
            "bass": "Clave de fa", "whole": "T", "half": "S", "steps_legend": "T = tono, S = semitono",
            "major": "Mayor", "minor": "Menor", "same_place": "Mismo lugar, dos nombres",
            "intervals": ["segunda", "tercera", "cuarta", "quinta", "octava"],
            "figures": [("Redonda", "4"), ("Blanca", "2"), ("Negra", "1"), ("Corchea", "½"), ("Semicorchea", "¼")],
            "beats": "tiempos", "beat": "tiempo", "rest": "silencio"},
-    "it": {"listen": "Ascolta", "rests": ["pausa di semibreve","pausa di minima","pausa di semiminima","pausa di croma","pausa di semicroma"], "lines": "Sui righi", "spaces": "Negli spazi", "middle_c": "do centrale", "treble": "Chiave di violino",
+    "it": {"pause": "Pausa", "listen": "Ascolta", "rests": ["pausa di semibreve","pausa di minima","pausa di semiminima","pausa di croma","pausa di semicroma"], "lines": "Sui righi", "spaces": "Negli spazi", "middle_c": "do centrale", "treble": "Chiave di violino",
            "bass": "Chiave di basso", "whole": "T", "half": "S", "steps_legend": "T = tono, S = semitono",
            "major": "Maggiore", "minor": "Minore", "same_place": "Stesso posto, due nomi",
            "intervals": ["seconda", "terza", "quarta", "quinta", "ottava"],
@@ -318,8 +318,10 @@ def seq(steps, dur=1.0, gap=0.0, start=0.0):
 def play_button(lang, events, bpm=80, clicks=None):
     data = json.dumps({"bpm": bpm, "ev": events, "clk": clicks or []}, separators=(",", ":"))
     return ('<button class="play" type="button" data-play=\'%s\'>'
-            '<svg viewBox="0 0 10 12" width="10" height="12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>'
-            '<span>%s</span></button>') % (esc(data), esc(T[lang]["listen"]))
+            '<svg class="i-play" viewBox="0 0 10 12" width="10" height="12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>'
+            '<svg class="i-pause" viewBox="0 0 10 12" width="10" height="12" aria-hidden="true"><path d="M0 0h3.5v12H0zM6.5 0H10v12H6.5z" fill="currentColor"/></svg>'
+            '<span class="l-play">%s</span><span class="l-pause">%s</span></button>') % (
+        esc(data), esc(T[lang]["listen"]), esc(T[lang]["pause"]))
 
 
 def program(name):

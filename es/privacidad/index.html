@@ -103,6 +103,8 @@ section{padding:36px 16px}
 .play{display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:var(--card);color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
 .play:hover{background:#FFF1E4}
 .play.is-playing{background:var(--accent);color:#fff}
+.play .i-pause,.play .l-pause,.play.is-playing .i-play,.play.is-playing .l-play{display:none}
+.play.is-playing .i-pause,.play.is-playing .l-pause{display:inline}
 .rcard .play{margin-top:8px}
 .keys .lit{fill:#FF9500;transition:fill .05s}
 .keys text.lit{fill:#fff}
