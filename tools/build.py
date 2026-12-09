@@ -49,7 +49,7 @@ STORE_CC = {"en": "us", "fr": "fr", "de": "de", "es": "es", "it": "it"}
 OG_LOCALE = {"en": "en_US", "fr": "fr_FR", "de": "de_DE", "es": "es_ES", "it": "it_IT"}
 
 # Les pages, dans l'ordre du menu. Chaque langue donne son adresse (slug).
-PAGE_KEYS = ["home", "read", "bass", "rhythm", "ear", "theory", "kids", "midi", "teachers", "faq", "support", "privacy"]
+PAGE_KEYS = ["home", "read", "bass", "piano", "rhythm", "ear", "theory", "kids", "midi", "teachers", "faq", "support", "privacy"]
 # Les pages du menu ; Support et Confidentialité sont dans le pied de page.
 NAV_KEYS = [k for k in PAGE_KEYS if k not in ("support", "privacy")]
 LEGAL_KEYS = ("support", "privacy")

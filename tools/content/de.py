@@ -2,12 +2,12 @@
 C = {}
 
 C["app_description"] = ("Zebra ist eine kostenlose App für iPhone und iPad zum Notenlesen lernen und für "
-    "Musiktheorie: Noten im Violin- und Bassschlüssel, Rhythmus, Gehörbildung, Intervalle, Tonleitern, Akkorde "
-    "und Vorzeichen, in 10 Spielen und 67 Lektionen. Ohne Werbung, ohne Abo, ohne Konto.")
+    "Musiktheorie: Noten im Violin- und Bassschlüssel, Klaviernoten mit beiden Händen, Rhythmus, Gehörbildung, "
+    "Intervalle, Tonleitern, Akkorde und Vorzeichen, in 10 Spielen und 69 Lektionen. Ohne Werbung, ohne Abo, ohne Konto.")
 
 C["ui"] = {
     "lang_name": "Deutsch",
-    "nav": {'home': 'Start', 'read': 'Noten lesen', 'bass': 'Bassschlüssel', 'rhythm': 'Rhythmus', 'ear': 'Gehörbildung', 'theory': 'Tonleitern & Akkorde', 'kids': 'Für Kinder', 'midi': 'Klavier (MIDI)', 'teachers': 'Lehrkräfte', 'faq': 'FAQ'},
+    "nav": {'home': 'Start', 'read': 'Noten lesen', 'bass': 'Bassschlüssel', 'piano': 'Klaviernoten', 'rhythm': 'Rhythmus', 'ear': 'Gehörbildung', 'theory': 'Tonleitern & Akkorde', 'kids': 'Für Kinder', 'midi': 'Klavier (MIDI)', 'teachers': 'Lehrkräfte', 'faq': 'FAQ'},
     "menu": "Menü",
     "cta": "Laden",
     "badge_small": "Laden im",
@@ -24,14 +24,16 @@ C["ui"] = {
         ("Konto:", "keins nötig"),
         ("Geräte:", "iPhone und iPad, ab iOS 17.6"),
         ("Sprachen:", "Deutsch, Englisch, Französisch, Spanisch, Italienisch"),
-        ("Inhalt:", "10 Spiele, 67 Lektionen, 717 Level, 20 Melodien"),
+        ("Inhalt:", "10 Spiele, 69 Lektionen, 727 Level, 20 bekannte Melodien"),
+        ("Jeden Tag:", "deine Übung des Tages, etwa fünf Minuten"),
+        ("Knifflige Noten:", "Zebra lässt dich die verfehlten wiederholen, kostenlos"),
         ("Klavier:", "Digitalpiano oder MIDI-Keyboard, per USB oder Bluetooth (optional)"),
         ("Notennamen:", "C D E (mit H) oder Do Re Mi, wie du willst"),
         ("Offline:", "ja, alles läuft ohne Internet"),
         ("Fortschritt:", "per iCloud synchronisiert"),
         ("Persönliche Daten:", "keine; anonyme Statistiken, abschaltbar"),
     ],
-    "stats": [("10", "Spiele"), ("67", "Lektionen"), ("717", "Level"), ("0 €", "kostenlos")],
+    "stats": [("10", "Spiele"), ("69", "Lektionen"), ("727", "Level"), ("0 €", "kostenlos")],
     "final_title": "Eine Runde dauert eine Minute",
     "final_text": "Lade Zebra und spiel deine erste Runde.",
     "help": "Hilfe",
@@ -47,30 +49,43 @@ P["home"] = {
     "nav": "Start",
     "card": "",
     "title": "Zebra: Noten lesen lernen und Musiktheorie, kostenlose App für iPhone und iPad",
-    "description": "Zebra ist eine kostenlose App ohne Werbung und ohne Abo: Noten lesen lernen im Violin- und Bassschlüssel, Rhythmus, Gehörbildung und Musiktheorie. 10 Spiele, 67 Lektionen, für iPhone und iPad.",
+    "description": "Zebra ist eine kostenlose App ohne Werbung und ohne Abo: Noten lesen lernen im Violin- und Bassschlüssel, Rhythmus, Gehörbildung und Musiktheorie. 10 Spiele, 69 Lektionen, 727 Level, für iPhone und iPad.",
     "h1": "Spielerisch Noten lesen und Musiktheorie lernen",
-    "lead": "Zebra ist eine <strong>kostenlose</strong> App für iPhone und iPad, mit der du Noten lesen, Rhythmus und Musiktheorie lernst, fünf Minuten am Tag. Sie hat 10 Spiele, 67 Lektionen und 717 Level, im Violin- und im Bassschlüssel, auf dem Bildschirm oder auf deinem echten Klavier. Keine Werbung, kein Abo, kein Konto.",
+    "lead": "Zebra ist eine <strong>kostenlose</strong> App für iPhone und iPad, mit der du Noten lesen, Rhythmus und Musiktheorie lernst, fünf Minuten am Tag. Sie hat 10 Spiele, 69 Lektionen und 727 Level, im Violin- und im Bassschlüssel, auf dem Bildschirm oder auf deinem echten Klavier. Keine Werbung, kein Abo, kein Konto.",
     "shot": "03_jeux",
     "shot_alt": "Die Spiele von Zebra auf dem iPhone",
     "sections": [
+        ("Das ist neu in Zebra 1.25", """
+<p>Version 1.25 kommt zu Weihnachten, und am Klavier spielt sich Zebra jetzt noch besser.</p>
+<ul>
+<li><strong>Mit beiden Händen</strong>: Spiel zehn Stücke im Klaviersystem, von Bruder Jakob bis Stille Nacht. Hier liest du, wie du <a href="/de/klaviernoten-lesen/">Klaviernoten liest</a>.</li>
+<li><strong>Deine Übung des Tages</strong>: Starte sie auf dem Startbildschirm. Etwa fünf Minuten in drei Schritten, und Zebra sagt dir, was dich morgen erwartet. Das Widget „Deine Übung“ und Siri starten sie auch.</li>
+<li><strong>Deine kniffligen Noten</strong>: Zebra merkt sich, welche Noten du am häufigsten verfehlst, und lässt sie dich noch einmal spielen. Das ist kostenlos.</li>
+<li><strong>Beim Vom-Blatt-Spiel</strong> liest du jetzt auch Pausen, Punktierungen und <a href="/de/rhythmus/">Haltebögen</a>.</li>
+<li><strong>Drei neue Theorie-Kapitel</strong>: harmonisches und melodisches Moll, die Stufen der Tonleiter und Akkordumkehrungen. <a href="/de/tonleitern-akkorde-vorzeichen/">Hier nachlesen</a>.</li>
+<li><strong>Rhythmus</strong> wächst auf 40 Level, und die Achtel kommen früher. Das Metronom tickt weiter, wenn du die App verlässt.</li>
+<li><strong>Du fängst gerade an?</strong> Zebra zeigt dir ein Beispiel und öffnet dann die erste Lektion. Du spielst schon? Sag es beim ersten Start: Du steigst weiter vorn ein, und die übersprungenen Level bleiben offen.</li>
+<li><strong>Die Oberfläche ist überarbeitet</strong>: weniger Tippen für eine Antwort, eine Rückmeldung, die du auch ohne Farbe erkennst, und eine Runde, die offen bleibt, wenn du dein Gerät drehst.</li>
+</ul>"""),
         ("Die 10 Spiele von Zebra", """
 <p>Die Spiele gehen vom einfachsten zum anspruchsvollsten. Jedes steigt sanft an, und die Spielweise ändert sich, wenn du besser wirst.</p>
 <ol>
 <li><strong>Die Klaviatur</strong>: Noten auf den Klaviertasten finden.</li>
-<li><strong>Kleine Melodien</strong>: 20 bekannte Melodien nach und nach spielen.</li>
+<li><strong>Kleine Melodien</strong>: bekannte Melodien nach und nach spielen, dann <a href="/de/klaviernoten-lesen/">Mit beiden Händen</a>, zehn Stücke im Klaviersystem.</li>
 <li><strong>Noten lesen</strong>: im <a href="/de/noten-lesen-lernen/">Violinschlüssel</a>, im <a href="/de/bassschluessel/">Bassschlüssel</a>, dann in beiden, mit Kreuzen, Bs und Vorzeichen.</li>
-<li><strong>Rhythmus</strong>: den Takt auf Karten lesen und mit dem Metronom klopfen, erst mit einer Hand, dann mit beiden.</li>
+<li><strong>Rhythmus</strong>: den Takt auf Karten lesen und mit dem Metronom klopfen, erst mit einer Hand, dann mit beiden, in 40 Leveln.</li>
 <li><strong>Rhythmus nach Gehör</strong>: einen Takt hören und nachspielen (Rhythmusdiktat).</li>
 <li><strong>Intervalle</strong>: bilden, lesen und am Klang erkennen.</li>
-<li><strong>Tonleitern und Vorzeichen</strong>: Dur- und Molltonleitern in allen Tonarten.</li>
-<li><strong>Akkorde</strong>: auf der Klaviatur bilden und im Notensystem erkennen.</li>
+<li><strong>Tonleitern und Vorzeichen</strong>: Dur und Moll (natürlich, harmonisch, melodisch) in allen Tonarten, dazu die Stufen.</li>
+<li><strong>Akkorde</strong>: auf der Klaviatur bilden und im Notensystem erkennen, Umkehrungen inklusive.</li>
 <li><strong>Gehörbildung</strong>: einen Ton oder Akkord nur am Klang erkennen.</li>
-<li><strong>Vom-Blatt-Spiel</strong>: Die Noten laufen auf dich zu, und du spielst sie im Takt.</li>
+<li><strong>Vom-Blatt-Spiel</strong>: Die Noten laufen auf dich zu, und du spielst sie im Takt, mit Pausen, Punktierungen und Haltebögen.</li>
 </ol>"""),
         ("So funktioniert es", """
 <p>Eine Runde dauert etwa eine Minute, und du weißt sofort, ob es stimmt: Die Note wird grün oder rot. Gewinne fünf Runden, und dein Tagesziel ist erreicht.</p>
 <ul>
-<li><strong>67 kurze Lektionen</strong> erklären jedes Thema, und jede endet mit einem Spiel.</li>
+<li><strong>69 kurze Lektionen</strong> erklären jedes Thema, und jede endet mit einem Spiel.</li>
+<li><strong>Ab deinem zweiten Tag</strong> stellt dir die Übung des Tages drei Schritte zusammen. Sie beginnt mit deinen kniffligen Noten, wenn es welche gibt.</li>
 <li><strong>Eine Tages-Challenge</strong>, für alle dieselbe, öffnet sich ab deinem ersten Montag. Schick sie einem Freund: Er sieht deine Punktzahl und versucht, sie zu schlagen.</li>
 <li><strong>Jeden Montag</strong> blickt Zebra auf deine Woche zurück: was du gespielt hast und was besser wird.</li>
 <li><strong>Mit jedem Level</strong> sagt dir Zebra klar, was du jetzt Neues kannst.</li>
@@ -79,6 +94,7 @@ P["home"] = {
 <ul>
 <li>Für Musikschüler, die ihre Musiktheorie zwischen zwei Stunden wiederholen.</li>
 <li>Für alle, die Klavier, Gitarre, Geige, ein Blechblasinstrument oder Gesang lernen, mit Lehrer oder allein, und endlich lesen wollen, was sie spielen.</li>
+<li>Für alle, die ein Klavier unter dem Weihnachtsbaum finden und <a href="/de/klaviernoten-lesen/">mit beiden Händen Noten lesen</a> wollen.</li>
 <li>Für Eltern, die ein <a href="/de/noten-lernen-kinder/">Musikspiel ohne Werbung für ihre Kinder</a> suchen.</li>
 <li>Für Lehrkräfte, die Übungen für zwischendurch suchen.</li>
 </ul>"""),
@@ -86,6 +102,7 @@ P["home"] = {
     "faq": [
         ("Ist Zebra wirklich kostenlos?", "<p>Ja. Keine Werbung, kein Abo, keine In-App-Käufe und kein Konto. Alles schaltest du durch Spielen frei.</p>"),
         ("Brauche ich ein Klavier?", "<p>Nein. Zebra zeigt eine Klaviatur auf dem Bildschirm. Hast du ein Digitalpiano oder ein MIDI-Keyboard, kannst du es anschließen und mit deinen echten Tasten antworten.</p>"),
+        ("Kosten „Deine kniffligen Noten“ etwas?", "<p>Nein, das ist kostenlos. Zebra merkt sich, welche Noten du in den Lese- und Klaviaturspielen am häufigsten verfehlst, und lässt sie dich in deiner Übung des Tages noch einmal spielen.</p>"),
         ("Gibt es Zebra für Android?", "<p>Noch nicht: Zebra läuft auf iPhone und iPad (ab iOS 17.6).</p>"),
     ],
 }
@@ -124,14 +141,17 @@ P["read"] = {
 <li>Dann der Violinschlüssel: Note benennen, dann auf der Klaviatur finden, dann umgekehrt.</li>
 <li>Danach der <a href="/de/bassschluessel/">Bassschlüssel</a>, dann beide Schlüssel zusammen, wie beim Klavierspielen.</li>
 <li>Später kommen Kreuze, Bs und Auflösungszeichen, dann die Vorzeichen am Anfang der Zeile, wie in echten Noten.</li>
-<li>Beim Vom-Blatt-Spiel laufen die Noten auf dich zu, und du spielst sie im Takt, auf dem Bildschirm oder auf deinem <a href="/de/midi-keyboard/">Klavier per MIDI</a>.</li>
+<li>Beim Vom-Blatt-Spiel laufen die Noten auf dich zu, und du spielst sie im Takt, auf dem Bildschirm oder auf deinem <a href="/de/midi-keyboard/">Klavier per MIDI</a>. Pausen, Punktierungen und Haltebögen kommen nach und nach dazu.</li>
+<li>Am Klavier liest du in <a href="/de/klaviernoten-lesen/">Mit beiden Händen</a> das Klaviersystem: rechte Hand im Violinschlüssel, linke Hand im Bassschlüssel.</li>
 </ol>
+<p>Zebra merkt sich auch, welche Noten du verfehlst. <strong>Deine kniffligen Noten</strong> holt sie in deiner Übung des Tages zurück, in einer Runde mit zwölf Fragen. Das ist kostenlos.</p>
 <p>Jede Runde dauert etwa eine Minute. Die Note wird sofort grün oder rot, und Zebra sagt dir bei jeder neuen Stufe klar, was du jetzt lesen kannst.</p>""", ("06_partitions", "Bassschlüssel lesen in Zebra")),
     ],
     "faq": [
         ("Wie lange dauert es, Noten lesen zu lernen?", "<p>Die Noten im Violinschlüssel sitzen mit fünf Minuten am Tag nach wenigen Wochen. Schnell und ohne Nachdenken zu lesen dauert länger: Regelmäßigkeit zählt.</p>"),
         ("Erst Violinschlüssel oder Bassschlüssel?", "<p>Meist zuerst der Violinschlüssel, er ist am häufigsten. Pianisten lernen danach den Bassschlüssel für die linke Hand. Zebra folgt dieser Reihenfolge.</p>"),
         ("Zeigt Zebra C D E oder Do Re Mi?", "<p>Wie du willst. Zebra bietet beide Schreibweisen in den Einstellungen, mit H im Deutschen.</p>"),
+        ("Wie höre ich auf, immer dieselben Noten zu verwechseln?", "<p>Sieh sie oft, nicht nur die, die du schon kannst. Zebra übernimmt das: „Deine kniffligen Noten“ spielt die Noten wieder, die du in der Woche am häufigsten verfehlt hast. Das ist kostenlos.</p>"),
     ],
 }
 
@@ -158,7 +178,8 @@ P["bass"] = {
 <p>Der Trick hilft am Anfang. Danach liest du den Bassschlüssel am besten mit eigenen Orientierungsnoten: dem <strong>F</strong> des Schlüssels, dem <strong>mittleren C</strong> über dem System und dem <strong>G</strong> auf der untersten Linie.</p>"""),
         ("So trainiert dich Zebra", """
 <p>Im Spiel <strong>Noten lesen</strong> kommt der Bassschlüssel nach dem Violinschlüssel. Du benennst die Note, findest sie auf der Klaviatur und liest dann beide Schlüssel gemischt, wie in Klaviernoten. Danach kommen Versetzungszeichen und Vorzeichen.</p>
-<p>Beim <strong>Vom-Blatt-Spiel</strong> laufen die Noten im Bassschlüssel, und du spielst sie im Takt. Mit einem <a href="/de/midi-keyboard/">Klavier per MIDI</a> antwortest du auf deinen echten Tasten: das beste Training für die linke Hand.</p>"""),
+<p>Beim <strong>Vom-Blatt-Spiel</strong> laufen die Noten im Bassschlüssel, und du spielst sie im Takt. Mit einem <a href="/de/midi-keyboard/">Klavier per MIDI</a> antwortest du auf deinen echten Tasten: das beste Training für die linke Hand.</p>
+<p>Eine Note im Bassschlüssel, die du oft verfehlst, kommt in <strong>deinen kniffligen Noten</strong> wieder. Und um beide Schlüssel gleichzeitig zu lesen, wie am Klavier, geht es weiter mit <a href="/de/klaviernoten-lesen/">Mit beiden Händen</a>.</p>"""),
     ],
     "faq": [
         ("Warum ist der Bassschlüssel schwerer?", "<p>Weil man ihn meist nach dem Violinschlüssel lernt und dieselben Stellen andere Namen tragen. Das ist nur Gewohnheit: Mit ein paar Minuten am Tag liest du den Bassschlüssel so schnell wie den Violinschlüssel.</p>"),
@@ -169,9 +190,9 @@ P["bass"] = {
 P["rhythm"] = {
     "slug": "rhythmus",
     "nav": "Rhythmus",
-    "card": "Notenwerte, Pausen und Taktarten, durch Klopfen.",
-    "title": "Rhythmus lernen: Notenwerte, Pausen, Taktarten | Kostenlose App Zebra",
-    "description": "Wie lange jede Note dauert (Ganze, Halbe, Viertel, Achtel, Sechzehntel), Pausen und Taktarten, und eine kostenlose App, um Rhythmen mit Metronom zu klopfen, auf iPhone und iPad.",
+    "card": "Notenwerte, Pausen, Punkt, Haltebogen und Taktarten, durch Klopfen.",
+    "title": "Rhythmus lernen: Notenwerte, Pausen, Punkt und Haltebogen | Kostenlose App Zebra",
+    "description": "Wie lange jede Note dauert (Ganze, Halbe, Viertel, Achtel, Sechzehntel), Pausen, punktierte Noten, Haltebögen und Taktarten, und eine kostenlose App, um Rhythmen mit Metronom zu klopfen, auf iPhone und iPad.",
     "h1": "Rhythmus lesen und spielen lernen",
     "lead": "Rhythmus lesen heißt wissen, wie lange jede Note dauert: Eine ganze Note dauert 4 Schläge, eine halbe 2, eine Viertel 1, eine Achtel ½ und eine Sechzehntel ¼. Zebra ist eine kostenlose App für iPhone und iPad, in der du den Takt auf Karten liest und mit dem Metronom klopfst.",
     "shot": "07_rythme",
@@ -184,16 +205,28 @@ P["rhythm"] = {
 <p>Zwei Zahlen am Anfang der Noten geben die Taktart an. Die obere sagt, wie viele Schläge ein Takt hat, die untere, welcher Notenwert einen Schlag bekommt (4 für die Viertel). Im 4/4-Takt passen vier Viertel in einen Takt, im 3/4-Takt drei, wie beim Walzer.</p>
 [[fig:time_signatures]]
 <p class="note">Zähl laut mit („1, 2, 3, 4“), während du klopfst: Das ist die Grundlage jedes Rhythmusunterrichts.</p>"""),
+        ("Punkt, Haltebogen und Pausen im Notensystem", """
+<p>In Noten zeigt die Form, wie lange ein Ton dauert. Ein <strong>Punkt</strong> verlängert die Note um die Hälfte ihres Werts: Eine punktierte Halbe dauert 3 Schläge, eine punktierte Viertel 1½. Die Achtel danach füllt den Schlag auf.</p>
+[[fig:dotted]]
+<p>Ein <strong>Haltebogen</strong> verbindet zwei Noten gleicher Tonhöhe. Du spielst die erste und hältst sie bis zum Ende der zweiten. Meist führt er einen Ton über den Taktstrich.</p>
+[[fig:tie]]
+<p><strong>Pausen</strong> stehen im System wie Noten: Eine Viertelpause dauert so lange wie eine Viertel, eine halbe Pause so lange wie eine Halbe.</p>
+[[fig:rests_bar]]
+<p class="remember"><strong>Merke</strong>Eine übergebundene Note schlägst du nicht neu an. Eine Pause spielst du auch nicht, aber du zählst sie.</p>"""),
         ("So trainiert dich Zebra", """
 <ul>
-<li><strong>Rhythmus</strong>: Du liest den Takt auf Karten, wie im Klavierunterricht. Das Metronom zählt, und du klopfst, erst mit einer Hand, dann mit beiden. Ganze, Halbe, Viertel, Achtel, Sechzehntel und Pausen sind alle dabei.</li>
+<li><strong>Rhythmus</strong>: Du liest den Takt auf Karten, wie im Klavierunterricht. Das Metronom zählt, und du klopfst, erst mit einer Hand, dann mit beiden. Ganze, Halbe, Viertel, Achtel, Sechzehntel und Pausen sind alle dabei, in 40 Leveln. Von einem Level zum nächsten ändert sich nur eine Sache: eine neue Karte, das Tempo oder ein Metronom, das schweigt.</li>
+<li><strong>Vom-Blatt-Spiel</strong>: Die Noten laufen durchs System, und du spielst sie im Takt. Pausen, Punktierungen und Haltebögen kommen nach und nach dazu.</li>
+<li><strong>Kleine Melodien</strong>: Ab Level 9 zeigt das System auch, wie lange die Töne der Melodien dauern, die du kennst.</li>
 <li><strong>Rhythmus nach Gehör</strong>: Du hörst einen Takt und spielst ihn nach. Das ist das Rhythmusdiktat. Du kannst ihn auch Note für Note zusammensetzen.</li>
 </ul>
-<p>Zebra hat außerdem ein Metronom, immer in der Tasche.</p>"""),
+<p>Zebra hat außerdem ein Metronom, immer in der Tasche. Es tickt weiter, wenn du die App verlässt.</p>"""),
     ],
     "faq": [
         ("Wie lange dauert eine Viertelnote?", "<p>Einen Schlag in den häufigsten Taktarten (2/4, 3/4, 4/4). Wie viele Sekunden das sind, hängt vom Tempo ab: Bei 60 Schlägen pro Minute dauert eine Viertel eine Sekunde.</p>"),
         ("Was ist ein Rhythmusdiktat?", "<p>Du hörst einen Rhythmus und schreibst ihn auf oder spielst ihn nach. Zebra bietet es im Spiel Rhythmus nach Gehör.</p>"),
+        ("Wie lange dauert eine punktierte Halbe?", "<p>Drei Schläge: zwei für die Halbe und einen für den Punkt.</p>"),
+        ("Was ist ein Haltebogen?", "<p>Ein Bogen, der zwei Noten gleicher Tonhöhe verbindet. Du spielst die erste und hältst sie so lange wie beide zusammen. In Zebra zählt ein neuer Anschlag der zweiten als falscher Ton.</p>"),
     ],
 }
 
@@ -237,9 +270,9 @@ P["ear"] = {
 P["theory"] = {
     "slug": "tonleitern-akkorde-vorzeichen",
     "nav": "Tonleitern, Akkorde, Vorzeichen",
-    "card": "Die Durtonleiter, die Reihenfolge der Vorzeichen, Akkorde.",
+    "card": "Dur und Moll, Vorzeichen, Stufen, Akkorde und ihre Umkehrungen.",
     "title": "Tonleitern, Akkorde und Vorzeichen einfach erklärt | Kostenlose Musiktheorie-App Zebra",
-    "description": "Wie die Durtonleiter aufgebaut ist, die Reihenfolge der Kreuze und Bs, der Trick, die Tonart an den Vorzeichen zu erkennen, und Dur- und Mollakkorde. Mit einer kostenlosen App zum Üben.",
+    "description": "Die Durtonleiter und die drei Molltonleitern, die Reihenfolge der Kreuze und Bs, die Stufen der Tonleiter, Akkorde und ihre Umkehrungen. Mit einer kostenlosen App zum Üben.",
     "h1": "Tonleitern, Akkorde und Vorzeichen einfach erklärt",
     "lead": "Eine Durtonleiter folgt immer demselben Muster: Ganzton, Ganzton, Halbton, Ganzton, Ganzton, Ganzton, Halbton. Die Vorzeichen am Anfang der Zeile zeigen, welche Kreuze oder Bs die Tonleiter braucht. Zebra ist eine kostenlose App für iPhone und iPad, in der du Tonleitern und Akkorde auf der Klaviatur bildest und im Notensystem erkennst, in allen Tonarten.",
     "shot": "05_lecons",
@@ -249,6 +282,26 @@ P["theory"] = {
 <p>Zwischen zwei benachbarten Klaviertasten (weiß oder schwarz) liegt ein <strong>Halbton</strong>; zwei Halbtöne ergeben einen <strong>Ganzton</strong>. Die C-Dur-Tonleiter liegt auf den weißen Tasten von C bis C: Ganzton, Ganzton, Halbton, Ganzton, Ganzton, Ganzton, Halbton. Alle Durtonleitern behalten dieses Muster; von einem anderen Ton aus brauchst du dafür Kreuze oder Bs.</p>
 [[fig:major_scale]]
 <p>Jede Durtonleiter hat eine <strong>parallele Molltonart</strong>, die eine kleine Terz tiefer beginnt und dieselben Vorzeichen hat: a-Moll zu C-Dur.</p>"""),
+        ("Die drei Molltonleitern", """
+<p><strong>Natürliches Moll</strong> hat die Vorzeichen seiner Dur-Paralleltonart: a-Moll liegt auf den weißen Tasten, von A bis A. Zwei weitere Formen ändern einen oder zwei Töne.</p>
+<ul>
+<li><strong>Harmonisches Moll</strong>: Erhöhe die 7. Stufe um einen Halbton. In a-Moll wird aus G ein Gis. Zwischen der 6. und der 7. Stufe liegt jetzt eine übermäßige Sekunde: Dieser Sprung gibt der Tonleiter ihre Farbe.</li>
+<li><strong>Melodisches Moll</strong>: Aufwärts erhöhst du die 6. und die 7. Stufe (Fis und Gis in a-Moll). Abwärts spielst du natürliches Moll.</li>
+</ul>
+[[fig:minor_scales]]
+<p class="remember"><strong>Merke</strong>Ein erhöhter Ton behält seinen Stammton: Aus G wird Gis, nie As. In c-Moll wird aus dem B ein H.</p>"""),
+        ("Die Stufen der Tonleiter", """
+<p>Jeder Ton einer Tonleiter hat eine Stufe, in römischen Ziffern. Die <strong>Tonika</strong> gibt der Tonleiter ihren Namen. Die <strong>Dominante</strong> ist die 5. Stufe, die <strong>Subdominante</strong> die 4. Der <strong>Leitton</strong> liegt einen Halbton unter der Tonika und führt zu ihr hin.</p>
+[[fig:degrees]]
+<table><tr><th>Stufe</th><th>Name</th><th>In C-Dur</th></tr>
+<tr><td>I</td><td>Tonika</td><td>C</td></tr>
+<tr><td>II</td><td>2. Stufe</td><td>D</td></tr>
+<tr><td>III</td><td>3. Stufe</td><td>E</td></tr>
+<tr><td>IV</td><td>Subdominante</td><td>F</td></tr>
+<tr><td>V</td><td>Dominante</td><td>G</td></tr>
+<tr><td>VI</td><td>6. Stufe</td><td>A</td></tr>
+<tr><td>VII</td><td>Leitton</td><td>H</td></tr></table>
+<p>Im natürlichen Moll liegt die 7. Stufe einen Ganzton unter der Tonika: Sie ist kein Leitton. Erhöhst du sie, wie im harmonischen Moll, wird sie wieder einer.</p>"""),
         ("Die Reihenfolge der Kreuze und Bs", """
 [[fig:sharps]]
 [[fig:flats]]
@@ -259,12 +312,26 @@ P["theory"] = {
 </ul>"""),
         ("Akkorde", """
 <p>Ein Dreiklang schichtet zwei Terzen. <strong>Dur</strong>: große Terz, dann kleine Terz (C-E-G). <strong>Moll</strong>: kleine Terz, dann große Terz (A-C-E).</p>[[fig:chords]]
+<p>Zwei kleine Terzen ergeben einen <strong>verminderten</strong> Dreiklang (H-D-F), zwei große Terzen einen <strong>übermäßigen</strong> (C-E-Gis).</p>
 """),
+        ("Die Umkehrungen", """
+<p>Behalte die drei Töne eines Akkords und tausche den untersten aus: Du kehrst ihn um. Der Basston gibt der Lage ihren Namen.</p>
+<ul>
+<li><strong>Grundstellung</strong>: der Grundton unten (C-E-G).</li>
+<li><strong>Sextakkord</strong> (1. Umkehrung): die Terz unten (E-G-C).</li>
+<li><strong>Quartsextakkord</strong> (2. Umkehrung): die Quinte unten (G-C-E).</li>
+</ul>
+[[fig:inversions]]
+<p>Man schreibt auch C/E und C/G: erst der Akkord, dann der Basston. Um einen umgekehrten Akkord zu erkennen, schichte seine Töne in Terzen: Der unterste Ton des Stapels ist der Grundton.</p>"""),
         ("So trainiert dich Zebra", """
-<p>In den Spielen <strong>Intervalle</strong>, <strong>Tonleitern und Vorzeichen</strong> und <strong>Akkorde</strong> bildest du jedes Thema auf der Klaviatur und erkennst es dann im Notensystem, in allen Tonarten. Die Lektionen erklären jeden Schritt, bevor du spielst.</p>"""),
+<p>In den Spielen <strong>Intervalle</strong>, <strong>Tonleitern und Vorzeichen</strong> und <strong>Akkorde</strong> bildest du jedes Thema auf der Klaviatur und erkennst es dann im Notensystem, in allen Tonarten. Später kommen harmonisches und melodisches Moll, Fragen zu den Stufen („Welcher Ton ist die Dominante von G-Dur?“) und umgekehrte Akkorde.</p>
+<p>Drei Kapitel mit Lektionen erklären sie vor dem Spielen: Moll-Tonleitern, Die Stufen und Umkehrungen. Jedes öffnet sich, wenn sein Spiel es braucht.</p>"""),
     ],
     "faq": [
         ("Wie viele Durtonleitern gibt es?", "<p>Zwölf verschiedene Töne, also zwölf Durtonleitern. Auf dem Papier sind es fünfzehn, weil manche sich auf zwei Arten schreiben lassen (zum Beispiel Fis-Dur und Ges-Dur).</p>"),
+        ("Was ist der Unterschied zwischen harmonischem und melodischem Moll?", "<p>Harmonisches Moll erhöht die 7. Stufe, aufwärts wie abwärts. Melodisches Moll erhöht aufwärts die 6. und die 7. Stufe und geht abwärts als natürliches Moll zurück.</p>"),
+        ("Was ist die Dominante einer Tonleiter?", "<p>Ihre 5. Stufe: G in C-Dur, D in G-Dur.</p>"),
+        ("Was ist eine Akkordumkehrung?", "<p>Ein Akkord, dessen tiefster Ton nicht der Grundton ist. Die Terz unten: Sextakkord. Die Quinte unten: Quartsextakkord.</p>"),
     ],
 }
 
@@ -284,13 +351,15 @@ P["kids"] = {
 <li><strong>Nichts zu kaufen, nichts aus Versehen anzutippen</strong>: keine Werbung, keine In-App-Käufe, kein Abo.</li>
 <li><strong>Kein Konto, kein Tracking</strong>: Zebra weiß nicht, wer du bist. Der Fortschritt bleibt auf dem Gerät und in iCloud.</li>
 <li><strong>Runden von einer Minute</strong>: Die Note wird sofort grün oder rot. Fünf gewonnene Runden, und das Tagesziel ist erreicht.</li>
+<li><strong>Ein echter Einstieg für Anfänger</strong>: Beim ersten Start wählt dein Kind „Ich fange an“. Zebra zeigt ein Beispiel und öffnet dann die erste Lektion.</li>
 <li><strong>Kurze Lektionen</strong>, die immer mit einem Spiel enden.</li>
+<li><strong>Lieder, die es kennt</strong>: Alle meine Entchen, Hänschen klein, Bruder Jakob, und zu Weihnachten Stille Nacht mit beiden Händen.</li>
 <li><strong>Offline</strong>: Alles läuft ohne Internet, im Auto wie im Urlaub.</li>
 <li><strong>C D E oder Do Re Mi</strong>, wie ihr wollt.</li>
 </ul>"""),
         ("So begleitest du dein Kind", """
 <ul>
-<li>Lieber fünf Minuten am Tag als eine lange Einheit pro Woche.</li>
+<li>Lieber fünf Minuten am Tag als eine lange Einheit pro Woche. Die Übung des Tages auf dem Startbildschirm sind genau diese fünf Minuten: drei Schritte für dein Kind, zuerst mit den Noten, die es am häufigsten verfehlt.</li>
 <li>Spielt zusammen: Die Tages-Challenge ist für alle gleich und lässt sich verschicken, um Punkte zu vergleichen.</li>
 <li>Schaut euch den Montagsrückblick an: Er zeigt, was gespielt wurde und was besser wird.</li>
 <li>Lernt dein Kind Klavier, schließ ein Digitalpiano per <a href="/de/midi-keyboard/">MIDI</a> an: Es antwortet auf echten Tasten.</li>
@@ -299,6 +368,7 @@ P["kids"] = {
     "faq": [
         ("Ab welchem Alter?", "<p>Sobald ein Kind Noten kennenlernt, in der Musikschule oder am Klavier. Die ersten Level fangen bei null an: eine weiße Taste benennen.</p>"),
         ("Kann mein Kind allein spielen?", "<p>Ja: In den Spielen gibt es keine Werbung, keine Käufe und keine Links nach außen, und es werden keine persönlichen Angaben verlangt.</p>"),
+        ("Mein Kind bekommt ein Klavier zu Weihnachten. Hilft Zebra?", "<p>Ja. Schließ das Klavier per MIDI an oder spielt auf dem Bildschirm. In Kleine Melodien spielt dein Kind bekannte Lieder, danach in Mit beiden Händen zehn Stücke im Klaviersystem, darunter O Tannenbaum und Stille Nacht.</p>"),
     ],
 }
 
@@ -322,10 +392,14 @@ P["midi"] = {
 <p>Beim ersten Öffnen fragt Zebra, ob du ein Klavier hast. Sagst du ja, wartet Zebra, bis du es angeschlossen hast, und du spielst deine allerersten Noten auf deinen eigenen Tasten.</p>"""),
         ("Warum das hilft", """
 <p>Eine Note lesen und auf der Klaviatur finden ist genau das, was Noten von dir verlangen. Mit deinem echten Klavier geht das Lesen direkt in die Finger, und die linke Hand übt den <a href="/de/bassschluessel/">Bassschlüssel</a>. Klavierschüler haben den größten Nutzen davon.</p>"""),
+        ("Mit beiden Händen spielen", """
+<p>In <a href="/de/klaviernoten-lesen/">Mit beiden Händen</a> spielst du zehn Stücke im Klaviersystem. Die Noten warten auf dich: Spiel alle Töne des Schlags, zusammen oder nacheinander, dann geht es weiter. Jeder Ton zählt in seiner echten Lage. Ein Keyboard mit 61 Tasten reicht.</p>
+<p>Wenn du am Klavier spielst, wählt deine Übung des Tages Spiele, die sich am Klavier spielen lassen.</p>"""),
     ],
     "faq": [
         ("Welche Klaviere funktionieren?", "<p>Jedes Digitalpiano oder Keyboard, das MIDI per USB oder Bluetooth sendet, ohne besonderen Treiber. Zebra wurde unter anderem mit einem Yamaha P-145 per USB ausprobiert.</p>"),
         ("Kostet MIDI extra?", "<p>Nein, es ist kostenlos wie alles in Zebra.</p>"),
+        ("Brauche ich ein Klavier mit 88 Tasten?", "<p>Nein. Die Stücke von Mit beiden Händen passen auf 61 Tasten, und die Bildschirmtastatur spielt sie auch.</p>"),
     ],
 }
 
@@ -336,7 +410,7 @@ P["faq"] = {
     "title": "Häufige Fragen zu Zebra, der kostenlosen App zum Notenlesen",
     "description": "Preis, Werbung, Geräte, Alter, Klavier, Sprachen, Daten: Antworten auf die Fragen zu Zebra, der kostenlosen App zum Noten lesen lernen auf iPhone und iPad.",
     "h1": "Häufige Fragen",
-    "lead": "Zebra ist eine kostenlose App für iPhone und iPad für Musiktheorie: Noten lesen, Rhythmus, Gehörbildung und Theorie, in 10 Spielen und 67 Lektionen. Hier die Antworten auf die häufigsten Fragen.",
+    "lead": "Zebra ist eine kostenlose App für iPhone und iPad für Musiktheorie: Noten lesen, Rhythmus, Gehörbildung und Theorie, in 10 Spielen, 69 Lektionen und 727 Leveln. Hier die Antworten auf die häufigsten Fragen.",
     "shot": "",
     "sections": [],
     "faq_title": "Die Antworten",
@@ -344,8 +418,11 @@ P["faq"] = {
         ("Ist Zebra wirklich kostenlos?", "<p>Ja. Keine Werbung, kein Abo, keine In-App-Käufe. Alles ist ab dem ersten Tag in der App und wird durch Spielen freigeschaltet.</p>"),
         ("Brauche ich ein Konto?", "<p>Nein. Dein Fortschritt bleibt auf deinem Gerät und wird per iCloud synchronisiert, wenn du es nutzt.</p>"),
         ("Auf welchen Geräten läuft Zebra?", "<p>Auf iPhone und iPad ab iOS 17.6. Eine Android-Version gibt es noch nicht.</p>"),
-        ("Ich fange bei null an. Ist das was für mich?", "<p>Ja. 67 kurze Lektionen beginnen bei der Klaviatur und dem Notensystem. Die ersten Level verlangen nur, eine weiße Taste zu benennen.</p>"),
-        ("Und wenn ich schon Noten lese?", "<p>Die Level gehen bis zu beiden Schlüsseln gemischt, Vorzeichen voller Kreuze und Bs, Vom-Blatt-Spiel im Takt und Gehörbildung. Es gibt 717 Level.</p>"),
+        ("Ich fange bei null an. Ist das was für mich?", "<p>Ja. 69 kurze Lektionen beginnen bei der Klaviatur und dem Notensystem. Wähl beim ersten Start „Ich fange an“: Zebra zeigt dir ein Beispiel und öffnet dann die erste Lektion. Die ersten Level verlangen nur, eine weiße Taste zu benennen.</p>"),
+        ("Und wenn ich schon Noten lese?", "<p>Die Level gehen bis zu beiden Schlüsseln gemischt, Vorzeichen voller Kreuze und Bs, Vom-Blatt-Spiel im Takt und Gehörbildung. Es gibt 727 Level. Wähl beim ersten Start „Ich spiele schon“ oder „Ich spiele seit Jahren“: Du steigst weiter vorn ein, und die übersprungenen Level bleiben offen, du gewinnst sie, wann du willst.</p>"),
+        ("Was ist die Übung des Tages?", "<p>Runden, die Zebra für dich auswählt, in drei Schritten und etwa fünf Minuten. Du startest sie auf dem Startbildschirm, mit dem Widget „Deine Übung“ oder mit Siri: „Starte meine Zebra-Übung“. Es gibt sie ab deinem zweiten Tag. Am Ende sagt dir Zebra, was dich morgen erwartet.</p>"),
+        ("Kosten „Deine kniffligen Noten“ etwas?", "<p>Nein, das ist kostenlos. Zebra merkt sich, welche Noten du in den Lese- und Klaviaturspielen am häufigsten verfehlst. Deine Übung des Tages lässt sie dich in einer Runde mit zwölf Fragen wiederholen. Neun richtige, und die Runde zählt für dein Tagesziel.</p>"),
+        ("Kann ich mit beiden Händen spielen?", "<p>Ja. Das Spiel Mit beiden Händen hat zehn Stücke im Klaviersystem, von Bruder Jakob bis Stille Nacht, auf dem Bildschirm oder auf deinem Klavier per MIDI.</p>"),
         ("Brauche ich ein Klavier?", "<p>Nein, Zebra zeigt eine Klaviatur auf dem Bildschirm. Mit einem Digitalpiano oder MIDI-Keyboard (USB oder Bluetooth) antwortest du auf echten Tasten.</p>"),
         ("Für welches Alter?", "<p>Für jedes Alter, Kinder wie Erwachsene. Zebra hat weder Werbung noch Käufe und ist damit auch für Jüngere sicher.</p>"),
         ("Wie viel Zeit am Tag?", "<p>Fünf Minuten reichen. Eine Runde dauert etwa eine Minute; fünf gewonnene Runden erfüllen das Tagesziel.</p>"),
@@ -358,7 +435,51 @@ P["faq"] = {
     ],
 }
 
-P["teachers"] = {'slug': 'lehrkraefte', 'nav': 'Lehrkräfte', 'card': 'Deine Schüler zwischen den Stunden üben lassen und ihnen eine bestimmte Übung schicken.', 'title': 'Zebra für Musiklehrkräfte: kostenlose Theorie-App für deine Schüler', 'description': 'Eine kostenlose App ohne Werbung und ohne Konto, mit der deine Schüler zwischen den Stunden Musiktheorie üben: Noten lesen, Rhythmus, Gehörbildung, Theorie. Dazu Links, die eine bestimmte Übung öffnen.', 'h1': 'Zebra für Lehrkräfte', 'lead': 'Zebra ist eine <strong>kostenlose</strong> App für iPhone und iPad, mit der deine Schüler zwischen den Stunden üben, was du ihnen beibringst: Noten lesen, Rhythmus, Gehörbildung und Theorie. Keine Werbung, keine Käufe, kein Konto, kein Tracking: Du kannst sie einer ganzen Klasse empfehlen.', 'shot': '', 'sections': [('Was deine Schüler üben', '\n<table><tr><th>Bereich</th><th>In Zebra</th></tr>\n<tr><td>Noten lesen</td><td>Violinschlüssel, Bassschlüssel, beide zusammen; Kreuze, Bs, Auflösungszeichen und Vorzeichen; Vom-Blatt-Spiel im Takt</td></tr>\n<tr><td>Rhythmus</td><td>Von der Ganzen bis zur Sechzehntel, Pausen, 2/4, 3/4 und 4/4; Rhythmusdiktat</td></tr>\n<tr><td>Gehörbildung</td><td>Töne, Intervalle und Akkorde nach Gehör</td></tr>\n<tr><td>Theorie</td><td>Intervalle, Dur- und Molltonleitern (natürlich, harmonisch, melodisch), Stufen der Tonleiter, Vorzeichen, Dreiklänge und Septakkorde, Umkehrungen</td></tr>\n<tr><td>Klaviatur</td><td>Noten auf der Klaviatur finden; auf einem Digitalpiano per MIDI spielen</td></tr></table>\n<p>Jedes Spiel steigt in kleinen Leveln, von den weißen Tasten bis zu vollen Vorzeichen. 67 kurze Lektionen erklären jedes Thema vor dem Spielen.</p>'), ('Zwischen den Stunden', '\n<ul>\n<li><strong>Fünf Minuten am Tag</strong>: Eine Runde dauert eine Minute, fünf gewonnene Runden ergeben das Tagesziel.</li>\n<li><strong>Die Tages-Challenge</strong> ist für alle gleich: Die ganze Klasse kann sie spielen, und jeder kann seine Punktzahl per Link schicken.</li>\n<li><strong>Jeden Montag</strong> zeigt Zebra, was in der Woche gespielt wurde und was besser wird: Deine Schüler können es dir in der Stunde zeigen.</li>\n<li><strong>C D E (mit H) oder Do Re Mi</strong>, nach Wahl, in fünf Sprachen.</li>\n</ul>'), ('Schick eine bestimmte Übung', '\n<p>Wähle ein Spiel und ein Level, und du bekommst einen Link für deine Schüler. Auf einem iPhone oder iPad mit Zebra (ab Version 1.24) öffnet er dieses Spiel auf diesem Level, wenn der Schüler es schon erreicht hat, sonst dort, wo er gerade steht: Ein Link überspringt nie den Fortschritt. Ohne die App führt er in den App Store.</p>\n[[teacher_links]]')], 'faq': [('Kann ich die Fortschritte meiner Schüler verfolgen?', '<p>Noch nicht: Zebra hat kein Konto, und der Fortschritt des Schülers bleibt auf seinem Gerät. Er kann dir seinen Montagsrückblick zeigen oder seine Challenge-Punktzahl schicken.</p>'), ('Passt das zum Musiktheorie-Unterricht?', '<p>Für die Grundlagen der ersten Jahre ja: Violin- und Bassschlüssel, Rhythmus, Intervalle, Tonleitern, Vorzeichen, Akkorde und Gehörbildung. Es ersetzt keinen Unterricht: Es ist das Üben dazwischen.</p>'), ('Meine Schüler haben Android.', '<p>Zebra gibt es bisher nur für iPhone und iPad.</p>'), ('Ich möchte euch Feedback geben.', '<p>Gern: Schreib an <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>. Rückmeldungen von Lehrkräften bringen Zebra voran.</p>')]}
+P["teachers"] = {'slug': 'lehrkraefte', 'nav': 'Lehrkräfte', 'card': 'Deine Schüler zwischen den Stunden üben lassen und ihnen eine bestimmte Übung schicken.', 'title': 'Zebra für Musiklehrkräfte: kostenlose Theorie-App für deine Schüler', 'description': 'Eine kostenlose App ohne Werbung und ohne Konto, mit der deine Schüler zwischen den Stunden Musiktheorie üben: Noten lesen, Rhythmus, Gehörbildung, Theorie. Dazu Links, die eine bestimmte Übung öffnen.', 'h1': 'Zebra für Lehrkräfte', 'lead': 'Zebra ist eine <strong>kostenlose</strong> App für iPhone und iPad, mit der deine Schüler zwischen den Stunden üben, was du ihnen beibringst: Noten lesen, Rhythmus, Gehörbildung und Theorie. Keine Werbung, keine Käufe, kein Konto, kein Tracking: Du kannst sie einer ganzen Klasse empfehlen.', 'shot': '', 'sections': [('Was deine Schüler üben', '\n<table><tr><th>Bereich</th><th>In Zebra</th></tr>\n<tr><td>Noten lesen</td><td>Violinschlüssel, Bassschlüssel, beide zusammen; Kreuze, Bs, Auflösungszeichen und Vorzeichen; Vom-Blatt-Spiel im Takt, mit Pausen, Punktierungen und Haltebögen; das Klaviersystem mit beiden Händen (zehn Stücke)</td></tr>\n<tr><td>Rhythmus</td><td>Von der Ganzen bis zur Sechzehntel, Pausen, Punkt, Haltebogen, 2/4, 3/4 und 4/4; Rhythmusdiktat</td></tr>\n<tr><td>Gehörbildung</td><td>Töne, Intervalle und Akkorde nach Gehör</td></tr>\n<tr><td>Theorie</td><td>Intervalle, Dur- und Molltonleitern (natürlich, harmonisch, melodisch), Stufen der Tonleiter, Vorzeichen, Dreiklänge (Dur, Moll, vermindert, übermäßig) und ihre Umkehrungen</td></tr>\n<tr><td>Klaviatur</td><td>Noten auf der Klaviatur finden; auf einem Digitalpiano per MIDI spielen</td></tr></table>\n<p>Jedes Spiel steigt in kleinen Leveln, von den weißen Tasten bis zu vollen Vorzeichen. 69 kurze Lektionen erklären jedes Thema vor dem Spielen.</p>'), ('Zwischen den Stunden', '\n<ul>\n<li><strong>Fünf Minuten am Tag</strong>: Eine Runde dauert eine Minute, fünf gewonnene Runden ergeben das Tagesziel.</li>\n<li><strong>Die Übung des Tages</strong> stellt dem Schüler drei Schritte zusammen, in etwa fünf Minuten.</li>\n<li><strong>„Deine kniffligen Noten“</strong>: Zebra merkt sich, welche Noten der Schüler am häufigsten verfehlt, und lässt sie ihn wiederholen. Das ist kostenlos.</li>\n<li><strong>Die Tages-Challenge</strong> ist für alle gleich: Die ganze Klasse kann sie spielen, und jeder kann seine Punktzahl per Link schicken.</li>\n<li><strong>Jeden Montag</strong> zeigt Zebra, was in der Woche gespielt wurde und was besser wird: Deine Schüler können es dir in der Stunde zeigen.</li>\n<li><strong>C D E (mit H) oder Do Re Mi</strong>, nach Wahl, in fünf Sprachen.</li>\n</ul>'), ('Schick eine bestimmte Übung', '\n<p>Wähle ein Spiel und ein Level, und du bekommst einen Link für deine Schüler. Auf einem iPhone oder iPad mit Zebra (ab Version 1.24) öffnet er dieses Spiel auf diesem Level, wenn der Schüler es schon erreicht hat, sonst dort, wo er gerade steht: Ein Link überspringt nie den Fortschritt. Ohne die App führt er in den App Store.</p>\n[[teacher_links]]')], 'faq': [('Kann ich die Fortschritte meiner Schüler verfolgen?', '<p>Noch nicht: Zebra hat kein Konto, und der Fortschritt des Schülers bleibt auf seinem Gerät. Er kann dir seinen Montagsrückblick zeigen oder seine Challenge-Punktzahl schicken.</p>'), ('Passt das zum Musiktheorie-Unterricht?', '<p>Für die Grundlagen der ersten Jahre ja: Violin- und Bassschlüssel, Rhythmus, Intervalle, Tonleitern, Vorzeichen, Akkorde und Gehörbildung. Es ersetzt keinen Unterricht: Es ist das Üben dazwischen.</p>'), ('Meine Schüler haben Android.', '<p>Zebra gibt es bisher nur für iPhone und iPad.</p>'), ('Ich möchte euch Feedback geben.', '<p>Gern: Schreib an <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>. Rückmeldungen von Lehrkräften bringen Zebra voran.</p>')]}
+
+P["piano"] = {
+    "slug": "klaviernoten-lesen",
+    "nav": "Klaviernoten lesen",
+    "card": "Das Klaviersystem, beide Hände zusammen und zehn Stücke zum Spielen.",
+    "title": "Klaviernoten lesen mit beiden Händen: das Klaviersystem | Kostenlose App Zebra",
+    "description": "So liest du Klaviernoten: rechte Hand im Violinschlüssel, linke Hand im Bassschlüssel, was zusammen klingt, Punkt und Haltebogen. Dazu zehn Stücke für beide Hände, kostenlos auf iPhone und iPad.",
+    "h1": "Klaviernoten lesen mit beiden Händen",
+    "lead": "Klaviernoten stehen in zwei Systemen, die eine geschweifte Klammer verbindet: das <strong>Klaviersystem</strong>. Die rechte Hand liest oben, im Violinschlüssel, die linke Hand unten, im Bassschlüssel. Was übereinander steht, klingt zusammen. Zebra ist eine kostenlose App für iPhone und iPad, in der du zehn Stücke mit beiden Händen spielst, auf dem Bildschirm oder auf deinem Klavier.",
+    "shot": "04_pupitre",
+    "shot_alt": "Zebra auf dem Notenpult eines Digitalpianos",
+    "sections": [
+        ("Das Klaviersystem", """
+<p>Am Klavier hat jede Hand ihr eigenes System. Oben steht der <strong>Violinschlüssel</strong> für die rechte Hand, unten der <strong>Bassschlüssel</strong> für die linke. Die Klammer links sagt dir: Beide gehören zusammen.</p>
+[[fig:grand_staff]]
+<p>Lies von links nach rechts und behalte beide Systeme im Blick. Noten, die übereinander stehen, spielst du gleichzeitig. Hier hält die linke Hand ihr C, während die rechte drei Töne spielt.</p>
+<p class="remember"><strong>Merke</strong>Das mittlere C steht zwischen den Systemen: unter dem Violinsystem oder über dem Basssystem. Es ist dieselbe Taste.</p>"""),
+        ("Punkt und Haltebogen", """
+<p>Ein <strong>Punkt</strong> verlängert eine Note um die Hälfte ihres Werts: Eine punktierte Halbe dauert drei Schläge. Ein <strong>Haltebogen</strong> verbindet zwei Noten gleicher Tonhöhe: Du spielst die erste und hältst sie bis zum Ende der zweiten.</p>
+[[fig:grand_staff_tie]]
+<p>Hier hält die rechte Hand ihr E über den Taktstrich, während die linke ihr C neu anschlägt. Die Notenwerte erklärt die Seite <a href="/de/rhythmus/">Rhythmus</a> im Detail.</p>"""),
+        ("Ein Stück mit beiden Händen lernen", """
+<ol>
+<li>Lies zuerst die rechte Hand allein, dann die linke allein.</li>
+<li>Spiel danach beide Hände zusammen, langsam.</li>
+<li>Halte dich an den Fingersatz über den Noten: So gehen dir später die Finger nicht aus.</li>
+</ol>
+<p class="note">Fünf Minuten am Tag am selben Stück bringen mehr als eine Stunde einmal pro Woche.</p>"""),
+        ("So trainiert dich Zebra", """
+<p>Im Spiel <strong>Mit beiden Händen</strong> spielst du zehn Stücke im Klaviersystem, vom einfachsten zum reichsten:</p>
+<ul>
+<li>drei Übungen zum Start: Die rechte Hand, Die linke Hand, dann Frage und Antwort;</li>
+<li>drei bekannte Melodien: Au clair de la lune, Bruder Jakob und Ode an die Freude;</li>
+<li>vier Weihnachtslieder: Jingle Bells, O Tannenbaum, Stille Nacht und We Wish You a Merry Christmas.</li>
+</ul>
+<p>Die Noten warten auf dich: Eine orange Linie zeigt, was du spielst. Spiel alle ihre Töne, zusammen oder nacheinander, dann geht es weiter. Es gibt keine Uhr. Jeder Ton zählt in seiner echten Lage: Ein C eine Oktave zu hoch ist ein falscher Ton. Je weniger falsche Töne, desto mehr Sterne.</p>
+<p>Du spielst auf der Bildschirmtastatur oder auf deinem <a href="/de/midi-keyboard/">Klavier per MIDI</a>. Der Fingersatz steht in den Noten, und ein Kapitel mit Lektionen, „Noten lesen“, erklärt dir alles vor dem Spielen.</p>"""),
+    ],
+    "faq": [
+        ("Brauche ich ein echtes Klavier?", "<p>Nein. Die Bildschirmtastatur reicht für alle zehn Stücke. Mit einem Digitalpiano oder MIDI-Keyboard spielst du auf echten Tasten, und 61 Tasten genügen.</p>"),
+        ("Wann öffnet sich Mit beiden Händen?", "<p>Bei Level 17 von Kleine Melodien, sobald du Level 34 von Noten lesen erreicht hast.</p>"),
+        ("Kostet Mit beiden Händen etwas?", "<p>Nein, es ist kostenlos wie der Rest von Zebra.</p>"),
+    ],
+}
 
 P["support"] = {
     "slug": 'support', "nav": 'Support', "card": "", "h1": 'Support',

@@ -44,31 +44,31 @@ FLATS = {
 
 # Légendes des dessins, par langue.
 T = {
-    "en": {"pause": "Pause", "listen": "Listen", "rests": ["Whole rest","Half rest","Quarter rest","Eighth rest","Sixteenth rest"], "lines": "Lines", "spaces": "Spaces", "middle_c": "middle C", "treble": "Treble clef",
+    "en": {"minor_forms": ["Natural minor", "Harmonic minor", "Melodic minor (going up)"], "inversions": ["Root position", "First inversion", "Second inversion"], "grand_cap": "Right hand in treble clef, left hand in bass clef", "pause": "Pause", "listen": "Listen", "rests": ["Whole rest","Half rest","Quarter rest","Eighth rest","Sixteenth rest"], "lines": "Lines", "spaces": "Spaces", "middle_c": "middle C", "treble": "Treble clef",
            "bass": "Bass clef", "whole": "W", "half": "H", "steps_legend": "W = whole step, H = half step",
            "major": "Major", "minor": "Minor", "same_place": "Same place, two names",
            "intervals": ["2nd", "3rd", "4th", "5th", "octave"],
            "figures": [("Whole note (semibreve)", "4"), ("Half note (minim)", "2"), ("Quarter note (crotchet)", "1"), ("Eighth note (quaver)", "½"), ("Sixteenth note (semiquaver)", "¼")],
            "beats": "beats", "beat": "beat", "rest": "rest"},
-    "fr": {"pause": "Pause", "listen": "Écouter", "rests": ["pause","demi-pause","soupir","demi-soupir","quart de soupir"], "lines": "Sur les lignes", "spaces": "Dans les interlignes", "middle_c": "do du milieu", "treble": "Clé de sol",
+    "fr": {"minor_forms": ["Mineure naturelle", "Mineure harmonique", "Mineure mélodique (en montant)"], "inversions": ["État fondamental", "1er renversement", "2e renversement"], "grand_cap": "Main droite en clé de sol, main gauche en clé de fa", "pause": "Pause", "listen": "Écouter", "rests": ["pause","demi-pause","soupir","demi-soupir","quart de soupir"], "lines": "Sur les lignes", "spaces": "Dans les interlignes", "middle_c": "do du milieu", "treble": "Clé de sol",
            "bass": "Clé de fa", "whole": "T", "half": "½", "steps_legend": "T = ton, ½ = demi-ton",
            "major": "Majeur", "minor": "Mineur", "same_place": "Même place, deux noms",
            "intervals": ["seconde", "tierce", "quarte", "quinte", "octave"],
            "figures": [("Ronde", "4"), ("Blanche", "2"), ("Noire", "1"), ("Croche", "½"), ("Double croche", "¼")],
            "beats": "temps", "beat": "temps", "rest": "silence"},
-    "de": {"pause": "Pause", "listen": "Anhören", "rests": ["Ganze Pause","Halbe Pause","Viertelpause","Achtelpause","Sechzehntelpause"], "lines": "Auf den Linien", "spaces": "In den Zwischenräumen", "middle_c": "mittleres C", "treble": "Violinschlüssel",
+    "de": {"minor_forms": ["Natürliches Moll", "Harmonisches Moll", "Melodisches Moll (aufwärts)"], "inversions": ["Grundstellung", "Sextakkord", "Quartsextakkord"], "grand_cap": "Rechte Hand im Violinschlüssel, linke Hand im Bassschlüssel", "pause": "Pause", "listen": "Anhören", "rests": ["Ganze Pause","Halbe Pause","Viertelpause","Achtelpause","Sechzehntelpause"], "lines": "Auf den Linien", "spaces": "In den Zwischenräumen", "middle_c": "mittleres C", "treble": "Violinschlüssel",
            "bass": "Bassschlüssel", "whole": "G", "half": "H", "steps_legend": "G = Ganzton, H = Halbton",
            "major": "Dur", "minor": "Moll", "same_place": "Gleiche Stelle, zwei Namen",
            "intervals": ["Sekunde", "Terz", "Quarte", "Quinte", "Oktave"],
            "figures": [("Ganze", "4"), ("Halbe", "2"), ("Viertel", "1"), ("Achtel", "½"), ("Sechzehntel", "¼")],
            "beats": "Schläge", "beat": "Schlag", "rest": "Pause"},
-    "es": {"pause": "Pausa", "listen": "Escuchar", "rests": ["silencio de redonda","silencio de blanca","silencio de negra","silencio de corchea","silencio de semicorchea"], "lines": "En las líneas", "spaces": "En los espacios", "middle_c": "do central", "treble": "Clave de sol",
+    "es": {"minor_forms": ["Menor natural", "Menor armónica", "Menor melódica (subiendo)"], "inversions": ["Estado fundamental", "Primera inversión", "Segunda inversión"], "grand_cap": "Mano derecha en clave de sol, mano izquierda en clave de fa", "pause": "Pausa", "listen": "Escuchar", "rests": ["silencio de redonda","silencio de blanca","silencio de negra","silencio de corchea","silencio de semicorchea"], "lines": "En las líneas", "spaces": "En los espacios", "middle_c": "do central", "treble": "Clave de sol",
            "bass": "Clave de fa", "whole": "T", "half": "S", "steps_legend": "T = tono, S = semitono",
            "major": "Mayor", "minor": "Menor", "same_place": "Mismo lugar, dos nombres",
            "intervals": ["segunda", "tercera", "cuarta", "quinta", "octava"],
            "figures": [("Redonda", "4"), ("Blanca", "2"), ("Negra", "1"), ("Corchea", "½"), ("Semicorchea", "¼")],
            "beats": "tiempos", "beat": "tiempo", "rest": "silencio"},
-    "it": {"pause": "Pausa", "listen": "Ascolta", "rests": ["pausa di semibreve","pausa di minima","pausa di semiminima","pausa di croma","pausa di semicroma"], "lines": "Sui righi", "spaces": "Negli spazi", "middle_c": "do centrale", "treble": "Chiave di violino",
+    "it": {"minor_forms": ["Minore naturale", "Minore armonica", "Minore melodica (salendo)"], "inversions": ["Stato fondamentale", "Primo rivolto", "Secondo rivolto"], "grand_cap": "Mano destra in chiave di violino, mano sinistra in chiave di basso", "pause": "Pausa", "listen": "Ascolta", "rests": ["pausa di semibreve","pausa di minima","pausa di semiminima","pausa di croma","pausa di semicroma"], "lines": "Sui righi", "spaces": "Negli spazi", "middle_c": "do centrale", "treble": "Chiave di violino",
            "bass": "Chiave di basso", "whole": "T", "half": "S", "steps_legend": "T = tono, S = semitono",
            "major": "Maggiore", "minor": "Minore", "same_place": "Stesso posto, due nomi",
            "intervals": ["seconda", "terza", "quarta", "quinta", "ottava"],
@@ -446,10 +446,262 @@ def _figure(name, lang):
     raise KeyError(name)
 
 
+# --- Les airs écrits : durées, points, silences, prolongations (1.25) --------
+# Une mesure s'écrit comme dans l'app (`.tune`, `.score` des leçons) :
+# "C4:3 D4 | E4:1.5 D4:0.5 C4:2 |]" — la durée en temps après « : » (1 par
+# défaut), « r » pour un silence, « ~ » pour une prolongation vers la note
+# suivante, « | » pour une barre, « |] » pour la double barre de fin.
+LETTERS = "CDEFGAB"
+NOTE_GLYPH = {4.0: "noteWhole", 3.0: "noteHalfUp", 2.0: "noteHalfUp", 1.5: "noteQuarterUp",
+              1.0: "noteQuarterUp", 0.5: "note8thUp"}
+REST_GLYPH = {4.0: "restWhole", 2.0: "restHalf", 1.0: "restQuarter", 0.5: "rest8th"}
+
+
+def parse_voice(text):
+    """Une voix → [(début en temps, durée, pas diatonique ou None, altération, lié)], fin."""
+    events, t = [], 0.0
+    for tok in text.split():
+        if tok in ("|", "|]"):
+            continue
+        tie = tok.endswith("~")
+        tok = tok.rstrip("~")
+        pitch, _, dur = tok.partition(":")
+        dur = float(dur) if dur else 1.0
+        if pitch == "r":
+            events.append((t, dur, None, 0, False))
+        else:
+            alter = {"#": 1, "b": -1}.get(pitch[1], 0) if len(pitch) == 3 else 0
+            step = step_of(LETTERS.index(pitch[0]), int(pitch[-1]))
+            events.append((t, dur, step, alter, tie))
+        t += dur
+    return events, t
+
+
+def layout(voices, beats_per_bar, x0):
+    """x de chaque début de note et de chaque barre, communs aux voix (grande
+    portée : ce qui se joue ensemble est aligné). L'écart suit la durée."""
+    total = max(end for _, end in voices)
+    points = sorted({e[0] for evs, _ in voices for e in evs} |
+                    {float(b) for b in range(0, int(total) + 1, beats_per_bar)})
+    xs, x = {}, x0
+    for i, p in enumerate(points):
+        xs[p] = x
+        if i + 1 < len(points):
+            x += 24 + 30 * (points[i + 1] - p)
+    return xs, total
+
+
+def draw_voice(st, events, xs, beats_per_bar, total, ev_out):
+    """Dessine une voix sur sa portée ; ajoute ses notes au programme d'écoute."""
+    ties = []
+    held = {}  # pas lié → début de la première note (la seconde ne se rejoue pas)
+    for i, (t, dur, step, alter, tie) in enumerate(events):
+        x = xs[t]
+        if step is None:
+            g = REST_GLYPH[dur]
+            mid = st.y(st.bottom_step + 4)
+            if g == "restWhole":
+                y = st.y(st.bottom_step + 6)
+            elif g == "restHalf":
+                y = mid
+            else:
+                b = G[g]["bbox"]
+                y = mid + (b[1] + b[3]) / 2.0 * GAP / 250.0
+            st.parts.append(glyph(g, x, y))
+            continue
+        m = midi(step) + alter
+        y = st.y(step)
+        start = held.pop((step, alter), None)
+        if start is None:
+            # La note sonne jusqu'au bout de ses prolongations.
+            length, j = dur, i
+            while events[j][4] and j + 1 < len(events):
+                j += 1
+                length += events[j][1]
+            ev_out.append([t, [m], length * 0.95])
+            start = t
+        if tie:
+            held[(step, alter)] = start
+            ties.append((x, xs[events[i + 1][0]], y))
+        st.parts.append(halo(x, y, m, times=[start]))
+        st.ledgers(x, step)
+        if alter:
+            st.parts.append(glyph("accidentalSharp" if alter > 0 else "accidentalFlat", x - 13, y))
+        st.parts.append(glyph(NOTE_GLYPH[dur], x, y))
+        if dur in (3.0, 1.5):
+            on_line = (step - st.bottom_step) % 2 == 0
+            st.parts.append(glyph("augmentationDot", x + 19, y - (GAP / 2.0 if on_line else 0)))
+    for x1, x2, y in ties:
+        # La liaison passe sous les têtes (hampes en haut), en croissant plein.
+        a, b, yy = x1 + 9, x2 + 5, y + 7
+        mx = (a + b) / 2.0
+        st.parts.append('<path d="M%.1f %.1f Q%.1f %.1f %.1f %.1f Q%.1f %.1f %.1f %.1fZ" fill="%s"/>' % (
+            a, yy, mx, yy + 12, b, yy, mx, yy + 8.5, a, yy, INK))
+    for b in range(beats_per_bar, int(total) + 1, beats_per_bar):
+        bx = xs[float(b)] - 14
+        if b == int(total):
+            st.parts.append('<line x1="%.1f" y1="%d" x2="%.1f" y2="%d" stroke="%s" stroke-width="1.2"/>' % (
+                bx - 5, st.top, bx - 5, st.bottom_y, LINE))
+            st.parts.append('<rect x="%.1f" y="%d" width="4" height="%d" fill="%s"/>' % (
+                bx - 1, st.top, 4 * GAP, LINE))
+        else:
+            st.parts.append('<line x1="%.1f" y1="%d" x2="%.1f" y2="%d" stroke="%s" stroke-width="1.4"/>' % (
+                bx, st.top, bx, st.bottom_y, LINE))
+
+
+def tune(text, beats_per_bar=4, title=""):
+    """Un air écrit sur une portée de sol, avec sa mesure. → (svg, programme)."""
+    events, total = parse_voice(text)
+    xs, total = layout([(events, total)], beats_per_bar, 96)
+    width = int(xs[total] - 14 + 10)
+    st = Staff("treble", width, timesig=(beats_per_bar, 4))
+    ev = []
+    draw_voice(st, events, xs, beats_per_bar, total, ev)
+    clk = [[float(b), b % beats_per_bar == 0] for b in range(int(total))]
+    return st.svg(height=112, title=title), {"ev": ev, "clk": clk, "bpm": 76}
+
+
+def grand_staff(rh, lh, title=""):
+    """La grande portée du piano : main droite en clé de sol, main gauche en
+    clé de fa, reliées par l'accolade. Ce qui se joue ensemble est aligné."""
+    r_ev, r_end = parse_voice(rh)
+    l_ev, l_end = parse_voice(lh)
+    xs, total = layout([(r_ev, r_end), (l_ev, l_end)], 4, 110)
+    width = int(xs[total] - 14 + 10)
+    top, between = 24, 64
+    up = Staff("treble", width, top=top, timesig=(4, 4))
+    low = Staff("bass", width, top=top + 4 * GAP + between, timesig=(4, 4))
+    ev = []
+    draw_voice(up, r_ev, xs, 4, total, ev)
+    draw_voice(low, l_ev, xs, 4, total, ev)
+    # Les deux portées décalées pour laisser la place à l'accolade.
+    shift = 16
+    h = low.bottom_y - up.top
+    s = GAP / 250.0
+    brace = '<path d="%s" transform="translate(9 %.1f) scale(%.4f %.4f)" fill="%s"/>' % (
+        G["brace"]["d"], low.bottom_y, s * 2.4, -h / 1000.0, INK)
+    left = '<line x1="%d" y1="%d" x2="%d" y2="%d" stroke="%s" stroke-width="1.4"/>' % (
+        shift + 4, up.top, shift + 4, low.bottom_y, LINE)
+    # Les barres traversent l'espace entre les portées, comme sur une partition de piano.
+    bars = "".join('<line x1="%.1f" y1="%d" x2="%.1f" y2="%d" stroke="%s" stroke-width="1.4"/>' % (
+        xs[float(b)] - 14 + shift, up.bottom_y, xs[float(b)] - 14 + shift, low.top, LINE)
+        for b in range(4, int(total), 4))
+    # La double barre de fin traverse aussi.
+    fx = xs[total] - 14 + shift
+    bars += ('<line x1="%.1f" y1="%d" x2="%.1f" y2="%d" stroke="%s" stroke-width="1.2"/>'
+             '<rect x="%.1f" y="%d" width="4" height="%d" fill="%s"/>') % (
+        fx - 5, up.bottom_y, fx - 5, low.top, LINE, fx - 1, up.bottom_y, low.top - up.bottom_y, LINE)
+    W, H = width + shift, low.bottom_y + 30
+    svg = ('<svg class="staff" viewBox="0 0 %d %d" width="%d" height="%d" role="img" aria-label="%s" '
+           'font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">'
+           '%s%s<g transform="translate(%d 0)">%s%s</g>%s</svg>') % (
+        W, H, W, H, esc(title), brace, left, shift, "".join(up.parts), "".join(low.parts), bars)
+    return svg, {"ev": ev, "bpm": 72}
+
+
+# Les airs des leçons de l'app (chapitres 15 et 16), recopiés tels quels.
+TUNES = {
+    "dotted": "C4:3 D4 | E4:1.5 D4:0.5 C4:2 |]",
+    "tie": "G4:2 E4:2~ | E4:2 C4:2 |]",
+    "rests_bar": "E4 r G4 r | C4:2 r:2 |]",
+}
+GRAND = {
+    "grand_staff": ("E4 D4 C4:2 |]", "C3:4 |]"),
+    "grand_staff_tie": ("G4:2 E4:2~ | E4:2 C4:2 |]", "C3:4 | C3:4 |]"),
+}
+
+
+def put(st, x, step, alter=0, color=INK, glyph_name="noteheadBlack", times=None):
+    """Une tête de note, avec son altération écrite et son halo d'écoute."""
+    st.parts.append(halo(x, st.y(step), midi(step) + alter, times=times))
+    st.ledgers(x, step)
+    if alter:
+        st.parts.append(glyph("accidentalSharp" if alter > 0 else "accidentalFlat", x - 13, st.y(step), fill=color))
+    st.parts.append(glyph(glyph_name, x, st.y(step), fill=color))
+
+
+def minor_scales(lang):
+    """La mineure de la, naturelle, harmonique (sol♯), mélodique en montant (fa♯, sol♯)."""
+    t = T[lang]
+    out = []
+    raised = {"natural": {}, "harmonic": {11: 1}, "melodic": {10: 1, 11: 1}}
+    for i, form in enumerate(("natural", "harmonic", "melodic")):
+        st = Staff("treble", 62 + 8 * 38 + 4)
+        st.heading(t["minor_forms"][i])
+        for k, s in enumerate(range(5, 13)):
+            x = 64 + k * 38
+            alt = raised[form].get(s, 0)
+            color = ACCENT if alt else INK
+            put(st, x, s, alt, color)
+            name = NAMES[lang][s % 7] if not alt else SHARPS[lang]["FCGDAEB".index(LETTERS[s % 7])]
+            st.label(x + 5, name, color=color, bold=bool(alt), size=12)
+        out.append(seg_svg(st.svg(title=t["minor_forms"][i]), i))
+    return fig('<div class="row">%s</div>' % "".join(out))
+
+
+def degrees(lang):
+    """La gamme de do majeur et le rang de chaque note ; tonique, dominante et sensible en couleur."""
+    st = Staff("treble", 64 + 8 * 40)
+    marks = ["I", "II", "III", "IV", "V", "VI", "VII", "I"]
+    for k in range(8):
+        x = 66 + k * 40
+        color = ACCENT if k in (0, 4, 6, 7) else INK
+        put(st, x, k, color=color)
+        st.label(x + 5, NAMES[lang][k % 7], color=color, size=12)
+        st.label(x + 5, marks[k], color=color, bold=True, y=st.bottom_y + 58, size=14)
+    return fig(st.svg(height=150, title=" ".join(marks)))
+
+
+def inversions(lang):
+    """Do majeur dans ses trois positions ; la note du bas en couleur."""
+    t = T[lang]
+    out = []
+    for i, steps in enumerate(([0, 2, 4], [2, 4, 7], [4, 7, 9])):
+        st = Staff("treble", 150)
+        for k, s in enumerate(steps):
+            put(st, 72, s, color=ACCENT if k == 0 else INK)
+        st.label(77, t["inversions"][i], bold=True)
+        st.label(77, " ".join(NAMES[lang][s % 7] for s in steps), y=st.bottom_y + 58, size=12)
+        out.append(seg_svg(st.svg(height=160, title=t["inversions"][i]), i))
+    return fig('<div class="row">%s</div>' % "".join(out))
+
+
+def program_new(name):
+    if name == "minor_scales":
+        ev, seg, t = [], [], 0.0
+        for raised in ({}, {11: 1}, {10: 1, 11: 1}):
+            ev += [[t + k * 0.75, [midi(s) + raised.get(s, 0)], 0.75] for k, s in enumerate(range(5, 13))]
+            seg.append([t, t + 6])
+            t += 7
+        return {"ev": ev, "seg": seg, "bpm": 96}
+    if name == "degrees":
+        return {"ev": seq(range(0, 8), dur=0.75), "bpm": 88}
+    if name == "inversions":
+        ev, seg, t = [], [], 0.0
+        for steps in ([0, 2, 4], [2, 4, 7], [4, 7, 9]):
+            ev += seq(steps, dur=0.5, start=t) + [[t + 1.75, [midi(s) for s in steps], 2]]
+            seg.append([t, t + 3.75])
+            t += 4.5
+        return {"ev": ev, "seg": seg}
+    return None
+
+
 def figure(name, lang):
     """Le dessin, avec son bouton d'écoute quand il y en a un."""
-    out = _figure(name, lang)
-    prog = program(name)
+    if name in TUNES or name in GRAND:
+        svg, prog = tune(TUNES[name]) if name in TUNES else grand_staff(*GRAND[name])
+        cap = T[lang]["grand_cap"] if name in GRAND else ""
+        out = fig(svg, cap)
+        return out[:-len("</figure>")] + play_button(lang, prog["ev"], prog.get("bpm", 80), prog.get("clk")) + "</figure>"
+    if name == "minor_scales":
+        out = minor_scales(lang)
+    elif name == "degrees":
+        out = degrees(lang)
+    elif name == "inversions":
+        out = inversions(lang)
+    else:
+        out = _figure(name, lang)
+    prog = program_new(name) or program(name)
     if prog and out.endswith("</figure>"):
         out = out[:-len("</figure>")] + play_button(lang, prog["ev"], prog.get("bpm", 80), prog.get("clk"), prog.get("seg")) + "</figure>"
     return out

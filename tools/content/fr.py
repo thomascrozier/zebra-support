@@ -2,12 +2,12 @@
 C = {}
 
 C["app_description"] = ("Zebra est une application gratuite pour iPhone et iPad qui apprend le solfège : "
-    "lire les notes en clé de sol et en clé de fa, le rythme, l'oreille musicale, les intervalles, "
-    "les gammes, les accords et les armures, en 10 jeux et 67 leçons. Sans pub, sans abonnement, sans compte.")
+    "lire les notes en clé de sol et en clé de fa, une partition de piano à deux mains, le rythme, "
+    "l'oreille musicale, les intervalles, les gammes, les accords et les armures, en 10 jeux et 69 leçons. Sans pub, sans abonnement, sans compte.")
 
 C["ui"] = {
     "lang_name": "Français",
-    "nav": {'home': 'Accueil', 'read': 'Lire les notes', 'bass': 'Clé de fa', 'rhythm': 'Rythme', 'ear': 'Écoute', 'theory': 'Gammes et accords', 'kids': 'Enfants', 'midi': 'Piano (MIDI)', 'teachers': 'Profs', 'faq': 'FAQ'},
+    "nav": {'home': 'Accueil', 'read': 'Lire les notes', 'bass': 'Clé de fa', 'piano': 'Partition de piano', 'rhythm': 'Rythme', 'ear': 'Écoute', 'theory': 'Gammes et accords', 'kids': 'Enfants', 'midi': 'Piano (MIDI)', 'teachers': 'Profs', 'faq': 'FAQ'},
     "menu": "Menu",
     "cta": "Télécharger",
     "badge_small": "Télécharger dans l'",
@@ -24,14 +24,16 @@ C["ui"] = {
         ("Compte :", "aucun, rien à créer"),
         ("Appareils :", "iPhone et iPad, iOS 17.6 ou plus"),
         ("Langues :", "français, anglais, allemand, espagnol, italien"),
-        ("Contenu :", "10 jeux, 67 leçons, 717 niveaux, 20 airs"),
+        ("Contenu :", "10 jeux, 69 leçons, 727 niveaux, 20 airs connus"),
+        ("Chaque jour :", "ta séance de cinq minutes environ"),
+        ("Notes difficiles :", "Zebra te fait rejouer celles que tu rates, gratuit"),
         ("Piano :", "piano numérique ou clavier MIDI, en USB ou Bluetooth (facultatif)"),
         ("Noms des notes :", "do ré mi ou C D E, au choix"),
         ("Hors ligne :", "oui, tout fonctionne sans réseau"),
         ("Progression :", "synchronisée par iCloud"),
         ("Données personnelles :", "aucune ; statistiques anonymes, désactivables"),
     ],
-    "stats": [("10", "jeux"), ("67", "leçons"), ("717", "niveaux"), ("0 €", "gratuit")],
+    "stats": [("10", "jeux"), ("69", "leçons"), ("727", "niveaux"), ("0 €", "gratuit")],
     "final_title": "Une partie dure une minute",
     "final_text": "Télécharge Zebra et lance ta première partie.",
     "help": "Aide",
@@ -47,30 +49,43 @@ P["home"] = {
     "nav": "Accueil",
     "card": "",
     "title": "Zebra : apprendre le solfège et à lire les notes, appli gratuite pour iPhone et iPad",
-    "description": "Zebra est une appli gratuite, sans pub ni abonnement, pour apprendre à lire les notes en clé de sol et en clé de fa, le rythme, l'oreille et la théorie musicale. 10 jeux, 67 leçons, iPhone et iPad.",
+    "description": "Zebra est une appli gratuite, sans pub ni abonnement, pour apprendre à lire les notes en clé de sol et en clé de fa, le rythme, l'oreille et la théorie musicale. 10 jeux, 69 leçons, 727 niveaux, iPhone et iPad.",
     "h1": "Apprendre le solfège et à lire les notes en jouant",
-    "lead": "Zebra est une application <strong>gratuite</strong> pour iPhone et iPad qui t'apprend à lire les notes, le rythme et la théorie musicale, cinq minutes par jour. Elle propose 10 jeux, 67 leçons et 717 niveaux, en clé de sol et en clé de fa, sur l'écran ou sur ton vrai piano. Pas de pub, pas d'abonnement, pas de compte.",
+    "lead": "Zebra est une application <strong>gratuite</strong> pour iPhone et iPad qui t'apprend à lire les notes, le rythme et la théorie musicale, cinq minutes par jour. Elle propose 10 jeux, 69 leçons et 727 niveaux, en clé de sol et en clé de fa, sur l'écran ou sur ton vrai piano. Pas de pub, pas d'abonnement, pas de compte.",
     "shot": "03_jeux",
     "shot_alt": "Les jeux de Zebra sur iPhone",
     "sections": [
+        ("Ce qui change avec Zebra 1.25", """
+<p>La 1.25 arrive pour Noël, et elle se joue encore mieux au piano.</p>
+<ul>
+<li><strong>À deux mains</strong> : joue dix morceaux sur la grande portée, de Frère Jacques à Douce nuit. Vois comment <a href="/fr/partition-piano/">lire une partition de piano</a>.</li>
+<li><strong>Ta séance du jour</strong> : lance-la depuis l'accueil. Cinq minutes environ, en trois étapes, et Zebra te dit ce qui t'attend demain. Le widget « Ta séance » et Siri la lancent aussi.</li>
+<li><strong>Tes notes difficiles</strong> : Zebra retient les notes que tu rates le plus et te les fait rejouer. C'est gratuit.</li>
+<li><strong>En lecture à vue</strong>, tu lis maintenant les silences, les notes pointées et les <a href="/fr/rythme/">prolongations</a>.</li>
+<li><strong>Trois chapitres de théorie</strong> arrivent : les gammes mineures harmonique et mélodique, les degrés et les renversements d'accords. <a href="/fr/gammes-accords-armures/">Lis-les ici</a>.</li>
+<li><strong>Le rythme</strong> passe à 40 niveaux, et les croches arrivent plus tôt. Le métronome continue de battre quand tu quittes l'app.</li>
+<li><strong>Tu débutes ?</strong> Zebra te montre un exemple, puis t'ouvre la première leçon. Tu joues déjà ? Dis-le au premier lancement : tu commences plus loin, et les niveaux sautés restent ouverts.</li>
+<li><strong>L'interface est revue</strong> : moins de touchers pour répondre, un verdict qui se lit aussi sans la couleur, et une partie qui reste ouverte quand tu tournes ton appareil.</li>
+</ul>"""),
         ("Les 10 jeux de Zebra", """
 <p>Les jeux vont du plus simple au plus exigeant. Chacun monte en niveau doucement, et la façon de jouer change quand tu progresses.</p>
 <ol>
 <li><strong>Le clavier</strong> : trouver les notes sur les touches du piano.</li>
-<li><strong>Petites mélodies</strong> : jouer 20 airs connus au fil des chapitres.</li>
+<li><strong>Petites mélodies</strong> : jouer des airs connus au fil des chapitres, puis <a href="/fr/partition-piano/">À deux mains</a>, dix morceaux sur la grande portée.</li>
 <li><strong>Lire les notes</strong> : en <a href="/fr/lire-les-notes/">clé de sol</a>, en <a href="/fr/cle-de-fa/">clé de fa</a>, puis les deux, avec dièses, bémols et armures.</li>
-<li><strong>Le rythme</strong> : lire la mesure sur des cartes et la taper avec le métronome, à une main puis à deux.</li>
+<li><strong>Le rythme</strong> : lire la mesure sur des cartes et la taper avec le métronome, à une main puis à deux, en 40 niveaux.</li>
 <li><strong>Le rythme à l'oreille</strong> : écouter une mesure et la rejouer (dictée rythmique).</li>
 <li><strong>Les intervalles</strong> : les construire, les lire et les reconnaître à l'écoute.</li>
-<li><strong>Gammes et armures</strong> : les gammes majeures et mineures, dans toutes les tonalités.</li>
-<li><strong>Les accords</strong> : les construire sur le clavier et les reconnaître sur la portée.</li>
+<li><strong>Gammes et armures</strong> : les gammes majeures et mineures (naturelle, harmonique, mélodique) dans toutes les tonalités, et les degrés.</li>
+<li><strong>Les accords</strong> : les construire sur le clavier et les reconnaître sur la portée, renversements compris.</li>
 <li><strong>L'oreille</strong> : reconnaître une note ou un accord rien qu'en l'écoutant.</li>
-<li><strong>Lecture à vue</strong> : les notes défilent et tu les joues en mesure.</li>
+<li><strong>Lecture à vue</strong> : les notes défilent et tu les joues en mesure, silences, points et prolongations compris.</li>
 </ol>"""),
         ("Comment ça marche", """
 <p>Une partie dure à peu près une minute, et tu sais tout de suite si c'est juste : la note passe au vert, ou au rouge. Gagne cinq parties et ton objectif du jour est atteint.</p>
 <ul>
-<li><strong>67 leçons courtes</strong> expliquent chaque notion, et chacune se termine par un jeu.</li>
+<li><strong>69 leçons courtes</strong> expliquent chaque notion, et chacune se termine par un jeu.</li>
+<li><strong>Dès ton deuxième jour</strong>, ta séance du jour enchaîne trois étapes choisies pour toi. Elle commence par tes notes difficiles quand il y en a.</li>
 <li><strong>Un défi du jour</strong>, le même pour tous, s'ouvre dès ton premier lundi. Tu peux l'envoyer à un ami, qui voit ton score et tente de le battre.</li>
 <li><strong>Chaque lundi</strong>, Zebra fait le point sur ta semaine : ce que tu as joué, ce qui progresse.</li>
 <li><strong>Au fil des niveaux</strong>, Zebra te dit en clair ce que tu sais faire de nouveau.</li>
@@ -79,6 +94,7 @@ P["home"] = {
 <ul>
 <li>Les élèves de formation musicale et de conservatoire, qui révisent leur solfège entre deux cours.</li>
 <li>Ceux qui apprennent le piano, la guitare, le violon, un cuivre ou le chant, avec un prof ou en autodidacte, et veulent enfin lire ce qu'ils jouent.</li>
+<li>Ceux qui trouvent un piano sous le sapin et veulent apprendre à <a href="/fr/partition-piano/">lire une partition à deux mains</a>.</li>
 <li>Les parents qui cherchent un <a href="/fr/solfege-enfant/">jeu de solfège sans pub pour leurs enfants</a>.</li>
 <li>Les profs qui cherchent des exercices à donner entre deux cours.</li>
 </ul>"""),
@@ -86,6 +102,7 @@ P["home"] = {
     "faq": [
         ("Zebra est-elle vraiment gratuite ?", "<p>Oui. Il n'y a ni pub, ni abonnement, ni achat intégré, ni compte à créer. Tout se débloque en jouant.</p>"),
         ("Faut-il avoir un piano ?", "<p>Non. Zebra affiche un clavier à l'écran. Si tu as un piano numérique ou un clavier MIDI, tu peux le brancher pour répondre avec tes vraies touches.</p>"),
+        ("« Tes notes difficiles » est-il payant ?", "<p>Non, c'est gratuit. Zebra retient les notes que tu rates le plus dans les jeux de lecture et de clavier, et te les fait rejouer dans ta séance du jour.</p>"),
         ("Zebra existe-t-elle sur Android ?", "<p>Pas pour l'instant : Zebra fonctionne sur iPhone et iPad (iOS 17.6 ou plus).</p>"),
     ],
 }
@@ -123,14 +140,17 @@ P["read"] = {
 <li>Puis la portée en clé de sol : tu nommes la note affichée, puis tu la retrouves sur le clavier, puis l'inverse.</li>
 <li>Ensuite la <a href="/fr/cle-de-fa/">clé de fa</a>, puis les deux clés ensemble, comme un pianiste.</li>
 <li>Plus loin arrivent les dièses, les bémols et les bécarres, puis les armures écrites à la clé, comme sur une vraie partition.</li>
-<li>En lecture à vue, les notes défilent et tu les joues en mesure, sur l'écran ou sur ton <a href="/fr/clavier-midi/">piano branché en MIDI</a>.</li>
+<li>En lecture à vue, les notes défilent et tu les joues en mesure, sur l'écran ou sur ton <a href="/fr/clavier-midi/">piano branché en MIDI</a>. Les silences, les points et les prolongations y arrivent peu à peu.</li>
+<li>Au piano, <a href="/fr/partition-piano/">À deux mains</a> te fait lire la grande portée : la main droite en clé de sol, la gauche en clé de fa.</li>
 </ol>
+<p>Zebra retient aussi les notes que tu rates. <strong>Tes notes difficiles</strong> les remet devant toi dans ta séance du jour, en une partie de douze questions. C'est gratuit.</p>
 <p>Chaque partie dure une minute environ. La note passe au vert ou au rouge tout de suite, et Zebra te dit en clair ce que tu sais lire à chaque nouveau palier.</p>""", ("06_partitions", "Lecture en clé de fa dans Zebra")),
     ],
     "faq": [
         ("Combien de temps faut-il pour apprendre à lire les notes ?", "<p>Les notes de la clé de sol se retiennent en quelques semaines avec cinq minutes par jour. Lire vite, sans réfléchir, demande plus longtemps : c'est la régularité qui compte.</p>"),
         ("Faut-il apprendre la clé de sol ou la clé de fa d'abord ?", "<p>La clé de sol, en général : c'est la plus courante. Les pianistes apprennent ensuite la clé de fa pour la main gauche. Zebra suit cet ordre.</p>"),
         ("Les notes s'affichent-elles en do ré mi ou en C D E ?", "<p>Au choix. Zebra propose les deux notations dans ses réglages.</p>"),
+        ("Comment retenir les notes que je confonds toujours ?", "<p>En les revoyant souvent, pas seulement celles que tu connais déjà. Zebra le fait pour toi : « Tes notes difficiles » rejoue les notes que tu as le plus ratées dans la semaine. C'est gratuit.</p>"),
     ],
 }
 
@@ -157,7 +177,8 @@ P["bass"] = {
 <p>L'astuce aide au début. Ensuite, le mieux est de lire la clé de fa avec ses propres repères : le <strong>fa</strong> de la clé, le <strong>do du milieu</strong> au-dessus de la portée, et le <strong>sol</strong> de la 1<sup>re</sup> ligne.</p>"""),
         ("Comment Zebra t'y entraîne", """
 <p>Dans le jeu <strong>Lire les notes</strong>, la clé de fa arrive après la clé de sol. Tu nommes la note, tu la retrouves sur le clavier, puis tu lis les deux clés mélangées, comme sur une partition de piano. Les altérations et les armures viennent ensuite.</p>
-<p>En <strong>lecture à vue</strong>, les notes défilent en clé de fa et tu les joues en mesure. Avec un <a href="/fr/clavier-midi/">piano branché en MIDI</a>, tu réponds sur tes vraies touches : c'est le meilleur entraînement pour la main gauche.</p>"""),
+<p>En <strong>lecture à vue</strong>, les notes défilent en clé de fa et tu les joues en mesure. Avec un <a href="/fr/clavier-midi/">piano branché en MIDI</a>, tu réponds sur tes vraies touches : c'est le meilleur entraînement pour la main gauche.</p>
+<p>Une note de clé de fa que tu rates souvent revient dans <strong>tes notes difficiles</strong>. Et pour lire les deux clés à la fois, comme un pianiste, passe à <a href="/fr/partition-piano/">À deux mains</a>.</p>"""),
     ],
     "faq": [
         ("Pourquoi la clé de fa est-elle plus difficile ?", "<p>Parce qu'on l'apprend souvent après la clé de sol, et que les mêmes positions portent d'autres noms. Ce n'est qu'une question d'habitude : avec quelques minutes par jour, la clé de fa se lit aussi vite que la clé de sol.</p>"),
@@ -168,9 +189,9 @@ P["bass"] = {
 P["rhythm"] = {
     "slug": "rythme",
     "nav": "Le rythme",
-    "card": "Les figures de notes, les silences et la mesure, en tapant.",
-    "title": "Apprendre le rythme en musique : figures, silences, mesure | Appli gratuite Zebra",
-    "description": "La valeur des figures de notes (ronde, blanche, noire, croche, double croche) et des silences, la lecture de la mesure, et une appli gratuite pour taper le rythme avec un métronome.",
+    "card": "Les figures, les silences, le point, la prolongation et la mesure, en tapant.",
+    "title": "Apprendre le rythme : figures, silences, points et prolongations | Appli gratuite Zebra",
+    "description": "La valeur des figures de notes (ronde, blanche, noire, croche, double croche) et des silences, le point, la prolongation, la lecture de la mesure, et une appli gratuite pour taper le rythme avec un métronome.",
     "h1": "Apprendre à lire et à jouer le rythme",
     "lead": "Lire un rythme, c'est connaître la durée de chaque figure : une ronde dure 4 temps, une blanche 2, une noire 1, une croche ½ et une double croche ¼. Zebra est une appli gratuite pour iPhone et iPad où tu lis la mesure sur des cartes et la tapes avec le métronome.",
     "shot": "07_rythme",
@@ -183,16 +204,28 @@ P["rhythm"] = {
 <p>Au début de la partition, deux chiffres donnent la mesure. Celui du haut dit combien il y a de temps par mesure ; celui du bas, quelle figure vaut un temps (4 pour la noire). En 4/4, il y a quatre noires par mesure ; en 3/4, trois, comme dans une valse.</p>
 [[fig:time_signatures]]
 <p class="note">Compte à voix haute (« 1, 2, 3, 4 ») en tapant : c'est la base de tous les cours de rythme.</p>"""),
+        ("Le point, la prolongation et les silences sur la portée", """
+<p>Sur une partition, la forme de la note dit sa durée. Un <strong>point</strong> allonge la note de la moitié de sa valeur : une blanche pointée vaut 3 temps, une noire pointée 1 temps et demi. La croche qui suit la noire pointée complète le temps.</p>
+[[fig:dotted]]
+<p>Une <strong>prolongation</strong> est un arc qui relie deux notes de même hauteur. Tu joues la première et tu la tiens jusqu'au bout de la seconde. Elle sert surtout à passer la barre de mesure.</p>
+[[fig:tie]]
+<p>Les <strong>silences</strong> s'écrivent sur la portée comme les notes : un soupir vaut une noire, une demi-pause une blanche.</p>
+[[fig:rests_bar]]
+<p class="remember"><strong>À retenir</strong>Une note liée ne se rejoue pas. Un silence ne se joue pas non plus, mais il se compte.</p>"""),
         ("Comment Zebra t'y entraîne", """
 <ul>
-<li><strong>Le rythme</strong> : tu lis la mesure sur des cartes, comme en cours de piano. Le métronome compte, et tu la tapes, à une main puis à deux. Rondes, blanches, noires, croches, doubles croches et soupirs, tout y passe.</li>
+<li><strong>Le rythme</strong> : tu lis la mesure sur des cartes, comme en cours de piano. Le métronome compte, et tu la tapes, à une main puis à deux. Rondes, blanches, noires, croches, doubles croches et soupirs, tout y passe, en 40 niveaux. D'un niveau à l'autre, une seule chose change : une carte nouvelle, le tempo, ou le métronome qui se tait.</li>
+<li><strong>La lecture à vue</strong> : les notes défilent sur la portée et tu les joues en mesure. Les silences, les notes pointées et les prolongations y arrivent peu à peu.</li>
+<li><strong>Les Petites mélodies</strong> : à partir du niveau 9, la portée dessine aussi les durées des airs que tu connais.</li>
 <li><strong>Le rythme à l'oreille</strong> : tu écoutes une mesure et tu la rejoues. C'est la dictée rythmique. Tu peux aussi la reconstituer figure par figure.</li>
 </ul>
-<p>Zebra contient aussi un métronome, toujours dans ta poche.</p>"""),
+<p>Zebra contient aussi un métronome, toujours dans ta poche. Il continue de battre quand tu quittes l'app.</p>"""),
     ],
     "faq": [
         ("Combien de temps dure une noire ?", "<p>Un temps, dans les mesures les plus courantes (2/4, 3/4, 4/4). Sa durée en secondes dépend du tempo : à 60 battements par minute, une noire dure une seconde.</p>"),
         ("Qu'est-ce qu'une dictée rythmique ?", "<p>On écoute un rythme et on l'écrit ou on le rejoue. Zebra la propose dans le jeu Le rythme à l'oreille.</p>"),
+        ("Combien de temps dure une blanche pointée ?", "<p>Trois temps : deux pour la blanche, plus un pour le point.</p>"),
+        ("Qu'est-ce qu'une prolongation ?", "<p>Un arc qui relie deux notes de même hauteur. Tu joues la première et tu la tiens pendant la durée des deux. Dans Zebra, rejouer la seconde compte comme une fausse note.</p>"),
     ],
 }
 
@@ -236,9 +269,9 @@ P["ear"] = {
 P["theory"] = {
     "slug": "gammes-accords-armures",
     "nav": "Gammes, accords et armures",
-    "card": "La gamme majeure, l'ordre des dièses et des bémols, les accords.",
+    "card": "Les gammes majeures et mineures, les armures, les degrés, les accords et leurs renversements.",
     "title": "Gammes, accords et armures : la théorie musicale simplement | Appli gratuite Zebra",
-    "description": "La construction de la gamme majeure, l'ordre des dièses et des bémols, l'astuce pour trouver la tonalité d'une armure, et les accords majeurs et mineurs. Avec une appli gratuite pour s'entraîner.",
+    "description": "La gamme majeure et les trois gammes mineures, l'ordre des dièses et des bémols, les degrés de la gamme, les accords et leurs renversements. Avec une appli gratuite pour s'entraîner.",
     "h1": "Gammes, accords et armures expliqués simplement",
     "lead": "Une gamme majeure suit toujours le même schéma : ton, ton, demi-ton, ton, ton, ton, demi-ton. L'armure, au début de la portée, dit quels dièses ou bémols la gamme utilise. Zebra est une appli gratuite pour iPhone et iPad où tu construis gammes et accords sur le clavier et tu les reconnais sur la portée, dans toutes les tonalités.",
     "shot": "05_lecons",
@@ -248,6 +281,26 @@ P["theory"] = {
 <p>Entre deux touches voisines du piano (blanches ou noires), il y a un <strong>demi-ton</strong> ; deux demi-tons font un <strong>ton</strong>. La gamme de do majeur se joue sur les touches blanches, de do à do : ton, ton, demi-ton, ton, ton, ton, demi-ton. Toutes les gammes majeures gardent ce schéma ; pour le respecter en partant d'une autre note, il faut des dièses ou des bémols.</p>
 [[fig:major_scale]]
 <p>Chaque gamme majeure a une <strong>relative mineure</strong>, qui commence un ton et demi plus bas et utilise la même armure : la mineur pour do majeur.</p>"""),
+        ("Les trois gammes mineures", """
+<p>La gamme <strong>mineure naturelle</strong> prend l'armure de sa relative majeure : la mineur se joue sur les touches blanches, de la à la. Deux autres formes changent une ou deux notes.</p>
+<ul>
+<li><strong>Mineure harmonique</strong> : hausse la 7ᵉ note d'un demi-ton. En la mineur, le sol devient sol♯. Entre la 6ᵉ et la 7ᵉ note, il y a maintenant un ton et demi : c'est ce saut qui donne sa couleur à la gamme.</li>
+<li><strong>Mineure mélodique</strong> : en montant, hausse la 6ᵉ et la 7ᵉ notes (fa♯ et sol♯ en la mineur). En descendant, rejoue la mineure naturelle.</li>
+</ul>
+[[fig:minor_scales]]
+<p class="remember"><strong>À retenir</strong>Une note haussée garde son nom : le sol devient sol♯, jamais la♭. En do mineur, le si♭ devient si.</p>"""),
+        ("Les degrés de la gamme", """
+<p>Dans une gamme, chaque note a un rang, écrit en chiffres romains, et un nom. La <strong>tonique</strong> donne son nom à la gamme. La <strong>dominante</strong> est la 5ᵉ note, la <strong>sous-dominante</strong> la 4ᵉ. La <strong>sensible</strong> est un demi-ton sous la tonique, et elle y mène.</p>
+[[fig:degrees]]
+<table><tr><th>Degré</th><th>Nom</th><th>En do majeur</th></tr>
+<tr><td>I</td><td>Tonique</td><td>do</td></tr>
+<tr><td>II</td><td>Sus-tonique</td><td>ré</td></tr>
+<tr><td>III</td><td>Médiante</td><td>mi</td></tr>
+<tr><td>IV</td><td>Sous-dominante</td><td>fa</td></tr>
+<tr><td>V</td><td>Dominante</td><td>sol</td></tr>
+<tr><td>VI</td><td>Sus-dominante</td><td>la</td></tr>
+<tr><td>VII</td><td>Sensible</td><td>si</td></tr></table>
+<p>En mineure naturelle, la 7ᵉ note est à un ton de la tonique : on l'appelle la sous-tonique. Hausse-la, comme dans la mineure harmonique, et elle redevient sensible.</p>"""),
         ("L'ordre des dièses et des bémols", """
 [[fig:sharps]]
 [[fig:flats]]
@@ -258,12 +311,26 @@ P["theory"] = {
 </ul>"""),
         ("Les accords", """
 <p>Un accord de trois notes empile deux tierces. <strong>Majeur</strong> : une tierce majeure puis une tierce mineure (do-mi-sol). <strong>Mineur</strong> : une tierce mineure puis une tierce majeure (la-do-mi).</p>[[fig:chords]]
+<p>Deux tierces mineures font un accord <strong>diminué</strong> (si-ré-fa) ; deux tierces majeures, un accord <strong>augmenté</strong> (do-mi-sol♯).</p>
 """),
+        ("Les renversements", """
+<p>Garde les trois notes d'un accord et change celle du bas : tu le renverses. La note du bas donne le nom de la position.</p>
+<ul>
+<li><strong>État fondamental</strong> : la fondamentale en bas (do-mi-sol).</li>
+<li><strong>1er renversement</strong> : la tierce en bas (mi-sol-do).</li>
+<li><strong>2e renversement</strong> : la quinte en bas (sol-do-mi).</li>
+</ul>
+[[fig:inversions]]
+<p>On l'écrit aussi do/mi et do/sol : l'accord, puis la note du bas. Pour reconnaître un accord renversé, range ses notes de tierce en tierce : la note du bas de la pile est la fondamentale.</p>"""),
         ("Comment Zebra t'y entraîne", """
-<p>Les jeux <strong>Les intervalles</strong>, <strong>Gammes et armures</strong> et <strong>Les accords</strong> te font construire chaque notion sur le clavier, puis la reconnaître sur la portée, dans toutes les tonalités. Les leçons expliquent chaque étape avant de jouer.</p>"""),
+<p>Les jeux <strong>Les intervalles</strong>, <strong>Gammes et armures</strong> et <strong>Les accords</strong> te font construire chaque notion sur le clavier, puis la reconnaître sur la portée, dans toutes les tonalités. Plus loin arrivent les mineures harmonique et mélodique, les questions sur les degrés (« Quelle est la dominante de sol majeur ? ») et les accords renversés.</p>
+<p>Trois chapitres de leçons les expliquent avant de jouer : Les mineures, Les degrés et Les renversements. Chacun s'ouvre au moment où son jeu en a besoin.</p>"""),
     ],
     "faq": [
         ("Combien y a-t-il de gammes majeures ?", "<p>Douze sons différents, donc douze gammes majeures. Sur le papier, on en écrit quinze, car certaines s'écrivent de deux façons (fa♯ majeur et sol♭ majeur, par exemple).</p>"),
+        ("Quelle différence entre la mineure harmonique et la mineure mélodique ?", "<p>La mineure harmonique hausse la 7ᵉ note, en montant comme en descendant. La mineure mélodique hausse la 6ᵉ et la 7ᵉ en montant, et redescend par la mineure naturelle.</p>"),
+        ("Quelle est la dominante d'une gamme ?", "<p>Sa 5ᵉ note : sol en do majeur, ré en sol majeur.</p>"),
+        ("Qu'est-ce qu'un accord renversé ?", "<p>Un accord dont la note du bas n'est pas la fondamentale. La tierce en bas : 1er renversement. La quinte en bas : 2e renversement.</p>"),
     ],
 }
 
@@ -283,13 +350,15 @@ P["kids"] = {
 <li><strong>Rien à acheter, rien à cliquer par erreur</strong> : pas de pub, pas d'achat intégré, pas d'abonnement.</li>
 <li><strong>Pas de compte, pas de pistage</strong> : Zebra ne sait pas qui tu es. La progression reste sur l'appareil et dans iCloud.</li>
 <li><strong>Des parties d'une minute</strong> : la note passe au vert ou au rouge tout de suite. Cinq parties gagnées, et l'objectif du jour est atteint.</li>
+<li><strong>Un vrai départ pour les débutants</strong> : au premier lancement, ton enfant choisit « Je débute ». Zebra lui montre un exemple, puis ouvre la première leçon.</li>
 <li><strong>Des leçons courtes</strong>, qui se terminent toujours par un jeu.</li>
+<li><strong>Des airs qu'il connaît</strong> : Au clair de la lune, Frère Jacques, Vive le vent, et pour Noël, Douce nuit à deux mains.</li>
 <li><strong>Hors ligne</strong> : tout fonctionne sans réseau, en voiture comme en vacances.</li>
 <li><strong>En do ré mi</strong>, comme au conservatoire, ou en C D E.</li>
 </ul>"""),
         ("Pour accompagner ton enfant", """
 <ul>
-<li>Vise cinq minutes par jour plutôt qu'une longue séance par semaine.</li>
+<li>Vise cinq minutes par jour plutôt qu'une longue séance par semaine. La séance du jour, sur l'accueil, fait ces cinq minutes : trois étapes choisies pour lui, en commençant par les notes qu'il rate le plus.</li>
 <li>Joue avec lui : le défi du jour est le même pour tout le monde, et il s'envoie pour comparer les scores.</li>
 <li>Regarde le bilan du lundi : il montre ce qui a été joué et ce qui progresse.</li>
 <li>S'il apprend le piano, branche un piano numérique en <a href="/fr/clavier-midi/">MIDI</a> : il répond sur ses vraies touches.</li>
@@ -298,6 +367,7 @@ P["kids"] = {
     "faq": [
         ("À partir de quel âge ?", "<p>Dès que l'enfant découvre les notes, en formation musicale ou au piano. Les premiers niveaux partent de zéro : nommer une touche blanche.</p>"),
         ("Mon enfant peut-il jouer sans moi ?", "<p>Oui : il n'y a ni pub, ni achat, ni lien vers l'extérieur dans les parties, et aucune information personnelle n'est demandée.</p>"),
+        ("Mon enfant reçoit un piano à Noël. Zebra peut-elle l'aider ?", "<p>Oui. Branche le piano en MIDI, ou joue sur l'écran. Les Petites mélodies lui font jouer des airs connus, puis À deux mains, dix morceaux sur la grande portée, dont Vive le vent et Douce nuit.</p>"),
     ],
 }
 
@@ -321,10 +391,14 @@ P["midi"] = {
 <p>À la première ouverture, Zebra te demande si tu as un piano. Si tu réponds oui, elle t'attend pour que tu joues tes toutes premières notes sur tes propres touches.</p>"""),
         ("Pourquoi c'est utile", """
 <p>Lire une note et la trouver sur le clavier, c'est exactement ce que demande une partition. Avec ton vrai piano, la lecture passe directement dans les doigts, et la main gauche s'entraîne en <a href="/fr/cle-de-fa/">clé de fa</a>. Les élèves de piano en tirent le plus.</p>"""),
+        ("Joue à deux mains", """
+<p>Dans <a href="/fr/partition-piano/">À deux mains</a>, tu joues dix morceaux sur la grande portée. La partition t'attend : joue toutes les notes du temps, ensemble ou l'une après l'autre, et elle avance. Chaque note compte à sa vraie hauteur. Un clavier de 61 touches suffit.</p>
+<p>Quand tu joues au piano, ta séance du jour choisit des jeux qui se jouent au piano.</p>"""),
     ],
     "faq": [
         ("Quels pianos sont compatibles ?", "<p>Tout piano numérique ou clavier qui envoie du MIDI en USB ou en Bluetooth, sans pilote particulier. Zebra est notamment essayée avec un Yamaha P-145 en USB.</p>"),
         ("Le MIDI est-il payant ?", "<p>Non, il est gratuit comme tout le reste de Zebra.</p>"),
+        ("Faut-il un piano de 88 touches ?", "<p>Non. Les morceaux d'À deux mains tiennent sur un clavier de 61 touches, et le clavier de l'écran les joue aussi.</p>"),
     ],
 }
 
@@ -335,7 +409,7 @@ P["faq"] = {
     "title": "Questions fréquentes sur Zebra, l'appli gratuite de solfège",
     "description": "Prix, publicité, appareils, âge, piano, langues, données : les réponses aux questions sur Zebra, l'appli gratuite pour apprendre le solfège et à lire les notes sur iPhone et iPad.",
     "h1": "Questions fréquentes",
-    "lead": "Zebra est une appli gratuite pour iPhone et iPad qui apprend le solfège : lire les notes, le rythme, l'oreille et la théorie, en 10 jeux et 67 leçons. Voici les réponses aux questions qu'on nous pose le plus.",
+    "lead": "Zebra est une appli gratuite pour iPhone et iPad qui apprend le solfège : lire les notes, le rythme, l'oreille et la théorie, en 10 jeux, 69 leçons et 727 niveaux. Voici les réponses aux questions qu'on nous pose le plus.",
     "shot": "",
     "sections": [],
     "faq_title": "Les réponses",
@@ -343,8 +417,11 @@ P["faq"] = {
         ("Zebra est-elle vraiment gratuite ?", "<p>Oui. Pas de pub, pas d'abonnement, pas d'achat intégré. Tout est dans l'app dès le premier jour et se débloque en jouant.</p>"),
         ("Faut-il créer un compte ?", "<p>Non. Ta progression reste sur ton appareil et se synchronise par iCloud si tu l'utilises.</p>"),
         ("Sur quels appareils fonctionne Zebra ?", "<p>Sur iPhone et iPad, avec iOS 17.6 ou plus. Il n'y a pas de version Android pour l'instant.</p>"),
-        ("Je pars de zéro : est-ce pour moi ?", "<p>Oui. 67 leçons courtes partent du clavier du piano et de la portée. Les premiers niveaux demandent seulement de nommer une touche blanche.</p>"),
-        ("Et si je lis déjà la musique ?", "<p>Les niveaux montent jusqu'aux deux clés mélangées, aux armures chargées de dièses et de bémols, à la lecture à vue en mesure et à l'oreille. Il y a 717 niveaux.</p>"),
+        ("Je pars de zéro : est-ce pour moi ?", "<p>Oui. 69 leçons courtes partent du clavier du piano et de la portée. Au premier lancement, choisis « Je débute » : Zebra te montre un exemple, puis ouvre la première leçon. Les premiers niveaux demandent seulement de nommer une touche blanche.</p>"),
+        ("Et si je lis déjà la musique ?", "<p>Les niveaux montent jusqu'aux deux clés mélangées, aux armures chargées de dièses et de bémols, à la lecture à vue en mesure et à l'oreille. Il y a 727 niveaux. Au premier lancement, choisis « Je joue déjà » ou « Je joue depuis des années » : tu commences plus loin, et les niveaux sautés restent ouverts, à gagner quand tu veux.</p>"),
+        ("Qu'est-ce que la séance du jour ?", "<p>Des parties choisies pour toi, en trois étapes et cinq minutes environ. Tu la lances depuis l'accueil, depuis le widget « Ta séance » ou en disant à Siri « Lance ma séance Zebra ». Elle apparaît dès ton deuxième jour. À la fin, Zebra te dit ce qui t'attend demain.</p>"),
+        ("« Tes notes difficiles » est-il payant ?", "<p>Non, c'est gratuit. Zebra retient les notes que tu rates le plus dans les jeux de lecture et de clavier. Ta séance du jour te les fait rejouer en une partie de douze questions. Neuf justes, et elle compte pour ton objectif du jour.</p>"),
+        ("Peut-on jouer à deux mains ?", "<p>Oui. Le jeu À deux mains propose dix morceaux sur la grande portée, de Frère Jacques à Douce nuit, sur l'écran ou sur ton piano branché en MIDI.</p>"),
         ("Faut-il un piano ?", "<p>Non, Zebra affiche un clavier à l'écran. Avec un piano numérique ou un clavier MIDI (USB ou Bluetooth), tu réponds sur tes vraies touches.</p>"),
         ("Quel âge faut-il avoir ?", "<p>Il n'y a pas d'âge : enfants comme adultes. Zebra ne contient ni pub ni achat, ce qui la rend sûre pour les plus jeunes.</p>"),
         ("Combien de temps par jour ?", "<p>Cinq minutes suffisent. Une partie dure environ une minute ; cinq parties gagnées remplissent l'objectif du jour.</p>"),
@@ -357,7 +434,51 @@ P["faq"] = {
     ],
 }
 
-P["teachers"] = {'slug': 'professeurs', 'nav': 'Profs', 'card': 'Faire travailler tes élèves entre deux cours, et leur envoyer un exercice précis.', 'title': 'Zebra pour les professeurs de musique et de formation musicale | Appli gratuite', 'description': 'Une appli gratuite, sans pub ni compte, pour faire travailler le solfège à tes élèves entre deux cours : lecture de notes, rythme, oreille, théorie. Et des liens qui ouvrent un exercice précis.', 'h1': 'Zebra pour les professeurs', 'lead': "Zebra est une appli <strong>gratuite</strong> pour iPhone et iPad qui fait travailler à tes élèves, entre deux cours, ce que tu leur apprends : lecture de notes, rythme, oreille et théorie. Pas de pub, pas d'achat, pas de compte, pas de pistage : tu peux la recommander à toute une classe.", 'shot': '', 'sections': [('Ce que tes élèves travaillent', "\n<table><tr><th>Domaine</th><th>Dans Zebra</th></tr>\n<tr><td>Lecture de notes</td><td>Clé de sol, clé de fa, les deux ensemble ; dièses, bémols, bécarres et armures ; lecture à vue en mesure</td></tr>\n<tr><td>Rythme</td><td>De la ronde à la double croche, les silences, les mesures 2/4, 3/4 et 4/4 ; la dictée rythmique</td></tr>\n<tr><td>Oreille</td><td>Notes, intervalles et accords à l'écoute</td></tr>\n<tr><td>Théorie</td><td>Intervalles, gammes majeures et mineures (naturelle, harmonique, mélodique), degrés de la gamme, armures, accords de trois sons et de septième, renversements</td></tr>\n<tr><td>Clavier</td><td>Situer les notes sur le clavier ; jouer sur un piano numérique branché en MIDI</td></tr></table>\n<p>Chaque jeu monte par petits niveaux, des touches blanches jusqu'aux armures chargées. 67 leçons courtes expliquent chaque notion avant de jouer.</p>"), ('Entre deux cours', "\n<ul>\n<li><strong>Cinq minutes par jour</strong> : une partie dure une minute, et cinq parties gagnées font l'objectif du jour.</li>\n<li><strong>Le défi du jour</strong> est le même pour tout le monde : toute la classe peut le jouer, et chacun peut envoyer son score par un lien.</li>\n<li><strong>Chaque lundi</strong>, Zebra montre à l'élève ce qu'il a joué dans la semaine et ce qui progresse : il peut te le montrer en cours.</li>\n<li><strong>Do ré mi ou C D E</strong>, au choix de l'élève, en cinq langues.</li>\n</ul>"), ('Envoie un exercice précis', "\n<p>Choisis un jeu et un niveau : tu obtiens un lien à envoyer à tes élèves. Sur un iPhone ou un iPad où Zebra est installée (version 1.24 ou plus), il ouvre ce jeu à ce niveau si l'élève l'a déjà atteint, sinon là où il en est : un lien ne fait jamais sauter la progression. Sans l'appli, il mène à l'App Store.</p>\n[[teacher_links]]")], 'faq': [('Puis-je suivre les progrès de mes élèves ?', "<p>Pas encore : Zebra n'a pas de compte, et la progression de l'élève ne quitte pas son appareil. Il peut te montrer son bilan du lundi ou t'envoyer son score du défi.</p>"), ('Est-ce adapté à la formation musicale ?', "<p>Oui pour les bases des premières années : lecture en clé de sol et en clé de fa, rythme, intervalles, gammes, armures, accords et oreille. Ce n'est pas un cours complet : c'est l'entraînement entre deux cours.</p>"), ('Mes élèves ont Android.', "<p>Zebra n'existe pour l'instant que sur iPhone et iPad.</p>"), ('Je veux vous faire un retour.', '<p>Avec plaisir : écris à <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>. Les retours de profs font avancer Zebra.</p>')]}
+P["teachers"] = {'slug': 'professeurs', 'nav': 'Profs', 'card': 'Faire travailler tes élèves entre deux cours, et leur envoyer un exercice précis.', 'title': 'Zebra pour les professeurs de musique et de formation musicale | Appli gratuite', 'description': 'Une appli gratuite, sans pub ni compte, pour faire travailler le solfège à tes élèves entre deux cours : lecture de notes, rythme, oreille, théorie. Et des liens qui ouvrent un exercice précis.', 'h1': 'Zebra pour les professeurs', 'lead': "Zebra est une appli <strong>gratuite</strong> pour iPhone et iPad qui fait travailler à tes élèves, entre deux cours, ce que tu leur apprends : lecture de notes, rythme, oreille et théorie. Pas de pub, pas d'achat, pas de compte, pas de pistage : tu peux la recommander à toute une classe.", 'shot': '', 'sections': [('Ce que tes élèves travaillent', "\n<table><tr><th>Domaine</th><th>Dans Zebra</th></tr>\n<tr><td>Lecture de notes</td><td>Clé de sol, clé de fa, les deux ensemble ; dièses, bémols, bécarres et armures ; lecture à vue en mesure, avec silences, points et prolongations ; la grande portée à deux mains (dix morceaux)</td></tr>\n<tr><td>Rythme</td><td>De la ronde à la double croche, les silences, le point, la prolongation, les mesures 2/4, 3/4 et 4/4 ; la dictée rythmique</td></tr>\n<tr><td>Oreille</td><td>Notes, intervalles et accords à l'écoute</td></tr>\n<tr><td>Théorie</td><td>Intervalles, gammes majeures et mineures (naturelle, harmonique, mélodique), degrés de la gamme, armures, accords de trois sons (majeurs, mineurs, diminués, augmentés) et leurs renversements</td></tr>\n<tr><td>Clavier</td><td>Situer les notes sur le clavier ; jouer sur un piano numérique branché en MIDI</td></tr></table>\n<p>Chaque jeu monte par petits niveaux, des touches blanches jusqu'aux armures chargées. 69 leçons courtes expliquent chaque notion avant de jouer.</p>"), ('Entre deux cours', "\n<ul>\n<li><strong>Cinq minutes par jour</strong> : une partie dure une minute, et cinq parties gagnées font l'objectif du jour.</li>\n<li><strong>La séance du jour</strong> enchaîne trois étapes choisies pour l'élève, en cinq minutes environ.</li>\n<li><strong>« Tes notes difficiles »</strong> : Zebra retient les notes que l'élève rate le plus et les lui fait rejouer. C'est gratuit.</li>\n<li><strong>Le défi du jour</strong> est le même pour tout le monde : toute la classe peut le jouer, et chacun peut envoyer son score par un lien.</li>\n<li><strong>Chaque lundi</strong>, Zebra montre à l'élève ce qu'il a joué dans la semaine et ce qui progresse : il peut te le montrer en cours.</li>\n<li><strong>Do ré mi ou C D E</strong>, au choix de l'élève, en cinq langues.</li>\n</ul>"), ('Envoie un exercice précis', "\n<p>Choisis un jeu et un niveau : tu obtiens un lien à envoyer à tes élèves. Sur un iPhone ou un iPad où Zebra est installée (version 1.24 ou plus), il ouvre ce jeu à ce niveau si l'élève l'a déjà atteint, sinon là où il en est : un lien ne fait jamais sauter la progression. Sans l'appli, il mène à l'App Store.</p>\n[[teacher_links]]")], 'faq': [('Puis-je suivre les progrès de mes élèves ?', "<p>Pas encore : Zebra n'a pas de compte, et la progression de l'élève ne quitte pas son appareil. Il peut te montrer son bilan du lundi ou t'envoyer son score du défi.</p>"), ('Est-ce adapté à la formation musicale ?', "<p>Oui pour les bases des premières années : lecture en clé de sol et en clé de fa, rythme, intervalles, gammes, armures, accords et oreille. Ce n'est pas un cours complet : c'est l'entraînement entre deux cours.</p>"), ('Mes élèves ont Android.', "<p>Zebra n'existe pour l'instant que sur iPhone et iPad.</p>"), ('Je veux vous faire un retour.', '<p>Avec plaisir : écris à <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>. Les retours de profs font avancer Zebra.</p>')]}
+
+P["piano"] = {
+    "slug": "partition-piano",
+    "nav": "Lire une partition de piano",
+    "card": "La grande portée, les deux mains ensemble, et dix morceaux à jouer.",
+    "title": "Lire une partition de piano à deux mains : la grande portée | Appli gratuite Zebra",
+    "description": "Comment lire une partition de piano : la main droite en clé de sol, la gauche en clé de fa, ce qui se joue ensemble, le point et la prolongation. Et dix morceaux à jouer à deux mains, gratuitement, sur iPhone et iPad.",
+    "h1": "Lire une partition de piano à deux mains",
+    "lead": "Une partition de piano a deux portées reliées par une accolade : c'est la <strong>grande portée</strong>. La main droite lit celle du haut, en clé de sol ; la main gauche celle du bas, en clé de fa. Ce qui est aligné se joue en même temps. Zebra est une appli gratuite pour iPhone et iPad où tu joues dix morceaux à deux mains, sur l'écran ou sur ton piano.",
+    "shot": "04_pupitre",
+    "shot_alt": "Zebra sur le pupitre d'un piano numérique",
+    "sections": [
+        ("La grande portée", """
+<p>Au piano, chaque main a sa portée. En haut, la <strong>clé de sol</strong> pour la main droite. En bas, la <strong>clé de fa</strong> pour la main gauche. L'accolade, à gauche, dit que les deux se lisent ensemble.</p>
+[[fig:grand_staff]]
+<p>Lis de gauche à droite, en regardant les deux portées. Les notes posées l'une au-dessus de l'autre se jouent en même temps. Ici, la main gauche tient son do pendant que la droite joue trois notes.</p>
+<p class="remember"><strong>À retenir</strong>Le do du milieu du piano s'écrit entre les deux portées : sous la portée de sol, ou au-dessus de la portée de fa. C'est la même touche.</p>"""),
+        ("Le point et la prolongation", """
+<p>Un <strong>point</strong> allonge une note de la moitié de sa valeur : une blanche pointée dure trois temps. Une <strong>prolongation</strong> relie deux notes de même hauteur : tu joues la première et tu la tiens jusqu'au bout de la seconde.</p>
+[[fig:grand_staff_tie]]
+<p>Ici, la main droite tient son mi par-dessus la barre de mesure, pendant que la gauche rejoue son do. Les durées sont expliquées en détail sur la page <a href="/fr/rythme/">Le rythme</a>.</p>"""),
+        ("Apprendre un morceau à deux mains", """
+<ol>
+<li>Lis d'abord la main droite seule, puis la main gauche seule.</li>
+<li>Joue ensuite les deux mains ensemble, lentement.</li>
+<li>Garde les doigtés écrits au-dessus des notes : ils t'évitent de manquer de doigts plus loin.</li>
+</ol>
+<p class="note">Cinq minutes par jour sur le même morceau valent mieux qu'une heure une fois par semaine.</p>"""),
+        ("Comment Zebra t'y entraîne", """
+<p>Le jeu <strong>À deux mains</strong> te fait jouer dix morceaux écrits sur la grande portée, du plus simple au plus riche :</p>
+<ul>
+<li>trois exercices pour commencer : La main droite, La main gauche, puis Question, réponse ;</li>
+<li>trois airs connus : Au clair de la lune, Frère Jacques et L'Hymne à la joie ;</li>
+<li>quatre airs de Noël : Vive le vent, Mon beau sapin, Douce nuit et Nous vous souhaitons un joyeux Noël.</li>
+</ul>
+<p>La partition t'attend : un trait orange montre ce qu'il faut jouer. Joue toutes ses notes, ensemble ou l'une après l'autre, et il avance. Il n'y a pas de chrono. Chaque note compte à sa vraie hauteur : un do une octave trop haut est une fausse note. Moins tu fais de fausses notes, plus tu gagnes d'étoiles.</p>
+<p>Tu joues sur le clavier de l'écran ou sur ton <a href="/fr/clavier-midi/">piano branché en MIDI</a>. Les doigtés sont écrits sur la partition, et un chapitre de leçons, « Lire une partition », t'explique tout avant de jouer.</p>"""),
+    ],
+    "faq": [
+        ("Faut-il un vrai piano ?", "<p>Non. Le clavier de l'écran suffit pour les dix morceaux. Avec un piano numérique ou un clavier MIDI, tu joues sur tes vraies touches, et un clavier de 61 touches suffit.</p>"),
+        ("Quand s'ouvre À deux mains ?", "<p>Au niveau 17 des Petites mélodies, une fois que tu as atteint le niveau 34 de Lire les notes.</p>"),
+        ("À deux mains est-il payant ?", "<p>Non, il est gratuit comme le reste de Zebra.</p>"),
+    ],
+}
 
 P["support"] = {
     "slug": 'support', "nav": 'Support', "card": "", "h1": 'Support',
