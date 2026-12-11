@@ -32,14 +32,25 @@ APP_ID = "6756319231"
 # lien »). Vide : les liens vers l'App Store partent sans jeton de campagne.
 PROVIDER_TOKEN = os.environ.get("ZEBRA_PT", "")
 
-UPDATED_ISO = "2026-12-16"
+# Date de la dernière mise à jour du SITE (sitemap, données structurées) :
+# jamais une date à venir.
+UPDATED_ISO = "2026-12-11"
+# VERSION : celle dont on montre les captures. LIVE_VERSION : celle que
+# l'App Store sert vraiment (données structurées). À aligner le jour de la
+# sortie de la 1.25 (refusée une fois le 11/12/2026 ; l'App Store sert la 1.24).
 VERSION = "1.25"
+LIVE_VERSION = "1.24"
 MIN_IOS = "17.6"
 
 # Captures de la version, iPhone 6,3 pouces, générées par scripts/app_store_assets.sh
 # dans le dépôt de l'app. Chemin relatif : les deux dépôts sont voisins.
 SHOTS_SRC = os.path.join(ROOT, "..", "..", "Zebra-iOS", "Zebra", "fastlane",
                          "appstore", VERSION, "captures", "iphone-6.3")
+# Écrans qui ne sont plus dans la fiche mais servent au site : pris dans les
+# pages produit de la même version, nommés « <page>-<écran> ».
+PAGES_SRC = os.path.join(ROOT, "..", "..", "Zebra-iOS", "Zebra", "fastlane",
+                         "appstore", "pages-produit", VERSION)
+PAGE_SHOTS = [("piano", "05_deux_cles"), ("solfege", "07_lecons"), ("enfants", "08_bilan")]
 
 LANGS = ["en", "fr", "de", "es", "it"]
 if os.environ.get("ZEBRA_LANGS"):  # pour essayer une partie des langues
@@ -104,7 +115,7 @@ def app_jsonld(lang, C, url):
         "operatingSystem": "iOS %s+" % MIN_IOS,
         "applicationCategory": "EducationalApplication",
         "applicationSubCategory": "Music education",
-        "softwareVersion": VERSION,
+        "softwareVersion": LIVE_VERSION,
         "dateModified": UPDATED_ISO,
         "inLanguage": ["en", "fr", "de", "es", "it"],
         "isAccessibleForFree": True,
@@ -550,17 +561,30 @@ def make_shots():
     if not os.path.isdir(SHOTS_SRC):
         print("captures introuvables (%s) : on garde celles déjà générées" % SHOTS_SRC)
         return
+    def reduce(src_png, out):
+        subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "72",
+                        "-Z", "1174", src_png, "--out", out],
+                       check=True, capture_output=True)
     for lang in LANGS:
         src = os.path.join(SHOTS_SRC, STORE_LOCALE[lang])
         dst = os.path.join(out_root, lang)
         os.makedirs(dst, exist_ok=True)
+        made = set()
         for f in sorted(os.listdir(src)):
             if not f.endswith(".png"):
                 continue
-            out = os.path.join(dst, f[:-4] + ".jpg")
-            subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "72",
-                            "-Z", "1174", os.path.join(src, f), "--out", out],
-                           check=True, capture_output=True)
+            reduce(os.path.join(src, f), os.path.join(dst, f[:-4] + ".jpg"))
+            made.add(f[:-4] + ".jpg")
+        for page, name in PAGE_SHOTS:
+            png = os.path.join(PAGES_SRC, page, "captures", "iphone-6.3", STORE_LOCALE[lang], name + ".png")
+            if not os.path.isfile(png):
+                sys.exit("capture de page introuvable : %s" % png)
+            reduce(png, os.path.join(dst, "%s-%s.jpg" % (page, name)))
+            made.add("%s-%s.jpg" % (page, name))
+        # Une capture d'une version précédente ne reste pas en ligne par oubli.
+        for f in os.listdir(dst):
+            if f.endswith(".jpg") and f not in made:
+                os.remove(os.path.join(dst, f))
 
 
 def write(path, text):

@@ -12,7 +12,7 @@ C["ui"] = {
     "cta": "Scarica",
     "badge_small": "Scarica su",
     "price_pill": "Gratis · Senza pubblicità · iPhone e iPad",
-    "updated": "Aggiornato il 16 dicembre 2026 · Zebra 1.25",
+    "updated": "Aggiornato l'11 dicembre 2026",
     "langs_label": "Lingue",
     "topics_title": "Cosa puoi imparare con Zebra",
     "faq_title": "Domande frequenti",
@@ -89,7 +89,7 @@ P["home"] = {
 <li><strong>Una sfida del giorno</strong>, uguale per tutti, si apre dal tuo primo lunedì. Mandala a un amico: vede il tuo punteggio e prova a batterlo.</li>
 <li><strong>Ogni lunedì</strong> Zebra fa il punto della tua settimana: cosa hai giocato e cosa migliora.</li>
 <li><strong>Livello dopo livello</strong>, Zebra ti dice chiaramente cosa sai fare di nuovo.</li>
-</ul>""", ("08_defi", "La sfida del giorno in Zebra")),
+</ul>""", ("09_defi", "La sfida del giorno in Zebra")),
         ("Per chi?", """
 <ul>
 <li>Studenti di teoria e solfeggio e di conservatorio, che ripassano tra una lezione e l'altra.</li>
@@ -144,7 +144,7 @@ P["read"] = {
 <li>Al pianoforte, <a href="/it/spartito-pianoforte/">A due mani</a> ti fa leggere il doppio pentagramma: la mano destra in chiave di violino, la sinistra in chiave di basso.</li>
 </ol>
 <p>Zebra ricorda anche le note che sbagli. <strong>Le tue note difficili</strong> te le rimette davanti nella sessione del giorno, in una partita di dodici domande. È gratis.</p>
-<p>Ogni partita dura circa un minuto. La nota diventa subito verde o rossa, e Zebra ti dice chiaramente cosa sai leggere a ogni nuova tappa.</p>""", ("06_partitions", "Lettura in chiave di basso in Zebra")),
+<p>Ogni partita dura circa un minuto. La nota diventa subito verde o rossa, e Zebra ti dice chiaramente cosa sai leggere a ogni nuova tappa.</p>""", ("piano-05_deux_cles", "Leggere le due chiavi in Zebra")),
     ],
     "faq": [
         ("Quanto tempo serve per imparare a leggere le note?", "<p>Le note in chiave di violino si imparano in poche settimane con cinque minuti al giorno. Leggere in fretta, senza pensarci, richiede più tempo: conta la costanza.</p>"),
@@ -162,8 +162,8 @@ P["bass"] = {
     "description": "Le note della chiave di basso sui righi e negli spazi, il fa come riferimento e il trucco per passare dalla chiave di violino alla chiave di basso. Esercizi gratuiti su iPhone e iPad con Zebra.",
     "h1": "Imparare a leggere la chiave di basso",
     "lead": "In chiave di basso (chiave di fa), il rigo tra i due punti della chiave è il <strong>fa</strong> (4° rigo). Sui righi si legge sol, si, re, fa, la; negli spazi la, do, mi, sol. Zebra, un'app gratuita per iPhone e iPad, ti allena finché la chiave di basso non diventa un riflesso.",
-    "shot": "06_partitions",
-    "shot_alt": "Una nota in chiave di basso in Zebra",
+    "shot": "piano-05_deux_cles",
+    "shot_alt": "Il doppio pentagramma, chiave di violino e di basso, in Zebra",
     "sections": [
         ("Le note in chiave di basso", """
 <p>La chiave di basso serve per i suoni gravi: la mano sinistra del pianoforte, il violoncello, il contrabbasso, il fagotto, il trombone, il basso elettrico. I suoi due punti racchiudono il 4° rigo dal basso: è il fa appena sotto il do centrale.</p>
@@ -194,7 +194,7 @@ P["rhythm"] = {
     "description": "Quanto dura ogni figura (semibreve, minima, semiminima, croma, semicroma), le pause, il punto di valore, la legatura, come leggere il tempo, e un'app gratuita per battere il ritmo col metronomo su iPhone e iPad.",
     "h1": "Imparare a leggere e suonare il ritmo",
     "lead": "Leggere il ritmo vuol dire sapere quanto dura ogni figura: una semibreve dura 4 movimenti, una minima 2, una semiminima 1, una croma ½ e una semicroma ¼. Zebra è un'app gratuita per iPhone e iPad dove leggi la battuta sulle carte e la batti col metronomo.",
-    "shot": "07_rythme",
+    "shot": "08_rythme",
     "shot_alt": "Il gioco del ritmo in Zebra",
     "sections": [
         ("La durata delle figure e delle pause", """
@@ -274,7 +274,7 @@ P["theory"] = {
     "description": "La scala maggiore e le tre scale minori, l'ordine dei diesis e dei bemolle, i gradi della scala, gli accordi e i loro rivolti. Con un'app gratuita per esercitarti.",
     "h1": "Scale, accordi e armature spiegati in modo semplice",
     "lead": "Una scala maggiore segue sempre lo stesso schema: tono, tono, semitono, tono, tono, tono, semitono. L'armatura di chiave, all'inizio del pentagramma, dice quali diesis o bemolle usa la scala. Zebra è un'app gratuita per iPhone e iPad dove costruisci scale e accordi sulla tastiera e li riconosci sul pentagramma, in tutte le tonalità.",
-    "shot": "05_lecons",
+    "shot": "solfege-07_lecons",
     "shot_alt": "Le lezioni di teoria in Zebra",
     "sections": [
         ("La scala maggiore", """
@@ -342,7 +342,7 @@ P["kids"] = {
     "description": "Zebra è un'app di solfeggio per bambini gratuita, senza pubblicità, senza acquisti in-app, senza account e senza tracciamento. Partite di un minuto per imparare le note e il ritmo.",
     "h1": "Un'app di solfeggio gratuita e senza pubblicità per bambini",
     "lead": "Zebra è un'app di solfeggio <strong>senza pubblicità, senza acquisti in-app, senza account e senza tracciamento</strong>, per iPhone e iPad. I bambini imparano a leggere le note, il ritmo e l'orecchio musicale in partite di un minuto, con un riscontro immediato.",
-    "shot": "10_bilan",
+    "shot": "enfants-08_bilan",
     "shot_alt": "Il riepilogo della settimana in Zebra",
     "sections": [
         ("Perché Zebra è adatta ai bambini", """

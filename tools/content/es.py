@@ -12,7 +12,7 @@ C["ui"] = {
     "cta": "Descargar",
     "badge_small": "Descárgalo en el",
     "price_pill": "Gratis · Sin anuncios · iPhone y iPad",
-    "updated": "Actualizado el 16 de diciembre de 2026 · Zebra 1.25",
+    "updated": "Actualizado el 11 de diciembre de 2026",
     "langs_label": "Idiomas",
     "topics_title": "Lo que puedes aprender con Zebra",
     "faq_title": "Preguntas frecuentes",
@@ -89,7 +89,7 @@ P["home"] = {
 <li><strong>Un reto diario</strong>, el mismo para todos, se abre desde tu primer lunes. Envíaselo a un amigo: ve tu puntuación e intenta superarla.</li>
 <li><strong>Cada lunes</strong>, Zebra repasa tu semana: lo que has jugado y lo que mejora.</li>
 <li><strong>A medida que subes de nivel</strong>, Zebra te dice con claridad lo que ya sabes hacer.</li>
-</ul>""", ("08_defi", "El reto diario en Zebra")),
+</ul>""", ("09_defi", "El reto diario en Zebra")),
         ("¿Para quién?", """
 <ul>
 <li>Alumnos de lenguaje musical y de conservatorio que repasan solfeo entre clase y clase.</li>
@@ -144,7 +144,7 @@ P["read"] = {
 <li>Al piano, <a href="/es/partitura-de-piano/">A dos manos</a> te hace leer el gran pentagrama: la mano derecha en clave de sol, la izquierda en clave de fa.</li>
 </ol>
 <p>Zebra también recuerda las notas que fallas. <strong>Tus notas difíciles</strong> te las vuelve a poner delante en tu sesión del día, en una partida de doce preguntas. Es gratis.</p>
-<p>Cada partida dura un minuto aproximadamente. La nota se pone verde o roja al momento, y Zebra te dice con claridad lo que ya sabes leer en cada etapa.</p>""", ("06_partitions", "Lectura en clave de fa en Zebra")),
+<p>Cada partida dura un minuto aproximadamente. La nota se pone verde o roja al momento, y Zebra te dice con claridad lo que ya sabes leer en cada etapa.</p>""", ("piano-05_deux_cles", "Leer las dos claves en Zebra")),
     ],
     "faq": [
         ("¿Cuánto se tarda en aprender a leer partituras?", "<p>Las notas de la clave de sol se aprenden en pocas semanas con cinco minutos al día. Leer rápido, sin pensar, lleva más tiempo: lo que cuenta es la constancia.</p>"),
@@ -162,8 +162,8 @@ P["bass"] = {
     "description": "Las notas de la clave de fa en las líneas y los espacios, el fa como referencia y el truco para pasar de la clave de sol a la clave de fa. Practica gratis en iPhone y iPad con Zebra.",
     "h1": "Aprender a leer en clave de fa",
     "lead": "En clave de fa en cuarta, la línea que queda entre los dos puntos de la clave es el <strong>fa</strong> (4.ª línea). En las líneas se lee sol, si, re, fa, la; en los espacios, la, do, mi, sol. Zebra, una app gratis para iPhone y iPad, te entrena hasta que la clave de fa te salga sin pensar.",
-    "shot": "06_partitions",
-    "shot_alt": "Una nota en clave de fa en Zebra",
+    "shot": "piano-05_deux_cles",
+    "shot_alt": "El gran pentagrama, clave de sol y clave de fa, en Zebra",
     "sections": [
         ("Las notas en clave de fa", """
 <p>La clave de fa sirve para los sonidos graves: la mano izquierda del piano, el violonchelo, el contrabajo, el fagot, el trombón, el bajo. Sus dos puntos rodean la 4.ª línea empezando por abajo: es el fa justo debajo del do central.</p>
@@ -194,7 +194,7 @@ P["rhythm"] = {
     "description": "Cuánto dura cada figura (redonda, blanca, negra, corchea, semicorchea), los silencios, el puntillo, la ligadura, cómo leer el compás, y una app gratis para marcar ritmos con metrónomo en iPhone y iPad.",
     "h1": "Aprender a leer y tocar el ritmo",
     "lead": "Leer el ritmo es saber cuánto dura cada figura: una redonda dura 4 tiempos, una blanca 2, una negra 1, una corchea ½ y una semicorchea ¼. Zebra es una app gratis para iPhone y iPad en la que lees el compás en tarjetas y lo marcas con el metrónomo.",
-    "shot": "07_rythme",
+    "shot": "08_rythme",
     "shot_alt": "El juego de ritmo en Zebra",
     "sections": [
         ("La duración de las figuras y los silencios", """
@@ -274,7 +274,7 @@ P["theory"] = {
     "description": "La escala mayor y las tres escalas menores, el orden de los sostenidos y los bemoles, los grados de la escala, los acordes y sus inversiones. Con una app gratis para practicar.",
     "h1": "Escalas, acordes y armaduras explicados de forma sencilla",
     "lead": "Una escala mayor sigue siempre el mismo esquema: tono, tono, semitono, tono, tono, tono, semitono. La armadura, al principio del pentagrama, indica qué sostenidos o bemoles usa. Zebra es una app gratis para iPhone y iPad en la que construyes escalas y acordes en el teclado y los reconoces en el pentagrama, en todas las tonalidades.",
-    "shot": "05_lecons",
+    "shot": "solfege-07_lecons",
     "shot_alt": "Las lecciones de teoría en Zebra",
     "sections": [
         ("La escala mayor", """
@@ -342,7 +342,7 @@ P["kids"] = {
     "description": "Zebra es una app de solfeo para niños gratis, sin anuncios, sin compras dentro de la app, sin cuenta y sin rastreo. Partidas de un minuto para aprender a leer notas y ritmo.",
     "h1": "Una app de solfeo gratis y sin anuncios para niños",
     "lead": "Zebra es una app de solfeo <strong>sin anuncios, sin compras dentro de la app, sin cuenta y sin rastreo</strong>, para iPhone y iPad. Los niños aprenden a leer notas, ritmo y oído musical en partidas de un minuto, con respuesta inmediata.",
-    "shot": "10_bilan",
+    "shot": "enfants-08_bilan",
     "shot_alt": "El resumen de la semana en Zebra",
     "sections": [
         ("Por qué Zebra encaja con los niños", """

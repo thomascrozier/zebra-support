@@ -12,7 +12,7 @@ C["ui"] = {
     "cta": "Get the app",
     "badge_small": "Download on the",
     "price_pill": "Free · No ads · iPhone & iPad",
-    "updated": "Updated December 16, 2026 · Zebra 1.25",
+    "updated": "Updated December 11, 2026",
     "langs_label": "Languages",
     "topics_title": "What you can learn with Zebra",
     "faq_title": "Frequently asked questions",
@@ -89,7 +89,7 @@ P["home"] = {
 <li><strong>A daily challenge</strong>, the same for everyone, opens from your first Monday. Send it to a friend: they see your score and try to beat it.</li>
 <li><strong>Every Monday</strong>, Zebra looks back at your week: what you played and what's improving.</li>
 <li><strong>As you level up</strong>, Zebra tells you in plain words what you can now do.</li>
-</ul>""", ("08_defi", "The daily challenge in Zebra")),
+</ul>""", ("09_defi", "The daily challenge in Zebra")),
         ("Who it's for", """
 <ul>
 <li>Music students who review their theory between lessons, including for graded exams.</li>
@@ -144,7 +144,7 @@ P["read"] = {
 <li>At the piano, <a href="/piano-sheet-music/">Both Hands</a> has you read the grand staff: right hand in treble clef, left hand in bass clef.</li>
 </ol>
 <p>Zebra also remembers the notes you miss. <strong>Your tricky notes</strong> puts them back in front of you in your daily session, in a round of twelve questions. It's free.</p>
-<p>Each round takes about a minute. The note turns green or red right away, and Zebra tells you in plain words what you can now read at each new step.</p>""", ("06_partitions", "Bass clef reading in Zebra")),
+<p>Each round takes about a minute. The note turns green or red right away, and Zebra tells you in plain words what you can now read at each new step.</p>""", ("piano-05_deux_cles", "Reading both clefs in Zebra")),
     ],
     "faq": [
         ("How long does it take to learn to read music?", "<p>The treble clef notes stick within a few weeks at five minutes a day. Reading fast, without thinking, takes longer: consistency is what counts.</p>"),
@@ -162,8 +162,8 @@ P["bass"] = {
     "description": "Bass clef notes on the lines and spaces, the F landmark and the trick to switch from treble to bass clef. Free practice on iPhone and iPad with Zebra.",
     "h1": "How to read bass clef",
     "lead": "In bass clef, the line between the clef's two dots is <strong>F</strong> (the 4th line). The lines read G, B, D, F, A and the spaces A, C, E, G. Zebra, a free iPhone and iPad app, trains you to read bass clef until it's second nature.",
-    "shot": "06_partitions",
-    "shot_alt": "A bass clef note in Zebra",
+    "shot": "piano-05_deux_cles",
+    "shot_alt": "The grand staff, treble and bass clef, in Zebra",
     "sections": [
         ("Bass clef notes", """
 <p>The bass clef (F clef) is used for low sounds: the piano left hand, cello, double bass, bassoon, trombone, bass guitar. Its two dots surround the 4th line from the bottom: that's the F just below middle C.</p>
@@ -194,7 +194,7 @@ P["rhythm"] = {
     "description": "How long each note lasts (whole, half, quarter, eighth, sixteenth), rests, dotted notes, ties, time signatures, and a free app to tap rhythms with a metronome on iPhone and iPad.",
     "h1": "Learn to read and play rhythm",
     "lead": "Reading rhythm means knowing how long each note lasts: a whole note lasts 4 beats, a half note 2, a quarter note 1, an eighth note ½ and a sixteenth note ¼. Zebra is a free iPhone and iPad app where you read the bar on cards and tap it with the metronome.",
-    "shot": "07_rythme",
+    "shot": "08_rythme",
     "shot_alt": "The rhythm game in Zebra",
     "sections": [
         ("Note values and rests", """
@@ -274,7 +274,7 @@ P["theory"] = {
     "description": "The major scale and the three minor scales, the order of sharps and flats, scale degrees, chords and their inversions. With a free app to practice.",
     "h1": "Scales, chords and key signatures made simple",
     "lead": "A major scale always follows the same pattern: whole, whole, half, whole, whole, whole, half. The key signature at the start of the staff says which sharps or flats the scale uses. Zebra is a free iPhone and iPad app where you build scales and chords on the keyboard and recognize them on the staff, in every key.",
-    "shot": "05_lecons",
+    "shot": "solfege-07_lecons",
     "shot_alt": "Music theory lessons in Zebra",
     "sections": [
         ("The major scale", """
@@ -342,7 +342,7 @@ P["kids"] = {
     "description": "Zebra is a free music app for kids with no ads, no in-app purchases, no account and no tracking. One-minute rounds to learn to read notes and rhythm.",
     "h1": "A free music theory app for kids with no ads",
     "lead": "Zebra is a music theory app with <strong>no ads, no in-app purchases, no account and no tracking</strong>, for iPhone and iPad. Kids learn to read notes, rhythm and ear training in one-minute rounds, with instant feedback.",
-    "shot": "10_bilan",
+    "shot": "enfants-08_bilan",
     "shot_alt": "The weekly review in Zebra",
     "sections": [
         ("Why Zebra suits kids", """

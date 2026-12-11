@@ -12,7 +12,7 @@ C["ui"] = {
     "cta": "Laden",
     "badge_small": "Laden im",
     "price_pill": "Kostenlos · Ohne Werbung · iPhone & iPad",
-    "updated": "Aktualisiert am 16. Dezember 2026 · Zebra 1.25",
+    "updated": "Aktualisiert am 11. Dezember 2026",
     "langs_label": "Sprachen",
     "topics_title": "Was du mit Zebra lernen kannst",
     "faq_title": "Häufige Fragen",
@@ -89,7 +89,7 @@ P["home"] = {
 <li><strong>Eine Tages-Challenge</strong>, für alle dieselbe, öffnet sich ab deinem ersten Montag. Schick sie einem Freund: Er sieht deine Punktzahl und versucht, sie zu schlagen.</li>
 <li><strong>Jeden Montag</strong> blickt Zebra auf deine Woche zurück: was du gespielt hast und was besser wird.</li>
 <li><strong>Mit jedem Level</strong> sagt dir Zebra klar, was du jetzt Neues kannst.</li>
-</ul>""", ("08_defi", "Die Tages-Challenge in Zebra")),
+</ul>""", ("09_defi", "Die Tages-Challenge in Zebra")),
         ("Für wen?", """
 <ul>
 <li>Für Musikschüler, die ihre Musiktheorie zwischen zwei Stunden wiederholen.</li>
@@ -145,7 +145,7 @@ P["read"] = {
 <li>Am Klavier liest du in <a href="/de/klaviernoten-lesen/">Mit beiden Händen</a> das Klaviersystem: rechte Hand im Violinschlüssel, linke Hand im Bassschlüssel.</li>
 </ol>
 <p>Zebra merkt sich auch, welche Noten du verfehlst. <strong>Deine kniffligen Noten</strong> holt sie in deiner Übung des Tages zurück, in einer Runde mit zwölf Fragen. Das ist kostenlos.</p>
-<p>Jede Runde dauert etwa eine Minute. Die Note wird sofort grün oder rot, und Zebra sagt dir bei jeder neuen Stufe klar, was du jetzt lesen kannst.</p>""", ("06_partitions", "Bassschlüssel lesen in Zebra")),
+<p>Jede Runde dauert etwa eine Minute. Die Note wird sofort grün oder rot, und Zebra sagt dir bei jeder neuen Stufe klar, was du jetzt lesen kannst.</p>""", ("piano-05_deux_cles", "Beide Schlüssel lesen in Zebra")),
     ],
     "faq": [
         ("Wie lange dauert es, Noten lesen zu lernen?", "<p>Die Noten im Violinschlüssel sitzen mit fünf Minuten am Tag nach wenigen Wochen. Schnell und ohne Nachdenken zu lesen dauert länger: Regelmäßigkeit zählt.</p>"),
@@ -163,8 +163,8 @@ P["bass"] = {
     "description": "Die Noten im Bassschlüssel auf den Linien und in den Zwischenräumen, das F als Orientierung und der Trick für den Wechsel vom Violin- zum Bassschlüssel. Kostenlos üben auf iPhone und iPad mit Zebra.",
     "h1": "Bassschlüssel lesen lernen",
     "lead": "Im Bassschlüssel ist die Linie zwischen den beiden Punkten des Schlüssels das <strong>F</strong> (4. Linie). Auf den Linien liest du G, H, D, F, A, in den Zwischenräumen A, C, E, G. Zebra, eine kostenlose App für iPhone und iPad, trainiert dich, bis du den Bassschlüssel ohne Nachdenken liest.",
-    "shot": "06_partitions",
-    "shot_alt": "Eine Note im Bassschlüssel in Zebra",
+    "shot": "piano-05_deux_cles",
+    "shot_alt": "Das Klaviersystem mit Violin- und Bassschlüssel in Zebra",
     "sections": [
         ("Die Noten im Bassschlüssel", """
 <p>Der Bassschlüssel (F-Schlüssel) gilt für tiefe Töne: die linke Hand am Klavier, Cello, Kontrabass, Fagott, Posaune, E-Bass. Seine zwei Punkte umschließen die 4. Linie von unten: das F direkt unter dem mittleren C.</p>
@@ -195,7 +195,7 @@ P["rhythm"] = {
     "description": "Wie lange jede Note dauert (Ganze, Halbe, Viertel, Achtel, Sechzehntel), Pausen, punktierte Noten, Haltebögen und Taktarten, und eine kostenlose App, um Rhythmen mit Metronom zu klopfen, auf iPhone und iPad.",
     "h1": "Rhythmus lesen und spielen lernen",
     "lead": "Rhythmus lesen heißt wissen, wie lange jede Note dauert: Eine ganze Note dauert 4 Schläge, eine halbe 2, eine Viertel 1, eine Achtel ½ und eine Sechzehntel ¼. Zebra ist eine kostenlose App für iPhone und iPad, in der du den Takt auf Karten liest und mit dem Metronom klopfst.",
-    "shot": "07_rythme",
+    "shot": "08_rythme",
     "shot_alt": "Das Rhythmusspiel in Zebra",
     "sections": [
         ("Notenwerte und Pausen", """
@@ -275,7 +275,7 @@ P["theory"] = {
     "description": "Die Durtonleiter und die drei Molltonleitern, die Reihenfolge der Kreuze und Bs, die Stufen der Tonleiter, Akkorde und ihre Umkehrungen. Mit einer kostenlosen App zum Üben.",
     "h1": "Tonleitern, Akkorde und Vorzeichen einfach erklärt",
     "lead": "Eine Durtonleiter folgt immer demselben Muster: Ganzton, Ganzton, Halbton, Ganzton, Ganzton, Ganzton, Halbton. Die Vorzeichen am Anfang der Zeile zeigen, welche Kreuze oder Bs die Tonleiter braucht. Zebra ist eine kostenlose App für iPhone und iPad, in der du Tonleitern und Akkorde auf der Klaviatur bildest und im Notensystem erkennst, in allen Tonarten.",
-    "shot": "05_lecons",
+    "shot": "solfege-07_lecons",
     "shot_alt": "Musiktheorie-Lektionen in Zebra",
     "sections": [
         ("Die Durtonleiter", """
@@ -343,7 +343,7 @@ P["kids"] = {
     "description": "Zebra ist eine kostenlose Musik-App für Kinder ohne Werbung, ohne In-App-Käufe, ohne Konto und ohne Tracking. Einminütige Runden, um Noten und Rhythmus zu lernen.",
     "h1": "Kostenlos Noten lernen für Kinder, ganz ohne Werbung",
     "lead": "Zebra ist eine Musiktheorie-App <strong>ohne Werbung, ohne In-App-Käufe, ohne Konto und ohne Tracking</strong>, für iPhone und iPad. Kinder lernen darin Noten lesen, Rhythmus und Gehörbildung in Runden von einer Minute, mit sofortiger Rückmeldung.",
-    "shot": "10_bilan",
+    "shot": "enfants-08_bilan",
     "shot_alt": "Der Wochenrückblick in Zebra",
     "sections": [
         ("Warum Zebra zu Kindern passt", """
