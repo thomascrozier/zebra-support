@@ -31,8 +31,8 @@ SITE = "https://zebra-musicapp.com"
 APP_ID = "6756319231"
 
 # Jeton de fournisseur d'App Store Connect (Analyses > Campagnes > « Générer un
-# lien »). Vide : les liens vers l'App Store partent sans jeton de campagne.
-PROVIDER_TOKEN = os.environ.get("ZEBRA_PT", "")
+# lien »), le nombre après pt=. Public : il figure en clair dans chaque lien.
+PROVIDER_TOKEN = os.environ.get("ZEBRA_PT", "128360830")
 
 # Date de la dernière mise à jour du SITE (sitemap, données structurées) :
 # jamais une date à venir.
