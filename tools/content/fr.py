@@ -63,7 +63,7 @@ P["home"] = {
 <li><strong>Tes notes difficiles</strong> : Zebra retient les notes que tu rates le plus et te les fait rejouer. C'est gratuit.</li>
 <li><strong>En lecture à vue</strong>, tu lis maintenant les silences, les notes pointées et les <a href="/fr/rythme/">prolongations</a>.</li>
 <li><strong>Trois chapitres de théorie</strong> arrivent : les gammes mineures harmonique et mélodique, les degrés et les renversements d'accords. <a href="/fr/gammes-accords-armures/">Lis-les ici</a>.</li>
-<li><strong>Le rythme</strong> passe à 40 niveaux, et les croches arrivent plus tôt. Le métronome continue de battre quand tu quittes l'app.</li>
+<li><strong>Le rythme</strong> passe à 40 niveaux, et les croches arrivent plus tôt.</li>
 <li><strong>Tu débutes ?</strong> Zebra te montre un exemple, puis t'ouvre la première leçon. Tu joues déjà ? Dis-le au premier lancement : tu commences plus loin, et les niveaux sautés restent ouverts.</li>
 <li><strong>L'interface est revue</strong> : moins de touchers pour répondre, un verdict qui se lit aussi sans la couleur, et une partie qui reste ouverte quand tu tournes ton appareil.</li>
 </ul>"""),
@@ -219,7 +219,7 @@ P["rhythm"] = {
 <li><strong>Les Petites mélodies</strong> : à partir du niveau 9, la portée dessine aussi les durées des airs que tu connais.</li>
 <li><strong>Le rythme à l'oreille</strong> : tu écoutes une mesure et tu la rejoues. C'est la dictée rythmique. Tu peux aussi la reconstituer figure par figure.</li>
 </ul>
-<p>Zebra contient aussi un métronome, toujours dans ta poche. Il continue de battre quand tu quittes l'app.</p>"""),
+<p>Zebra contient aussi un métronome, toujours dans ta poche.</p>"""),
     ],
     "faq": [
         ("Combien de temps dure une noire ?", "<p>Un temps, dans les mesures les plus courantes (2/4, 3/4, 4/4). Sa durée en secondes dépend du tempo : à 60 battements par minute, une noire dure une seconde.</p>"),

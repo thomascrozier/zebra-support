@@ -63,7 +63,7 @@ P["home"] = {
 <li><strong>Deine kniffligen Noten</strong>: Zebra merkt sich, welche Noten du am häufigsten verfehlst, und lässt sie dich noch einmal spielen. Das ist kostenlos.</li>
 <li><strong>Beim Vom-Blatt-Spiel</strong> liest du jetzt auch Pausen, Punktierungen und <a href="/de/rhythmus/">Haltebögen</a>.</li>
 <li><strong>Drei neue Theorie-Kapitel</strong>: harmonisches und melodisches Moll, die Stufen der Tonleiter und Akkordumkehrungen. <a href="/de/tonleitern-akkorde-vorzeichen/">Hier nachlesen</a>.</li>
-<li><strong>Rhythmus</strong> wächst auf 40 Level, und die Achtel kommen früher. Das Metronom tickt weiter, wenn du die App verlässt.</li>
+<li><strong>Rhythmus</strong> wächst auf 40 Level, und die Achtel kommen früher.</li>
 <li><strong>Du fängst gerade an?</strong> Zebra zeigt dir ein Beispiel und öffnet dann die erste Lektion. Du spielst schon? Sag es beim ersten Start: Du steigst weiter vorn ein, und die übersprungenen Level bleiben offen.</li>
 <li><strong>Die Oberfläche ist überarbeitet</strong>: weniger Tippen für eine Antwort, eine Rückmeldung, die du auch ohne Farbe erkennst, und eine Runde, die offen bleibt, wenn du dein Gerät drehst.</li>
 </ul>"""),
@@ -220,7 +220,7 @@ P["rhythm"] = {
 <li><strong>Kleine Melodien</strong>: Ab Level 9 zeigt das System auch, wie lange die Töne der Melodien dauern, die du kennst.</li>
 <li><strong>Rhythmus nach Gehör</strong>: Du hörst einen Takt und spielst ihn nach. Das ist das Rhythmusdiktat. Du kannst ihn auch Note für Note zusammensetzen.</li>
 </ul>
-<p>Zebra hat außerdem ein Metronom, immer in der Tasche. Es tickt weiter, wenn du die App verlässt.</p>"""),
+<p>Zebra hat außerdem ein Metronom, immer in der Tasche.</p>"""),
     ],
     "faq": [
         ("Wie lange dauert eine Viertelnote?", "<p>Einen Schlag in den häufigsten Taktarten (2/4, 3/4, 4/4). Wie viele Sekunden das sind, hängt vom Tempo ab: Bei 60 Schlägen pro Minute dauert eine Viertel eine Sekunde.</p>"),

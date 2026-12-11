@@ -63,7 +63,7 @@ P["home"] = {
 <li><strong>Your tricky notes</strong>: Zebra remembers the notes you miss most and has you play them again. It's free.</li>
 <li><strong>In Sight reading</strong>, you now read rests, dotted notes and <a href="/rhythm/">ties</a>.</li>
 <li><strong>Three new theory chapters</strong>: harmonic and melodic minor scales, scale degrees and chord inversions. <a href="/scales-chords-key-signatures/">Read them here</a>.</li>
-<li><strong>Rhythm</strong> grows to 40 levels, and eighth notes come sooner. The metronome keeps ticking when you leave the app.</li>
+<li><strong>Rhythm</strong> grows to 40 levels, and eighth notes come sooner.</li>
 <li><strong>New to music?</strong> Zebra shows you an example, then opens the first lesson. Already play? Say so the first time you open it: you start further in, and the levels you skip stay open.</li>
 <li><strong>A reworked interface</strong>: fewer taps to answer, feedback you can read without relying on color, and a round that stays open when you turn your device.</li>
 </ul>"""),
@@ -219,7 +219,7 @@ P["rhythm"] = {
 <li><strong>Little melodies</strong>: from level 9, the staff also shows how long each note of the tunes you know lasts.</li>
 <li><strong>Rhythm by ear</strong>: you hear a bar and play it back, which is rhythm dictation, or rebuild it note by note.</li>
 </ul>
-<p>Zebra also has a metronome, always in your pocket. It keeps ticking when you leave the app.</p>"""),
+<p>Zebra also has a metronome, always in your pocket.</p>"""),
     ],
     "faq": [
         ("How long is a quarter note?", "<p>One beat in the most common time signatures (2/4, 3/4, 4/4). Its length in seconds depends on the tempo: at 60 beats per minute, a quarter note lasts one second.</p>"),

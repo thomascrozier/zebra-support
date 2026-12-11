@@ -63,7 +63,7 @@ P["home"] = {
 <li><strong>Le tue note difficili</strong>: Zebra ricorda le note che sbagli di più e te le fa suonare di nuovo. È gratis.</li>
 <li><strong>Nella lettura a prima vista</strong> ora leggi anche pause, punti di valore e <a href="/it/ritmo/">legature di valore</a>.</li>
 <li><strong>Tre nuovi capitoli di teoria</strong>: le scale minori armonica e melodica, i gradi e i rivolti degli accordi. <a href="/it/scale-accordi-armature/">Leggili qui</a>.</li>
-<li><strong>Il ritmo</strong> sale a 40 livelli, e le crome arrivano prima. Il metronomo continua a battere quando esci dall'app.</li>
+<li><strong>Il ritmo</strong> sale a 40 livelli, e le crome arrivano prima.</li>
 <li><strong>Parti da zero?</strong> Zebra ti mostra un esempio e poi apre la prima lezione. Suoni già? Diglielo la prima volta: parti più avanti, e i livelli che salti restano aperti.</li>
 <li><strong>L'interfaccia si rinnova</strong>: meno tocchi per rispondere, una correzione che si capisce anche senza colori, e una partita che resta aperta se giri il dispositivo.</li>
 </ul>"""),
@@ -219,7 +219,7 @@ P["rhythm"] = {
 <li><strong>Piccole melodie</strong>: dal livello 9, il pentagramma disegna anche la durata delle melodie che conosci.</li>
 <li><strong>Il ritmo a orecchio</strong>: ascolti una battuta e la risuoni. È il dettato ritmico. Puoi anche ricostruirla figura per figura.</li>
 </ul>
-<p>Zebra ha anche un metronomo, sempre in tasca. Continua a battere quando esci dall'app.</p>"""),
+<p>Zebra ha anche un metronomo, sempre in tasca.</p>"""),
     ],
     "faq": [
         ("Quanto dura una semiminima?", "<p>Un movimento nei tempi più comuni (2/4, 3/4, 4/4). La durata in secondi dipende dal tempo metronomico: a 60 battiti al minuto, una semiminima dura un secondo.</p>"),
