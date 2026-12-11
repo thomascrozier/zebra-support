@@ -14,8 +14,10 @@ Les pages de repli des liens universels (/challenge/, /group/, /lesson/) et
 """
 import html
 import importlib.util
+import datetime
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -124,10 +126,32 @@ def app_jsonld(lang, C, url):
         "installUrl": "https://apps.apple.com/app/id%s" % APP_ID,
         "image": SITE + "/assets/app-icon.png",
         "screenshot": SITE + "/assets/screens/%s/03_jeux.jpg" % lang,
-        "publisher": {"@type": "Organization", "name": "Zebra Music", "url": SITE + "/",
-                      "email": "zebra.music@outlook.fr"},
+        "publisher": {"@id": SITE + "/#organization"},
         "mainEntityOfPage": url,
     }
+    return '<script type="application/ld+json">%s</script>' % json.dumps(data, ensure_ascii=False)
+
+
+def brand_jsonld(lang):
+    """Identité de marque : l'organisation et le site, reliés par @id."""
+    data = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Organization", "@id": SITE + "/#organization",
+         "name": "Zebra Music", "alternateName": "Zebra", "url": SITE + "/",
+         "logo": SITE + "/assets/app-icon.png", "email": "zebra.music@outlook.fr",
+         "sameAs": ["https://apps.apple.com/app/id%s" % APP_ID]},
+        {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/",
+         "name": "Zebra Music", "alternateName": "Zebra", "inLanguage": lang,
+         "publisher": {"@id": SITE + "/#organization"}}]}
+    return '<script type="application/ld+json">%s</script>' % json.dumps(data, ensure_ascii=False)
+
+
+def breadcrumb_jsonld(lang, key, C, url):
+    """Fil d'Ariane à deux niveaux : accueil de la langue, puis la page."""
+    data = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Zebra",
+         "item": SITE + page_path(lang, "home", C)},
+        {"@type": "ListItem", "position": 2, "name": C["pages"][key].get("nav") or C["ui"]["nav"][key],
+         "item": url}]}
     return '<script type="application/ld+json">%s</script>' % json.dumps(data, ensure_ascii=False)
 
 
@@ -240,7 +264,9 @@ def render(lang, key, C, ALL):
     body.append('<section><div class="final"><h2>%s</h2><p>%s</p>%s</div></section>' % (
         esc(ui["final_title"]), esc(ui["final_text"]), badge(lang, C, campaign + "-bas")))
 
-    jsonld = app_jsonld(lang, C, url)
+    jsonld = app_jsonld(lang, C, url) + "\n" + brand_jsonld(lang)
+    if key != "home":
+        jsonld += "\n" + breadcrumb_jsonld(lang, key, C, url)
     if faq:
         jsonld += "\n" + faq_jsonld(faq)
 
@@ -587,24 +613,50 @@ def make_shots():
                 os.remove(os.path.join(dst, f))
 
 
+CHANGED = set()  # chemins dont le HTML a changé pendant ce build
+
+
 def write(path, text):
     full = os.path.join(ROOT, path.lstrip("/"), "index.html")
     os.makedirs(os.path.dirname(full), exist_ok=True)
+    try:
+        with open(full, encoding="utf-8") as fh:
+            unchanged = fh.read() == text
+    except OSError:
+        unchanged = False
+    if not unchanged:
+        CHANGED.add(path)
     with open(full, "w", encoding="utf-8") as fh:
         fh.write(text)
     return full
 
 
+def old_lastmods():
+    """Les <lastmod> du sitemap en place, par chemin."""
+    try:
+        with open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8") as fh:
+            xml = fh.read()
+    except OSError:
+        return {}
+    pat = r"<url><loc>%s([^<]*)</loc><lastmod>([^<]*)</lastmod>" % re.escape(SITE)
+    return dict(re.findall(pat, xml))
+
+
 def sitemap(ALL):
     urls = []
+    old = old_lastmods()
+    today = datetime.date.today().isoformat()
     for key in PAGE_KEYS:
         for lang in LANGS:
             alts = "".join('<xhtml:link rel="alternate" hreflang="%s" href="%s%s"/>' % (
                 l, SITE, page_path(l, key, ALL[l])) for l in LANGS)
             alts += '<xhtml:link rel="alternate" hreflang="x-default" href="%s%s"/>' % (
                 SITE, page_path("en", key, ALL["en"]))
+            path = page_path(lang, key, ALL[lang])
+            # Page inchangée : on garde sa date ; modifiée ou neuve : aujourd'hui.
+            lastmod = today if path in CHANGED or path not in old else old[path]
             urls.append("<url><loc>%s%s</loc><lastmod>%s</lastmod>%s</url>" % (
-                SITE, page_path(lang, key, ALL[lang]), UPDATED_ISO, alts))
+                SITE, path, lastmod, alts))
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n%s\n</urlset>\n') % "\n".join(urls)
