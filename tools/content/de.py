@@ -12,7 +12,7 @@ C["ui"] = {
     "cta": "Laden",
     "badge_small": "Laden im",
     "price_pill": "Kostenlos · Ohne Werbung · iPhone & iPad",
-    "updated": "Aktualisiert am 11. Dezember 2026",
+    "updated": "Aktualisiert am 16. Dezember 2026",
     "langs_label": "Sprachen",
     "topics_title": "Was du mit Zebra lernen kannst",
     "faq_title": "Häufige Fragen",
@@ -24,7 +24,7 @@ C["ui"] = {
         ("Konto:", "keins nötig"),
         ("Geräte:", "iPhone und iPad, ab iOS 17.6"),
         ("Sprachen:", "Deutsch, Englisch, Französisch, Spanisch, Italienisch"),
-        ("Inhalt:", "10 Spiele, 69 Lektionen, 727 Level, 20 bekannte Melodien"),
+        ("Inhalt:", "10 Spiele, 69 Lektionen, 731 Level, 20 bekannte Melodien"),
         ("Jeden Tag:", "deine Übung des Tages, etwa fünf Minuten"),
         ("Knifflige Noten:", "Zebra lässt dich die verfehlten wiederholen, kostenlos"),
         ("Klavier:", "Digitalpiano oder MIDI-Keyboard, per USB oder Bluetooth (optional)"),
@@ -33,7 +33,7 @@ C["ui"] = {
         ("Fortschritt:", "per iCloud synchronisiert"),
         ("Persönliche Daten:", "keine; anonyme Statistiken, abschaltbar"),
     ],
-    "stats": [("10", "Spiele"), ("69", "Lektionen"), ("727", "Level"), ("0 €", "kostenlos")],
+    "stats": [("10", "Spiele"), ("69", "Lektionen"), ("731", "Level"), ("0 €", "kostenlos")],
     "final_title": "Eine Runde dauert eine Minute",
     "final_text": "Lade Zebra und spiel deine erste Runde.",
     "help": "Hilfe",
@@ -49,9 +49,9 @@ P["home"] = {
     "nav": "Start",
     "card": "",
     "title": "Zebra: Noten lesen lernen und Musiktheorie, kostenlose App für iPhone und iPad",
-    "description": "Zebra ist eine kostenlose App ohne Werbung und ohne Abo: Noten lesen lernen im Violin- und Bassschlüssel, Rhythmus, Gehörbildung und Musiktheorie. 10 Spiele, 69 Lektionen, 727 Level, für iPhone und iPad.",
+    "description": "Zebra ist eine kostenlose App ohne Werbung und ohne Abo: Noten lesen lernen im Violin- und Bassschlüssel, Rhythmus, Gehörbildung und Musiktheorie. 10 Spiele, 69 Lektionen, 731 Level, für iPhone und iPad.",
     "h1": "Spielerisch Noten lesen und Musiktheorie lernen",
-    "lead": "Zebra ist eine <strong>kostenlose</strong> App für iPhone und iPad, mit der du Noten lesen, Rhythmus und Musiktheorie lernst, fünf Minuten am Tag. Sie hat 10 Spiele, 69 Lektionen und 727 Level, im Violin- und im Bassschlüssel, auf dem Bildschirm oder auf deinem echten Klavier. Keine Werbung, kein Abo, kein Konto.",
+    "lead": "Zebra ist eine <strong>kostenlose</strong> App für iPhone und iPad, mit der du Noten lesen, Rhythmus und Musiktheorie lernst, fünf Minuten am Tag. Sie hat 10 Spiele, 69 Lektionen und 731 Level, im Violin- und im Bassschlüssel, auf dem Bildschirm oder auf deinem echten Klavier. Keine Werbung, kein Abo, kein Konto.",
     "shot": "03_jeux",
     "shot_alt": "Die Spiele von Zebra auf dem iPhone",
     "sections": [
@@ -256,7 +256,7 @@ P["ear"] = {
         ("So trainiert dich Zebra", """
 <ul>
 <li><strong>Gehörbildung</strong>: Du erkennst einen Ton oder einen Akkord nur am Klang.</li>
-<li><strong>Intervalle</strong>: Du lernst die Farbe jedes Intervalls, von der Sekunde bis zur Oktave.</li>
+<li><strong>Intervalle</strong>: Du lernst die Farbe jedes Intervalls, von der Sekunde bis zur Oktave. In vier Leveln schweigt das Notensystem bis zu deiner Antwort: Nur dein Gehör hilft dir.</li>
 <li><strong>Rhythmus nach Gehör</strong>: Du spielst einen gehörten Takt nach.</li>
 </ul>
 <p>Dur oder Moll, Terz oder Quinte: Dein Ohr lernt, dem Gehörten einen Namen zu geben.</p>"""),
@@ -410,7 +410,7 @@ P["faq"] = {
     "title": "Häufige Fragen zu Zebra, der kostenlosen App zum Notenlesen",
     "description": "Preis, Werbung, Geräte, Alter, Klavier, Sprachen, Daten: Antworten auf die Fragen zu Zebra, der kostenlosen App zum Noten lesen lernen auf iPhone und iPad.",
     "h1": "Häufige Fragen",
-    "lead": "Zebra ist eine kostenlose App für iPhone und iPad für Musiktheorie: Noten lesen, Rhythmus, Gehörbildung und Theorie, in 10 Spielen, 69 Lektionen und 727 Leveln. Hier die Antworten auf die häufigsten Fragen.",
+    "lead": "Zebra ist eine kostenlose App für iPhone und iPad für Musiktheorie: Noten lesen, Rhythmus, Gehörbildung und Theorie, in 10 Spielen, 69 Lektionen und 731 Leveln. Hier die Antworten auf die häufigsten Fragen.",
     "shot": "",
     "sections": [],
     "faq_title": "Die Antworten",
@@ -419,7 +419,7 @@ P["faq"] = {
         ("Brauche ich ein Konto?", "<p>Nein. Dein Fortschritt bleibt auf deinem Gerät und wird per iCloud synchronisiert, wenn du es nutzt.</p>"),
         ("Auf welchen Geräten läuft Zebra?", "<p>Auf iPhone und iPad ab iOS 17.6. Eine Android-Version gibt es noch nicht.</p>"),
         ("Ich fange bei null an. Ist das was für mich?", "<p>Ja. 69 kurze Lektionen beginnen bei der Klaviatur und dem Notensystem. Wähl beim ersten Start „Ich fange an“: Zebra zeigt dir ein Beispiel und öffnet dann die erste Lektion. Die ersten Level verlangen nur, eine weiße Taste zu benennen.</p>"),
-        ("Und wenn ich schon Noten lese?", "<p>Die Level gehen bis zu beiden Schlüsseln gemischt, Vorzeichen voller Kreuze und Bs, Vom-Blatt-Spiel im Takt und Gehörbildung. Es gibt 727 Level. Wähl beim ersten Start „Ich spiele schon“ oder „Ich spiele seit Jahren“: Du steigst weiter vorn ein, und die übersprungenen Level bleiben offen, du gewinnst sie, wann du willst.</p>"),
+        ("Und wenn ich schon Noten lese?", "<p>Die Level gehen bis zu beiden Schlüsseln gemischt, Vorzeichen voller Kreuze und Bs, Vom-Blatt-Spiel im Takt und Gehörbildung. Es gibt 731 Level. Wähl beim ersten Start „Ich spiele schon“ oder „Ich spiele seit Jahren“: Du steigst weiter vorn ein, und die übersprungenen Level bleiben offen, du gewinnst sie, wann du willst.</p>"),
         ("Was ist die Übung des Tages?", "<p>Runden, die Zebra für dich auswählt, in drei Schritten und etwa fünf Minuten. Du startest sie auf dem Startbildschirm, mit dem Widget „Deine Übung“ oder mit Siri: „Starte meine Zebra-Übung“. Es gibt sie ab deinem zweiten Tag. Am Ende sagt dir Zebra, was dich morgen erwartet.</p>"),
         ("Kosten „Deine kniffligen Noten“ etwas?", "<p>Nein, das ist kostenlos. Zebra merkt sich, welche Noten du in den Lese- und Klaviaturspielen am häufigsten verfehlst. Deine Übung des Tages lässt sie dich in einer Runde mit zwölf Fragen wiederholen. Neun richtige, und die Runde zählt für dein Tagesziel.</p>"),
         ("Kann ich mit beiden Händen spielen?", "<p>Ja. Das Spiel Mit beiden Händen hat zehn Stücke im Klaviersystem, von Bruder Jakob bis Stille Nacht, auf dem Bildschirm oder auf deinem Klavier per MIDI.</p>"),
@@ -496,3 +496,8 @@ P["privacy"] = {
 }
 
 C["pages"] = P
+
+# Noël 2026 : à retirer après le 31/12/2026 (avec XMAS_UNTIL dans build.py).
+# Affiché sur l'accueil seulement si LIVE_VERSION >= 1.25.1 et avant le 31/12/2026.
+C["xmas"] = ('Weihnachten in Zebra, bis zum 31. Dezember',
+    '<p>Spiel elf Weihnachtslieder in vier Etappen: Notennamen, Notensystem, Kreuze und Bes, dann beide Hände. Hol dir 2 Sterne bei jedem Lied einer Etappe, um die nächste zu öffnen. Du findest sie bis zum 31. Dezember auf dem Startbildschirm.</p>')

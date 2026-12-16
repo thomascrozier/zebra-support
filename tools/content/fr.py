@@ -12,7 +12,7 @@ C["ui"] = {
     "cta": "Télécharger",
     "badge_small": "Télécharger dans l'",
     "price_pill": "Gratuit · Sans pub · iPhone et iPad",
-    "updated": "Mis à jour le 11 décembre 2026",
+    "updated": "Mis à jour le 16 décembre 2026",
     "langs_label": "Langues",
     "topics_title": "Ce que tu peux apprendre avec Zebra",
     "faq_title": "Questions fréquentes",
@@ -24,7 +24,7 @@ C["ui"] = {
         ("Compte :", "aucun, rien à créer"),
         ("Appareils :", "iPhone et iPad, iOS 17.6 ou plus"),
         ("Langues :", "français, anglais, allemand, espagnol, italien"),
-        ("Contenu :", "10 jeux, 69 leçons, 727 niveaux, 20 airs connus"),
+        ("Contenu :", "10 jeux, 69 leçons, 731 niveaux, 20 airs connus"),
         ("Chaque jour :", "ta séance de cinq minutes environ"),
         ("Notes difficiles :", "Zebra te fait rejouer celles que tu rates, gratuit"),
         ("Piano :", "piano numérique ou clavier MIDI, en USB ou Bluetooth (facultatif)"),
@@ -33,7 +33,7 @@ C["ui"] = {
         ("Progression :", "synchronisée par iCloud"),
         ("Données personnelles :", "aucune ; statistiques anonymes, désactivables"),
     ],
-    "stats": [("10", "jeux"), ("69", "leçons"), ("727", "niveaux"), ("0 €", "gratuit")],
+    "stats": [("10", "jeux"), ("69", "leçons"), ("731", "niveaux"), ("0 €", "gratuit")],
     "final_title": "Une partie dure une minute",
     "final_text": "Télécharge Zebra et lance ta première partie.",
     "help": "Aide",
@@ -49,9 +49,9 @@ P["home"] = {
     "nav": "Accueil",
     "card": "",
     "title": "Zebra : apprendre le solfège et à lire les notes, appli gratuite",
-    "description": "Zebra est une appli gratuite, sans pub ni abonnement, pour apprendre à lire les notes en clé de sol et en clé de fa, le rythme, l'oreille et la théorie musicale. 10 jeux, 69 leçons, 727 niveaux, iPhone et iPad.",
+    "description": "Zebra est une appli gratuite, sans pub ni abonnement, pour apprendre à lire les notes en clé de sol et en clé de fa, le rythme, l'oreille et la théorie musicale. 10 jeux, 69 leçons, 731 niveaux, iPhone et iPad.",
     "h1": "Apprendre le solfège et à lire les notes en jouant",
-    "lead": "Zebra est une application <strong>gratuite</strong> pour iPhone et iPad qui t'apprend à lire les notes, le rythme et la théorie musicale, cinq minutes par jour. Elle propose 10 jeux, 69 leçons et 727 niveaux, en clé de sol et en clé de fa, sur l'écran ou sur ton vrai piano. Pas de pub, pas d'abonnement, pas de compte.",
+    "lead": "Zebra est une application <strong>gratuite</strong> pour iPhone et iPad qui t'apprend à lire les notes, le rythme et la théorie musicale, cinq minutes par jour. Elle propose 10 jeux, 69 leçons et 731 niveaux, en clé de sol et en clé de fa, sur l'écran ou sur ton vrai piano. Pas de pub, pas d'abonnement, pas de compte.",
     "shot": "03_jeux",
     "shot_alt": "Les jeux de Zebra sur iPhone",
     "sections": [
@@ -255,7 +255,7 @@ P["ear"] = {
         ("Comment Zebra t'y entraîne", """
 <ul>
 <li><strong>L'oreille</strong> : tu reconnais une note ou un accord rien qu'en l'écoutant.</li>
-<li><strong>Les intervalles</strong> : tu apprends la couleur de chaque intervalle, de la seconde à l'octave.</li>
+<li><strong>Les intervalles</strong> : tu apprends la couleur de chaque intervalle, de la seconde à l'octave. Dans quatre niveaux, la portée se tait jusqu'à ta réponse : seule ton oreille te guide.</li>
 <li><strong>Le rythme à l'oreille</strong> : tu rejoues une mesure entendue.</li>
 </ul>
 <p>Majeur ou mineur, tierce ou quinte : ton oreille finit par mettre un nom sur ce qu'elle entend.</p>"""),
@@ -409,7 +409,7 @@ P["faq"] = {
     "title": "Questions fréquentes sur Zebra, l'appli gratuite de solfège",
     "description": "Prix, publicité, appareils, âge, piano, langues, données : les réponses aux questions sur Zebra, l'appli gratuite pour apprendre le solfège et à lire les notes sur iPhone et iPad.",
     "h1": "Questions fréquentes",
-    "lead": "Zebra est une appli gratuite pour iPhone et iPad qui apprend le solfège : lire les notes, le rythme, l'oreille et la théorie, en 10 jeux, 69 leçons et 727 niveaux. Voici les réponses aux questions qu'on nous pose le plus.",
+    "lead": "Zebra est une appli gratuite pour iPhone et iPad qui apprend le solfège : lire les notes, le rythme, l'oreille et la théorie, en 10 jeux, 69 leçons et 731 niveaux. Voici les réponses aux questions qu'on nous pose le plus.",
     "shot": "",
     "sections": [],
     "faq_title": "Les réponses",
@@ -418,7 +418,7 @@ P["faq"] = {
         ("Faut-il créer un compte ?", "<p>Non. Ta progression reste sur ton appareil et se synchronise par iCloud si tu l'utilises.</p>"),
         ("Sur quels appareils fonctionne Zebra ?", "<p>Sur iPhone et iPad, avec iOS 17.6 ou plus. Il n'y a pas de version Android pour l'instant.</p>"),
         ("Je pars de zéro : est-ce pour moi ?", "<p>Oui. 69 leçons courtes partent du clavier du piano et de la portée. Au premier lancement, choisis « Je débute » : Zebra te montre un exemple, puis ouvre la première leçon. Les premiers niveaux demandent seulement de nommer une touche blanche.</p>"),
-        ("Et si je lis déjà la musique ?", "<p>Les niveaux montent jusqu'aux deux clés mélangées, aux armures chargées de dièses et de bémols, à la lecture à vue en mesure et à l'oreille. Il y a 727 niveaux. Au premier lancement, choisis « Je joue déjà » ou « Je joue depuis des années » : tu commences plus loin, et les niveaux sautés restent ouverts, à gagner quand tu veux.</p>"),
+        ("Et si je lis déjà la musique ?", "<p>Les niveaux montent jusqu'aux deux clés mélangées, aux armures chargées de dièses et de bémols, à la lecture à vue en mesure et à l'oreille. Il y a 731 niveaux. Au premier lancement, choisis « Je joue déjà » ou « Je joue depuis des années » : tu commences plus loin, et les niveaux sautés restent ouverts, à gagner quand tu veux.</p>"),
         ("Qu'est-ce que la séance du jour ?", "<p>Des parties choisies pour toi, en trois étapes et cinq minutes environ. Tu la lances depuis l'accueil, depuis le widget « Ta séance » ou en disant à Siri « Lance ma séance Zebra ». Elle apparaît dès ton deuxième jour. À la fin, Zebra te dit ce qui t'attend demain.</p>"),
         ("« Tes notes difficiles » est-il payant ?", "<p>Non, c'est gratuit. Zebra retient les notes que tu rates le plus dans les jeux de lecture et de clavier. Ta séance du jour te les fait rejouer en une partie de douze questions. Neuf justes, et elle compte pour ton objectif du jour.</p>"),
         ("Peut-on jouer à deux mains ?", "<p>Oui. Le jeu À deux mains propose dix morceaux sur la grande portée, de Frère Jacques à Douce nuit, sur l'écran ou sur ton piano branché en MIDI.</p>"),
@@ -495,3 +495,8 @@ P["privacy"] = {
 }
 
 C["pages"] = P
+
+# Noël 2026 : à retirer après le 31/12/2026 (avec XMAS_UNTIL dans build.py).
+# Affiché sur l'accueil seulement si LIVE_VERSION >= 1.25.1 et avant le 31/12/2026.
+C["xmas"] = ("C'est Noël dans Zebra, jusqu'au 31 décembre",
+    "<p>Joue onze chansons de fête en quatre étapes : le nom des notes, la portée, les dièses et les bémols, puis les deux mains. Gagne 2 étoiles à chaque chanson d'une étape pour ouvrir la suivante. Tu les trouves sur l'accueil jusqu'au 31 décembre.</p>")

@@ -36,13 +36,25 @@ PROVIDER_TOKEN = os.environ.get("ZEBRA_PT", "128360830")
 
 # Date de la dernière mise à jour du SITE (sitemap, données structurées) :
 # jamais une date à venir.
-UPDATED_ISO = "2026-12-11"
+UPDATED_ISO = "2026-12-16"
 # VERSION : celle dont on montre les captures. LIVE_VERSION : celle que
-# l'App Store sert vraiment (données structurées). À aligner le jour de la
-# sortie de la 1.25 (refusée une fois le 11/12/2026 ; l'App Store sert la 1.24).
+# l'App Store sert vraiment (données structurées). La 1.25 a été servie depuis
+# le 14/12/2026, la 1.25.1 depuis le 16/12/2026.
 VERSION = "1.25"
-LIVE_VERSION = "1.24"
+LIVE_VERSION = "1.25.1"
 MIN_IOS = "17.6"
+
+# Noël 2026 : à retirer après le 31/12/2026 (avec C["xmas"] dans chaque
+# tools/content/<langue>.py). L'encart de l'accueil n'apparaît que si l'App
+# Store sert la 1.25.1 (LIVE_VERSION) et si le build tourne au plus tard le
+# 31/12 : sinon il annoncerait un événement absent ou fini.
+XMAS_UNTIL = "2026-12-31"
+
+
+def xmas_on():
+    live = tuple(int(n) for n in LIVE_VERSION.split("."))
+    return live >= (1, 25, 1) and datetime.date.today().isoformat() <= XMAS_UNTIL
+
 
 # Captures de la version, iPhone 6,3 pouces, générées par scripts/app_store_assets.sh
 # dans le dépôt de l'app. Chemin relatif : les deux dépôts sont voisins.
@@ -225,7 +237,10 @@ def render(lang, key, C, ALL):
                     "".join('<div class="stat"><div class="num">%s</div><div class="lbl">%s</div></div>' % (
                         esc(n), esc(l)) for n, l in ui["stats"]))
 
-    for sec in P["sections"]:
+    sections = list(P["sections"])
+    if key == "home" and xmas_on() and "xmas" in C:  # Noël 2026 : à retirer après le 31/12/2026
+        sections.insert(0, C["xmas"])
+    for sec in sections:
         h2, content = sec[0], sec[1]
         extra = sec[2] if len(sec) > 2 else None
         inner = '<h2>%s</h2>%s' % (h2, content)

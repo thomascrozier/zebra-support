@@ -12,7 +12,7 @@ C["ui"] = {
     "cta": "Descargar",
     "badge_small": "Descárgalo en el",
     "price_pill": "Gratis · Sin anuncios · iPhone y iPad",
-    "updated": "Actualizado el 11 de diciembre de 2026",
+    "updated": "Actualizado el 16 de diciembre de 2026",
     "langs_label": "Idiomas",
     "topics_title": "Lo que puedes aprender con Zebra",
     "faq_title": "Preguntas frecuentes",
@@ -24,7 +24,7 @@ C["ui"] = {
         ("Cuenta:", "no hace falta"),
         ("Dispositivos:", "iPhone y iPad, iOS 17.6 o posterior"),
         ("Idiomas:", "español, inglés, francés, alemán, italiano"),
-        ("Contenido:", "10 juegos, 69 lecciones, 727 niveles, 20 melodías conocidas"),
+        ("Contenido:", "10 juegos, 69 lecciones, 731 niveles, 20 melodías conocidas"),
         ("Cada día:", "tu sesión, unos cinco minutos"),
         ("Notas difíciles:", "Zebra te hace repetir las que fallas, gratis"),
         ("Piano:", "piano digital o teclado MIDI, por USB o Bluetooth (opcional)"),
@@ -33,7 +33,7 @@ C["ui"] = {
         ("Progreso:", "sincronizado con iCloud"),
         ("Datos personales:", "ninguno; estadísticas anónimas que puedes desactivar"),
     ],
-    "stats": [("10", "juegos"), ("69", "lecciones"), ("727", "niveles"), ("0 €", "gratis")],
+    "stats": [("10", "juegos"), ("69", "lecciones"), ("731", "niveles"), ("0 €", "gratis")],
     "final_title": "Una partida dura un minuto",
     "final_text": "Descarga Zebra y juega tu primera partida.",
     "help": "Ayuda",
@@ -49,9 +49,9 @@ P["home"] = {
     "nav": "Inicio",
     "card": "",
     "title": "Zebra: aprender solfeo y a leer partituras, app gratis para iPhone y iPad",
-    "description": "Zebra es una app gratis, sin anuncios ni suscripción, para aprender a leer notas en clave de sol y clave de fa, ritmo, oído musical y teoría musical. 10 juegos, 69 lecciones, 727 niveles, para iPhone y iPad.",
+    "description": "Zebra es una app gratis, sin anuncios ni suscripción, para aprender a leer notas en clave de sol y clave de fa, ritmo, oído musical y teoría musical. 10 juegos, 69 lecciones, 731 niveles, para iPhone y iPad.",
     "h1": "Aprende solfeo y a leer partituras jugando",
-    "lead": "Zebra es una app <strong>gratis</strong> para iPhone y iPad que te enseña a leer notas, ritmo y teoría musical en cinco minutos al día. Tiene 10 juegos, 69 lecciones y 727 niveles, en clave de sol y en clave de fa, en la pantalla o en tu piano de verdad. Sin anuncios, sin suscripción, sin cuenta.",
+    "lead": "Zebra es una app <strong>gratis</strong> para iPhone y iPad que te enseña a leer notas, ritmo y teoría musical en cinco minutos al día. Tiene 10 juegos, 69 lecciones y 731 niveles, en clave de sol y en clave de fa, en la pantalla o en tu piano de verdad. Sin anuncios, sin suscripción, sin cuenta.",
     "shot": "03_jeux",
     "shot_alt": "Los juegos de Zebra en el iPhone",
     "sections": [
@@ -255,7 +255,7 @@ P["ear"] = {
         ("Cómo te entrena Zebra", """
 <ul>
 <li><strong>El oído</strong>: reconoces una nota o un acorde solo con escucharlo.</li>
-<li><strong>Los intervalos</strong>: aprendes el color de cada intervalo, de la segunda a la octava.</li>
+<li><strong>Los intervalos</strong>: aprendes el color de cada intervalo, de la segunda a la octava. En cuatro niveles el pentagrama calla hasta que respondes: solo te guía tu oído.</li>
 <li><strong>El ritmo de oído</strong>: repites un compás que has escuchado.</li>
 </ul>
 <p>Mayor o menor, tercera o quinta: tu oído aprende a poner nombre a lo que escucha.</p>"""),
@@ -409,7 +409,7 @@ P["faq"] = {
     "title": "Preguntas frecuentes sobre Zebra, la app gratis de solfeo",
     "description": "Precio, anuncios, dispositivos, edad, piano, idiomas, datos: respuestas a las preguntas sobre Zebra, la app gratis para aprender solfeo y a leer partituras en iPhone y iPad.",
     "h1": "Preguntas frecuentes",
-    "lead": "Zebra es una app gratis para iPhone y iPad para aprender solfeo: leer notas, ritmo, oído y teoría, con 10 juegos, 69 lecciones y 727 niveles. Estas son las respuestas a lo que más nos preguntan.",
+    "lead": "Zebra es una app gratis para iPhone y iPad para aprender solfeo: leer notas, ritmo, oído y teoría, con 10 juegos, 69 lecciones y 731 niveles. Estas son las respuestas a lo que más nos preguntan.",
     "shot": "",
     "sections": [],
     "faq_title": "Las respuestas",
@@ -418,7 +418,7 @@ P["faq"] = {
         ("¿Hay que crear una cuenta?", "<p>No. Tu progreso se queda en tu dispositivo y se sincroniza con iCloud si lo usas.</p>"),
         ("¿En qué dispositivos funciona Zebra?", "<p>En iPhone y iPad con iOS 17.6 o posterior. Todavía no hay versión para Android.</p>"),
         ("Empiezo desde cero. ¿Es para mí?", "<p>Sí. 69 lecciones cortas empiezan por el teclado del piano y el pentagrama. La primera vez, elige «Empiezo»: Zebra te enseña un ejemplo y luego abre la primera lección. Los primeros niveles solo piden nombrar una tecla blanca.</p>"),
-        ("¿Y si ya leo música?", "<p>Los niveles llegan hasta las dos claves mezcladas, armaduras llenas de sostenidos y bemoles, lectura a primera vista a tiempo y oído. Hay 727 niveles. La primera vez, elige «Ya toco» o «Toco desde hace años»: empiezas más adelante, y los niveles que te saltas siguen abiertos, para ganarlos cuando quieras.</p>"),
+        ("¿Y si ya leo música?", "<p>Los niveles llegan hasta las dos claves mezcladas, armaduras llenas de sostenidos y bemoles, lectura a primera vista a tiempo y oído. Hay 731 niveles. La primera vez, elige «Ya toco» o «Toco desde hace años»: empiezas más adelante, y los niveles que te saltas siguen abiertos, para ganarlos cuando quieras.</p>"),
         ("¿Qué es la sesión del día?", "<p>Partidas elegidas para ti, en tres etapas y unos cinco minutos. La empiezas desde el inicio, desde el widget «Tu sesión» o diciéndole a Siri «Empieza mi sesión de Zebra». Aparece desde tu segundo día. Al final, Zebra te dice qué te espera mañana.</p>"),
         ("¿«Tus notas difíciles» es de pago?", "<p>No, es gratis. Zebra recuerda las notas que más fallas en los juegos de lectura y de teclado. Tu sesión del día te las hace repetir en una partida de doce preguntas. Con nueve aciertos, cuenta para tu objetivo del día.</p>"),
         ("¿Se puede tocar a dos manos?", "<p>Sí. El juego A dos manos tiene diez piezas en el gran pentagrama, de Martinillo a Noche de paz, en la pantalla o en tu piano conectado por MIDI.</p>"),
@@ -495,3 +495,8 @@ P["privacy"] = {
 }
 
 C["pages"] = P
+
+# Noël 2026 : à retirer après le 31/12/2026 (avec XMAS_UNTIL dans build.py).
+# Affiché sur l'accueil seulement si LIVE_VERSION >= 1.25.1 et avant le 31/12/2026.
+C["xmas"] = ('La Navidad en Zebra, hasta el 31 de diciembre',
+    '<p>Toca once villancicos en cuatro etapas: el nombre de las notas, el pentagrama, los sostenidos y bemoles, y las dos manos. Consigue 2 estrellas en cada canción de una etapa para abrir la siguiente. Los encuentras en el inicio hasta el 31 de diciembre.</p>')

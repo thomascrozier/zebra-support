@@ -12,7 +12,7 @@ C["ui"] = {
     "cta": "Get the app",
     "badge_small": "Download on the",
     "price_pill": "Free · No ads · iPhone & iPad",
-    "updated": "Updated December 11, 2026",
+    "updated": "Updated December 16, 2026",
     "langs_label": "Languages",
     "topics_title": "What you can learn with Zebra",
     "faq_title": "Frequently asked questions",
@@ -24,7 +24,7 @@ C["ui"] = {
         ("Account:", "none needed"),
         ("Devices:", "iPhone and iPad, iOS 17.6 or later"),
         ("Languages:", "English, French, German, Spanish, Italian"),
-        ("Content:", "10 games, 69 lessons, 727 levels, 20 well-known tunes"),
+        ("Content:", "10 games, 69 lessons, 731 levels, 20 well-known tunes"),
         ("Every day:", "your session, about five minutes"),
         ("Tricky notes:", "Zebra has you replay the ones you miss, free"),
         ("Piano:", "digital piano or MIDI keyboard, USB or Bluetooth (optional)"),
@@ -33,7 +33,7 @@ C["ui"] = {
         ("Progress:", "synced with iCloud"),
         ("Personal data:", "none; anonymous statistics you can turn off"),
     ],
-    "stats": [("10", "games"), ("69", "lessons"), ("727", "levels"), ("$0", "free")],
+    "stats": [("10", "games"), ("69", "lessons"), ("731", "levels"), ("$0", "free")],
     "final_title": "A round takes one minute",
     "final_text": "Download Zebra and play your first round.",
     "help": "Help",
@@ -49,9 +49,9 @@ P["home"] = {
     "nav": "Home",
     "card": "",
     "title": "Zebra: free app to learn to read music and music theory, for iPhone and iPad",
-    "description": "Zebra is a free app with no ads and no subscription to learn to read music in treble and bass clef, rhythm, ear training and music theory. 10 games, 69 lessons, 727 levels, for iPhone and iPad.",
+    "description": "Zebra is a free app with no ads and no subscription to learn to read music in treble and bass clef, rhythm, ear training and music theory. 10 games, 69 lessons, 731 levels, for iPhone and iPad.",
     "h1": "Learn to read music and music theory by playing",
-    "lead": "Zebra is a <strong>free</strong> iPhone and iPad app that teaches you to read music, rhythm and music theory in five minutes a day. It has 10 games, 69 lessons and 727 levels, in treble and bass clef, on screen or on your real piano. No ads, no subscription, no account.",
+    "lead": "Zebra is a <strong>free</strong> iPhone and iPad app that teaches you to read music, rhythm and music theory in five minutes a day. It has 10 games, 69 lessons and 731 levels, in treble and bass clef, on screen or on your real piano. No ads, no subscription, no account.",
     "shot": "03_jeux",
     "shot_alt": "Zebra's games on iPhone",
     "sections": [
@@ -255,7 +255,7 @@ P["ear"] = {
         ("How Zebra trains you", """
 <ul>
 <li><strong>Ear training</strong>: name a note or a chord just by listening.</li>
-<li><strong>Intervals</strong>: learn the color of every interval, from the second to the octave.</li>
+<li><strong>Intervals</strong>: learn the color of every interval, from the second to the octave. In four levels the staff stays silent until you answer: only your ear tells you.</li>
 <li><strong>Rhythm by ear</strong>: play back a bar you hear.</li>
 </ul>
 <p>Major or minor, third or fifth: your ear learns to put a name on what it hears.</p>"""),
@@ -409,7 +409,7 @@ P["faq"] = {
     "title": "Frequently asked questions about Zebra, the free music theory app",
     "description": "Price, ads, devices, age, piano, languages, data: answers to questions about Zebra, the free app to learn music theory and read music on iPhone and iPad.",
     "h1": "Frequently asked questions",
-    "lead": "Zebra is a free iPhone and iPad app that teaches music theory: reading notes, rhythm, ear training and theory, through 10 games, 69 lessons and 727 levels. Here are answers to the questions we get most.",
+    "lead": "Zebra is a free iPhone and iPad app that teaches music theory: reading notes, rhythm, ear training and theory, through 10 games, 69 lessons and 731 levels. Here are answers to the questions we get most.",
     "shot": "",
     "sections": [],
     "faq_title": "Answers",
@@ -418,7 +418,7 @@ P["faq"] = {
         ("Do I need an account?", "<p>No. Your progress stays on your device and syncs with iCloud if you use it.</p>"),
         ("Which devices does Zebra run on?", "<p>iPhone and iPad, with iOS 17.6 or later. There's no Android version yet.</p>"),
         ("I'm a complete beginner. Is it for me?", "<p>Yes. 69 short lessons start from the piano keyboard and the staff. The first time, pick \"I'm starting out\": Zebra shows you an example, then opens the first lesson. The first levels only ask you to name a white key.</p>"),
-        ("What if I already read music?", "<p>The levels go up to both clefs mixed, key signatures full of sharps and flats, sight reading in time and ear training. There are 727 levels. The first time, pick \"I already play\" or \"I've played for years\": you start further in, and the levels you skip stay open, ready to win whenever you like.</p>"),
+        ("What if I already read music?", "<p>The levels go up to both clefs mixed, key signatures full of sharps and flats, sight reading in time and ear training. There are 731 levels. The first time, pick \"I already play\" or \"I've played for years\": you start further in, and the levels you skip stay open, ready to win whenever you like.</p>"),
         ("What is the daily session?", "<p>Rounds picked for you, in three steps and about five minutes. Start it from the home screen, from the \"Your session\" widget, or by asking Siri to \"Start my Zebra session\". It shows up from your second day. At the end, Zebra tells you what's waiting tomorrow.</p>"),
         ("Do I have to pay for Your tricky notes?", "<p>No, it's free. Zebra remembers the notes you miss most in the reading and keyboard games. Your daily session has you replay them in a round of twelve questions. Get nine right and it counts toward your daily goal.</p>"),
         ("Can I play with both hands?", "<p>Yes. The Both Hands game has ten pieces on the grand staff, from Frère Jacques to Silent Night, on screen or on your piano over MIDI.</p>"),
@@ -495,3 +495,8 @@ P["privacy"] = {
 }
 
 C["pages"] = P
+
+# Noël 2026 : à retirer après le 31/12/2026 (avec XMAS_UNTIL dans build.py).
+# Affiché sur l'accueil seulement si LIVE_VERSION >= 1.25.1 et avant le 31/12/2026.
+C["xmas"] = ('Christmas in Zebra, until December 31',
+    "<p>Play eleven holiday songs in four stages: note names, the staff, sharps and flats, then both hands. Earn 2 stars on every song of a stage to open the next one. You'll find them on the home screen until December 31.</p>")
