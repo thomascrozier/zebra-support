@@ -36,7 +36,7 @@ PROVIDER_TOKEN = os.environ.get("ZEBRA_PT", "128360830")
 
 # Date de la dernière mise à jour du SITE (sitemap, données structurées) :
 # jamais une date à venir.
-UPDATED_ISO = "2026-12-16"
+UPDATED_ISO = "2026-12-18"
 # VERSION : celle dont on montre les captures. LIVE_VERSION : celle que
 # l'App Store sert vraiment (données structurées). La 1.25 a été servie depuis
 # le 14/12/2026, la 1.25.1 depuis le 16/12/2026.
@@ -74,10 +74,16 @@ STORE_CC = {"en": "us", "fr": "fr", "de": "de", "es": "es", "it": "it"}
 OG_LOCALE = {"en": "en_US", "fr": "fr_FR", "de": "de_DE", "es": "es_ES", "it": "it_IT"}
 
 # Les pages, dans l'ordre du menu. Chaque langue donne son adresse (slug).
-PAGE_KEYS = ["home", "read", "bass", "piano", "rhythm", "ear", "theory", "kids", "midi", "teachers", "faq", "support", "privacy"]
+# Les profs juste après l'accueil : sur téléphone, la fin du menu ne se voit pas
+# sans faire défiler (Thomas, 18/12/2026 : « elle est dure à trouver »).
+PAGE_KEYS = ["home", "teachers", "read", "bass", "piano", "rhythm", "ear", "theory", "kids", "midi", "faq", "support", "privacy"]
 # Les pages du menu ; Support et Confidentialité sont dans le pied de page.
 NAV_KEYS = [k for k in PAGE_KEYS if k not in ("support", "privacy")]
 LEGAL_KEYS = ("support", "privacy")
+# La notion déjà choisie dans l'outil des profs quand on y vient d'une page :
+# groupe et premier niveau, lus dans tools/notions.json.
+TEACHER_NOTION = {"home": "", "read": "note_reading-1", "bass": "note_reading-28", "piano": "melodies-17",
+                  "rhythm": "rhythm-1", "ear": "ear-1", "theory": "scales-1", "kids": "keyboard-1"}
 
 APPLE_SVG = ('<svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>')
 
@@ -220,22 +226,29 @@ def render(lang, key, C, ALL):
             langs_label=esc(ui["langs_label"]), app_id=APP_ID, globe=GLOBE_SVG,
             lang_current=esc(ui["lang_name"]))
     # En-tête de la page : la question en titre, la réponse tout de suite.
+    # La page des profs montre son outil à la place de la capture et du bouton
+    # App Store (il reste dans l'en-tête et en bas de page).
+    tool = key == "teachers"
     hero_shot = shot(lang, P["shot"], P.get("shot_alt", P["h1"])) if P.get("shot") else ""
-    body.append('<section class="hero"><div class="wrap hero-grid"><div>')
+    if tool:
+        hero_shot = teacher_links_html(lang, C)
+    body.append('<section class="hero"><div class="wrap hero-grid%s"><div>' % (" hero-tool" if tool else ""))
     if key != "home":
         body.append('<p class="crumbs"><a href="%s">Zebra</a> › %s</p>' % (
             page_path(lang, "home", C), esc(P["nav"])))
     body.append('<h1>%s</h1>' % P["h1"])
     body.append('<p class="lead">%s</p>' % P["lead"])
-    body.append('<div class="pill-row">%s<span class="price-pill">%s</span></div>' % (
-        badge(lang, C, campaign), esc(ui["price_pill"])))
-    body.append('<p class="updated">%s</p>' % esc(ui["updated"]))
+    if not tool:
+        body.append('<div class="pill-row">%s<span class="price-pill">%s</span></div>' % (
+            badge(lang, C, campaign), esc(ui["price_pill"])))
+        body.append('<p class="updated">%s</p>' % esc(ui["updated"]))
     body.append('</div>%s</div></section>' % hero_shot)
 
     if key == "home":
         body.append('<section class="tight"><div class="wrap"><div class="stats">%s</div></div></section>' %
                     "".join('<div class="stat"><div class="num">%s</div><div class="lbl">%s</div></div>' % (
                         esc(n), esc(l)) for n, l in ui["stats"]))
+        body.append(teacher_band_html(lang, key, C))
 
     sections = list(P["sections"])
     if key == "home" and xmas_on() and "xmas" in C:  # Noël 2026 : à retirer après le 31/12/2026
@@ -245,7 +258,8 @@ def render(lang, key, C, ALL):
         extra = sec[2] if len(sec) > 2 else None
         inner = '<h2>%s</h2>%s' % (h2, content)
         if extra:
-            inner = '<div class="split"><div>%s</div>%s</div>' % (inner, shot(lang, extra[0], extra[1]))
+            inner = '<div class="split%s"><div>%s</div>%s</div>' % (
+                " mid" if tool else "", inner, shot(lang, extra[0], extra[1]))
         # Les leçons (pages de notion) sont des cartes, comme dans l'app.
         cls = "wrap prose lesson" if key not in ("home", "faq") and "[[fig:" in content else "wrap prose"
         body.append('<section><div class="%s">%s</div></section>' % (cls, inner))
@@ -261,15 +275,19 @@ def render(lang, key, C, ALL):
         body.append('<section><div class="wrap"><h2 class="sec-title">%s</h2><div class="topics">%s</div></div></section>' % (
             esc(ui["topics_title"]), cards))
 
+    if key != "home" and key in TEACHER_NOTION:
+        body.append(teacher_band_html(lang, key, C))
+
     faq = P.get("faq", [])
     if faq:
         items = "".join('<details%s><summary>%s</summary><div>%s</div></details>' % (
-            " open" if i == 0 else "", esc(q), a) for i, (q, a) in enumerate(faq))
+            " open" if i == 0 and not tool else "", esc(q), a) for i, (q, a) in enumerate(faq))
         body.append('<section><div class="wrap prose"><h2>%s</h2><div class="faq">%s</div></div></section>' % (
             esc(P.get("faq_title", ui["faq_title"])), items))
 
-    body.append('<section><div class="wrap prose"><h2>%s</h2><ul class="facts">%s</ul></div></section>' % (
-        esc(ui["facts_title"]), facts))
+    if not tool:
+        body.append('<section><div class="wrap prose"><h2>%s</h2><ul class="facts">%s</ul></div></section>' % (
+            esc(ui["facts_title"]), facts))
 
     if key == "home" and lang == "en":
         # Les anciennes adresses (#privacy, #support) mènent aux nouvelles pages.
@@ -277,7 +295,8 @@ def render(lang, key, C, ALL):
                     'else if(h==="#support"||h==="#contact")location.replace("/support/");})();</script>')
 
     body.append('<section><div class="final"><h2>%s</h2><p>%s</p>%s</div></section>' % (
-        esc(ui["final_title"]), esc(ui["final_text"]), badge(lang, C, campaign + "-bas")))
+        esc(P.get("final_title", ui["final_title"])), esc(P.get("final_text", ui["final_text"])),
+        badge(lang, C, campaign + "-bas")))
 
     jsonld = app_jsonld(lang, C, url) + "\n" + brand_jsonld(lang)
     if key != "home":
@@ -331,26 +350,18 @@ def reviews_html(lang):
 
 
 def with_figures(text, lang):
-    """Remplace chaque [[fig:nom]] par son dessin (tools/music.py), et
-    [[teacher_links]] par le générateur de liens de la page des profs."""
+    """Remplace chaque [[fig:nom]] par son dessin (tools/music.py)."""
     import re
-    text = text.replace("[[teacher_links]]", teacher_links_html(lang))
     return re.sub(r"\[\[fig:([a-z_]+)\]\]", lambda m: music.figure(m.group(1), lang), text)
 
 
-# Le générateur de liens pour les profs : un groupe et un niveau donnent
+# L'outil des profs : une notion donne
 # https://zebra-musicapp.com/group/?id=<groupe>&level=<n>, que l'app (1.24 et
 # plus) ouvre à ce niveau si l'élève l'a déjà atteint, sinon là où il en est.
-# Les noms des groupes sont lus dans assets/link.js (recopiés du String Catalog).
-LINKS_UI = {
-    "fr": ("Le jeu", "Le niveau", "Copier le lien", "Copié !"),
-    "en": ("Game", "Level", "Copy link", "Copied!"),
-    "de": ("Spiel", "Level", "Link kopieren", "Kopiert!"),
-    "es": ("El juego", "El nivel", "Copiar el enlace", "¡Copiado!"),
-    "it": ("Il gioco", "Il livello", "Copia il link", "Copiato!"),
-}
-
-
+# Un jeu encore fermé chez l'élève ne s'ouvre pas.
+# Les noms des groupes sont lus dans assets/link.js (recopiés du String Catalog),
+# les notions dans tools/notions.json : les paliers de l'app, avec leur premier
+# niveau (GroupTier.firstLevel, figé) et leur nom (group_tier_<groupe>_<n>).
 def group_names():
     import re
     src = open(os.path.join(ROOT, "assets", "link.js"), encoding="utf-8").read()
@@ -362,20 +373,48 @@ def group_names():
     return out
 
 
-def teacher_links_html(lang):
-    game, level, copy, copied = LINKS_UI[lang]
-    options = "".join('<option value="%s">%s</option>' % (gid, esc(names.get(lang, names["en"])))
-                      for gid, names in group_names())
-    return ('<div class="linkmaker" data-copied="%s"><label>%s<select name="group">%s</select></label>'
-            '<label>%s<input name="level" type="number" min="1" max="200" value="1" inputmode="numeric"></label>'
-            '<output></output><button type="button" class="contact-btn">%s</button></div>'
-            '<script>(function(){var b=document.currentScript.previousElementSibling;'
-            'var g=b.querySelector("select"),l=b.querySelector("input"),o=b.querySelector("output"),c=b.querySelector("button");'
-            'function u(){var n=Math.max(1,parseInt(l.value,10)||1);o.textContent="https://zebra-musicapp.com/group/?id="+g.value+"&level="+n;}'
-            'g.addEventListener("change",u);l.addEventListener("input",u);u();'
-            'c.addEventListener("click",function(){var t=c.textContent;'
-            'if(navigator.clipboard){navigator.clipboard.writeText(o.textContent).then(function(){c.textContent=b.dataset.copied;setTimeout(function(){c.textContent=t;},1500);});}});'
-            '})();</script>') % (esc(copied), esc(game), options, esc(level), esc(copy))
+def teacher_links_html(lang, C):
+    ui = C["teacher_tool"]
+    with open(os.path.join(ROOT, "tools", "notions.json"), encoding="utf-8") as fh:
+        notions = json.load(fh)
+    names = dict(group_names())
+    if set(names) != set(notions):
+        sys.exit("notions.json et link.js n'ont pas les mêmes groupes")
+    options = "".join('<optgroup label="%s">%s</optgroup>' % (
+        esc(names[gid][lang]),
+        "".join('<option value="%s-%d">%s</option>' % (gid, n["level"], esc(n[lang])) for n in tiers))
+        for gid, tiers in notions.items())
+    return ('<div class="linkmaker" data-copied="%s"><label>%s<select name="notion">%s</select></label>'
+            '<output><strong></strong><span></span></output>'
+            '<div class="actions"><button type="button" class="contact-btn copy">%s</button>'
+            '<button type="button" class="contact-btn send" hidden>%s</button></div><p>%s</p></div>%s') % (
+        esc(ui["copied"]), esc(ui["label"]), options, esc(ui["copy"]), esc(ui["send"]), ui["note"], TEACHER_JS)
+
+
+# Une adresse « …/professeurs/#note_reading-28 » arrive avec sa notion choisie.
+TEACHER_JS = """<script>(function(){var b=document.currentScript.previousElementSibling;
+var s=b.querySelector("select"),n=b.querySelector("output strong"),a=b.querySelector("output span"),c=b.querySelector(".copy"),p=b.querySelector(".send");
+function show(){var o=s.options[s.selectedIndex],v=s.value.split("-");n.textContent=o.parentNode.label+" · "+o.textContent;
+a.textContent="https://zebra-musicapp.com/group/?id="+v[0]+"&level="+v[1];}
+function fromHash(){var h=location.hash.slice(1);for(var i=0;i<s.options.length;i++)if(s.options[i].value===h){s.selectedIndex=i;show();b.scrollIntoView({block:"center"});return;}}
+s.addEventListener("change",show);show();fromHash();window.addEventListener("hashchange",fromHash);
+function select(){var r=document.createRange();r.selectNodeContents(a);var g=getSelection();g.removeAllRanges();g.addRange(r);}
+var label=c.textContent;
+c.addEventListener("click",function(){if(!navigator.clipboard){select();return;}
+navigator.clipboard.writeText(a.textContent).then(function(){c.textContent=b.dataset.copied;setTimeout(function(){c.textContent=label;},1500);},select);});
+if(navigator.share){p.hidden=false;p.addEventListener("click",function(){navigator.share({text:n.textContent,url:a.textContent}).catch(function(){});});}
+})();</script>"""
+
+
+def teacher_band_html(lang, key, C):
+    """« Tu es prof ? » : mène à l'outil, avec la notion de la page choisie."""
+    question, action = C["teacher_tool"]["band"]
+    notion = TEACHER_NOTION[key]
+    return ('<section class="tight"><div class="wrap%s"><a class="teacher-band" href="%s%s">'
+            '<span><strong>%s</strong> %s</span><svg viewBox="0 0 8 14" width="8" height="14" aria-hidden="true">'
+            '<path d="M1 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div></section>') % (
+        "" if key == "home" else " prose", page_path(lang, "teachers", C), "#" + notion if notion else "",
+        esc(question), esc(action))
 
 
 GLOBE_SVG = ('<svg class="globe" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" '
@@ -535,12 +574,22 @@ section{padding:36px 16px}
 .halo.lit{opacity:.45}
 .lesson-fig svg[data-seg]{border-radius:10px;transition:box-shadow .15s,background-color .15s}
 .lesson-fig svg.is-now{box-shadow:0 0 0 2px var(--accent);background:#FFF1E4}
-.linkmaker{display:grid;grid-template-columns:1fr 140px;gap:12px;align-items:end;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin:14px 0}
-.linkmaker label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
-.linkmaker label,.linkmaker select,.linkmaker input{min-width:0;width:100%}
-.linkmaker select,.linkmaker input{font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
-.linkmaker output{grid-column:1/-1;font-family:ui-monospace,Menlo,monospace;font-size:14px;background:var(--bg-2);border-radius:10px;padding:10px;overflow-wrap:anywhere}
-.linkmaker button{grid-column:1/-1;justify-self:start;border:0;cursor:pointer;font:inherit;font-weight:700}
+.hero-tool{grid-template-columns:1fr 1fr}
+.linkmaker{display:grid;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;min-width:0}
+.linkmaker label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:17px;min-width:0}
+.linkmaker select{font:inherit;font-weight:400;font-size:17px;width:100%;min-width:0;padding:11px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text)}
+.linkmaker output{display:block;background:var(--bg-2);border-radius:10px;padding:10px 12px;overflow-wrap:anywhere}
+.linkmaker output strong{display:block;font-size:16px}
+.linkmaker output span{font-size:14px;color:var(--muted)}
+.linkmaker .actions{display:flex;flex-wrap:wrap;gap:10px}
+.linkmaker button{border:1px solid var(--accent);cursor:pointer;font:inherit;font-weight:700}
+.linkmaker button[hidden]{display:none}
+.linkmaker .send{background:var(--card);color:var(--accent)}
+.linkmaker .send:hover{background:#FFF1E4;color:var(--accent)}
+.linkmaker p{margin:0;font-size:15px;color:var(--muted)}
+.teacher-band{display:flex;align-items:center;justify-content:space-between;gap:14px;background:#FFF1E4;border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;color:var(--text);font-size:17px;text-decoration:none}
+.teacher-band:hover{border-color:var(--accent);color:var(--text)}
+.teacher-band svg{flex:none;color:var(--accent)}
 .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .review{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
 .review .stars{color:#F5A300;font-size:18px;letter-spacing:2px}
@@ -549,6 +598,7 @@ section{padding:36px 16px}
 .review figcaption{color:var(--muted);font-size:14px}
 .reviews-more{margin:12px 0 0}
 .split{display:grid;grid-template-columns:1fr 240px;gap:32px;align-items:start}
+.split.mid{align-items:center}
 .topics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .topic{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;color:var(--text);text-decoration:none}
 .topic:hover{border-color:var(--accent);color:var(--text)}
@@ -575,9 +625,9 @@ footer.site{border-top:1px solid var(--line);padding:28px 16px;color:var(--muted
 .foot-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:14px}
 .foot-cols strong{color:var(--text)}
 .foot-cols a{display:block;padding:2px 0}
-@media (max-width:860px){.reviews{grid-template-columns:1fr}.hero-grid,.split{grid-template-columns:1fr;gap:20px}.hero h1{font-size:31px}.lead{font-size:18px}.topics{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.shot img{max-width:210px}.foot-cols{grid-template-columns:1fr 1fr}.rcards{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:860px){.reviews{grid-template-columns:1fr}.hero-grid,.split{grid-template-columns:minmax(0,1fr);gap:20px}.hero h1{font-size:31px}.lead{font-size:18px}.topics{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.shot img{max-width:210px}.foot-cols{grid-template-columns:1fr 1fr}.rcards{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:900px){.topnav{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}.topnav-inner{padding-right:40px}}
-@media (max-width:560px){.linkmaker{grid-template-columns:1fr}.prose th,.prose td{padding:8px;font-size:15px;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}.topics,.facts{grid-template-columns:1fr}.prose h2,.sec-title{font-size:23px}.brand span{display:none}.lesson{padding:16px}.rcards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.prose th,.prose td{padding:8px;font-size:15px;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}.topics,.facts{grid-template-columns:1fr}.prose h2,.sec-title{font-size:23px}.brand span{display:none}.lesson{padding:16px}.rcards{grid-template-columns:repeat(2,1fr)}}
 """
 
 
@@ -703,8 +753,11 @@ def main():
         C["footer_html"] = footer_html(lang, C, ALL)
         for key in PAGE_KEYS:
             written.append(write(page_path(lang, key, C), render(lang, key, C, ALL)))
+    # Calculé AVANT d'ouvrir le fichier : l'ouvrir en écriture le vide, et les
+    # dates des pages inchangées se perdaient.
+    xml = sitemap(ALL)
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as fh:
-        fh.write(sitemap(ALL))
+        fh.write(xml)
     with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as fh:
         fh.write(ROBOTS)
     print("%d pages, sitemap.xml, robots.txt" % len(written))

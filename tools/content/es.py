@@ -12,7 +12,7 @@ C["ui"] = {
     "cta": "Descargar",
     "badge_small": "Descárgalo en el",
     "price_pill": "Gratis · Sin anuncios · iPhone y iPad",
-    "updated": "Actualizado el 16 de diciembre de 2026",
+    "updated": "Actualizado el 18 de diciembre de 2026",
     "langs_label": "Idiomas",
     "topics_title": "Lo que puedes aprender con Zebra",
     "faq_title": "Preguntas frecuentes",
@@ -96,7 +96,7 @@ P["home"] = {
 <li>Quien aprende piano, guitarra, violín, un instrumento de metal o canto, con profesor o por su cuenta, y quiere por fin leer lo que toca.</li>
 <li>Quien encuentra un piano bajo el árbol y quiere aprender a <a href="/es/partitura-de-piano/">leer una partitura a dos manos</a>.</li>
 <li>Madres y padres que buscan un <a href="/es/solfeo-para-ninos/">juego de solfeo sin anuncios para sus hijos</a>.</li>
-<li>Profesores que buscan ejercicios para poner entre clases.</li>
+<li>Profesores que quieren <a href="/es/profesores/">enviar un ejercicio a sus alumnos</a> entre clases.</li>
 </ul>"""),
     ],
     "faq": [
@@ -428,13 +428,52 @@ P["faq"] = {
         ("¿Do re mi o C D E?", "<p>Las dos. Elige la notación en los ajustes de Zebra.</p>"),
         ("¿En qué idiomas?", "<p>Español, inglés, francés, alemán e italiano.</p>"),
         ("¿Zebra funciona sin internet?", "<p>Sí, todo funciona sin conexión.</p>"),
-        ("¿Sirve Zebra para un profesor?", "<p>Sí: los alumnos repasan entre clases, y el reto diario, el mismo para todos, se comparte con un enlace para comparar puntuaciones.</p>"),
+        ("¿Sirve Zebra para un profesor?", "<p>Sí: los alumnos repasan entre clases, y el reto diario, el mismo para todos, se comparte con un enlace para comparar puntuaciones. También puedes <a href='/es/profesores/'>enviarles un ejercicio concreto</a>.</p>"),
         ("¿Qué datos recoge Zebra?", "<p>Ningún dato personal. Zebra envía estadísticas anónimas, sin nombre ni identificador: los días en que se abre la app y algunos pasos superados. Puedes desactivarlas en los Ajustes de Zebra. Si lo permites en los ajustes de tu dispositivo, Apple también comparte estadísticas anónimas y agregadas.</p>"),
         ("¿Cómo contacto con Zebra?", "<p>Por correo en <a href=\"mailto:zebra.music@outlook.fr\">zebra.music@outlook.fr</a>.</p>"),
     ],
 }
 
-P["teachers"] = {'slug': 'profesores', 'nav': 'Profesores', 'card': 'Que tus alumnos practiquen entre clases, y enviarles un ejercicio concreto.', 'title': 'Zebra para profesores de música y lenguaje musical | App gratis', 'description': 'Una app gratis, sin anuncios ni cuenta, para que tus alumnos practiquen solfeo entre clases: lectura de notas, ritmo, oído y teoría. Y enlaces que abren un ejercicio concreto.', 'h1': 'Zebra para profesores', 'lead': 'Zebra es una app <strong>gratis</strong> para iPhone y iPad con la que tus alumnos practican entre clases lo que les enseñas: lectura de notas, ritmo, oído y teoría. Sin anuncios, sin compras, sin cuenta y sin rastreo: puedes recomendarla a toda una clase.', 'shot': '', 'sections': [('Lo que practican tus alumnos', '\n<table><tr><th>Área</th><th>En Zebra</th></tr>\n<tr><td>Lectura de notas</td><td>Clave de sol, clave de fa, las dos juntas; sostenidos, bemoles, becuadros y armaduras; lectura a primera vista a tiempo, con silencios, puntillos y ligaduras; el gran pentagrama a dos manos (diez piezas)</td></tr>\n<tr><td>Ritmo</td><td>De la redonda a la semicorchea, los silencios, el puntillo, la ligadura, 2/4, 3/4 y 4/4; dictado rítmico</td></tr>\n<tr><td>Oído</td><td>Notas, intervalos y acordes de oído</td></tr>\n<tr><td>Teoría</td><td>Intervalos, escalas mayores y menores (natural, armónica, melódica), grados de la escala, armaduras, acordes de tres sonidos (mayores, menores, disminuidos, aumentados) y sus inversiones</td></tr>\n<tr><td>Teclado</td><td>Situar las notas en el teclado; tocar en un piano digital por MIDI</td></tr></table>\n<p>Cada juego sube por niveles pequeños, de las teclas blancas a las armaduras cargadas. 69 lecciones cortas explican cada tema antes de jugar.</p>'), ('Entre clase y clase', '\n<ul>\n<li><strong>Cinco minutos al día</strong>: una partida dura un minuto, y cinco partidas ganadas cumplen el objetivo del día.</li>\n<li><strong>La sesión del día</strong> encadena tres etapas elegidas para el alumno, en unos cinco minutos.</li>\n<li><strong>«Tus notas difíciles»</strong>: Zebra recuerda las notas que el alumno más falla y se las hace repetir. Es gratis.</li>\n<li><strong>El reto diario</strong> es el mismo para todos: toda la clase puede jugarlo, y cada uno puede enviar su puntuación con un enlace.</li>\n<li><strong>Cada lunes</strong>, Zebra muestra al alumno lo que ha jugado en la semana y lo que mejora: puede enseñártelo en clase.</li>\n<li><strong>Do re mi o C D E</strong>, a elección del alumno, en cinco idiomas.</li>\n</ul>'), ('Envía un ejercicio concreto', '\n<p>Elige un juego y un nivel y obtendrás un enlace para tus alumnos. En un iPhone o iPad con Zebra instalada (versión 1.24 o posterior), abre ese juego en ese nivel si el alumno ya lo ha alcanzado, si no, donde esté: un enlace nunca salta el progreso. Sin la app, lleva al App Store.</p>\n[[teacher_links]]')], 'faq': [('¿Puedo seguir el progreso de mis alumnos?', '<p>Todavía no: Zebra no tiene cuentas y el progreso del alumno se queda en su dispositivo. Puede enseñarte su resumen del lunes o enviarte su puntuación del reto.</p>'), ('¿Sirve para lenguaje musical?', '<p>Sí, para las bases de los primeros cursos: clave de sol y de fa, ritmo, intervalos, escalas, armaduras, acordes y oído. No es un curso completo: es la práctica entre clases.</p>'), ('Mis alumnos usan Android.', '<p>Por ahora Zebra solo está en iPhone y iPad.</p>'), ('Quiero daros mi opinión.', '<p>Con mucho gusto: escribe a <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>. Las opiniones de los profesores hacen avanzar Zebra.</p>')]}
+# L'outil des profs (page « Pour les professeurs ») et la ligne qui y mène.
+C["teacher_tool"] = {
+    "band": ("¿Das clases?", "Envía un ejercicio a tus alumnos."),
+    "label": "Lo que tiene que practicar",
+    "copy": "Copiar el enlace",
+    "copied": "¡Copiado!",
+    "send": "Enviar",
+    "note": "Si aún no ha llegado ahí, tu alumno sigue desde donde está. Si no tiene Zebra, el enlace lo lleva al App Store.",
+}
+
+P["teachers"] = {
+    "slug": "profesores",
+    "nav": "Para profesores",
+    "card": "Elige un tema y envía el ejercicio a tus alumnos con un enlace.",
+    "title": "Zebra para profesores de música y lenguaje musical | App gratis",
+    "description": "Elige un tema de solfeo y envía el ejercicio a tus alumnos con un enlace: clave de fa, ritmo, intervalos, acordes, oído. Practican jugando en iPhone y iPad. Es gratis, sin anuncios y sin cuenta.",
+    "h1": "Envía un ejercicio de solfeo a tus alumnos",
+    "lead": "Elige un tema y envía el enlace. Tu alumno practica jugando, en iPhone o iPad. Es gratis, sin anuncios y sin cuenta.",
+    "sections": [
+        ("Lo que ves de su trabajo", """
+<p><strong>Cada lunes, Zebra repasa su semana.</strong> Puede enviarte ese resumen como imagen.</p>
+<p><strong>El reto diario es el mismo para toda la clase.</strong> Cada alumno puede enviarte su puntuación.</p>
+<p>Zebra no te muestra nada a distancia: es tu alumno quien lo comparte.</p>""", ("enfants-08_bilan", "El resumen semanal de un alumno en Zebra")),
+    ],
+    "faq": [
+        ("¿Qué pueden practicar mis alumnos?", """<ul>
+<li><strong>La lectura</strong>: clave de sol, clave de fa, alteraciones, armaduras, lectura a primera vista, el gran pentagrama a dos manos.</li>
+<li><strong>El ritmo</strong>: de la redonda a la semicorchea, los silencios, el puntillo, la ligadura, el dictado rítmico.</li>
+<li><strong>El oído</strong>: notas, intervalos y acordes.</li>
+<li><strong>La teoría</strong>: intervalos, escalas mayores y menores, grados, tríadas e inversiones.</li>
+</ul>
+<p>69 lecciones cortas explican cada tema.</p>"""),
+        ("¿Sirve para lenguaje musical?", "<p>Sí, para las bases de los primeros cursos. Zebra no sustituye tus clases: ayuda a tus alumnos a practicar entre una y otra.</p>"),
+        ("¿Por qué el enlace no abre el ejercicio que elegí?", "<p>Un enlace nunca se salta etapas. Si tu alumno aún no ha llegado a ese tema, Zebra abre el juego donde lo dejó. Si todavía no ha desbloqueado ese juego, Zebra se abre sin empezar el ejercicio.</p> <p>¿Ya conoce las bases? Puede empezar más adelante: en Ajustes, cambia «Tu punto de partida». Comprueba también que tiene Zebra actualizada.</p>"),
+        ("¿Y en Android?", "<p>Por ahora Zebra solo está en iPhone y iPad.</p>"),
+        ("¿Cómo puedo dar mi opinión?", '<p>Escribe a <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>. Las opiniones de los profesores hacen avanzar Zebra.</p>'),
+    ],
+    "final_title": "Prueba Zebra antes de recomendarla a tus alumnos",
+    "final_text": "Una partida dura un minuto.",
+}
 
 P["piano"] = {
     "slug": "partitura-de-piano",

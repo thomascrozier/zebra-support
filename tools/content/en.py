@@ -12,7 +12,7 @@ C["ui"] = {
     "cta": "Get the app",
     "badge_small": "Download on the",
     "price_pill": "Free · No ads · iPhone & iPad",
-    "updated": "Updated December 16, 2026",
+    "updated": "Updated December 18, 2026",
     "langs_label": "Languages",
     "topics_title": "What you can learn with Zebra",
     "faq_title": "Frequently asked questions",
@@ -96,7 +96,7 @@ P["home"] = {
 <li>Anyone learning piano, guitar, violin, brass or voice, with a teacher or on their own, who wants to finally read what they play.</li>
 <li>Anyone who finds a piano under the tree and wants to <a href="/piano-sheet-music/">read music with both hands</a>.</li>
 <li>Parents looking for an <a href="/music-for-kids/">ad-free music game for their kids</a>.</li>
-<li>Teachers looking for drills to assign between lessons.</li>
+<li>Teachers who want to <a href="/for-teachers/">send their students an exercise</a> between lessons.</li>
 </ul>"""),
     ],
     "faq": [
@@ -428,13 +428,52 @@ P["faq"] = {
         ("C D E or Do Re Mi?", "<p>Both. Choose the note names in Zebra's settings.</p>"),
         ("Which languages?", "<p>English, French, German, Spanish and Italian.</p>"),
         ("Does Zebra work offline?", "<p>Yes, everything works without a connection.</p>"),
-        ("Can teachers use Zebra?", "<p>Yes: students review between lessons, and the daily challenge, the same for everyone, can be shared by link to compare scores.</p>"),
+        ("Can teachers use Zebra?", "<p>Yes: students review between lessons, and the daily challenge, the same for everyone, can be shared by link to compare scores. You can also <a href='/for-teachers/'>send them a specific exercise</a>.</p>"),
         ("What data does Zebra collect?", "<p>No personal data. Zebra sends anonymous statistics, with no name and no identifier: the days the app is opened and a few steps reached. You can turn them off in Zebra's Settings. If you allow it in your device settings, Apple also shares anonymous, aggregated statistics.</p>"),
         ("How can I contact you?", "<p>By email at <a href=\"mailto:zebra.music@outlook.fr\">zebra.music@outlook.fr</a>.</p>"),
     ],
 }
 
-P["teachers"] = {'slug': 'for-teachers', 'nav': 'Teachers', 'card': 'Help your students practice between lessons, and send them a specific exercise.', 'title': 'Zebra for music teachers: a free theory app for your students', 'description': 'A free app with no ads and no account that lets your students practice music theory between lessons: note reading, rhythm, ear training, theory. Plus links that open a specific exercise.', 'h1': 'Zebra for teachers', 'lead': 'Zebra is a <strong>free</strong> iPhone and iPad app that lets your students practice what you teach between lessons: note reading, rhythm, ear training and theory. No ads, no purchases, no account, no tracking: you can recommend it to a whole class.', 'shot': '', 'sections': [('What your students practice', '\n<table><tr><th>Area</th><th>In Zebra</th></tr>\n<tr><td>Note reading</td><td>Treble clef, bass clef, both together; sharps, flats, naturals and key signatures; sight reading in time, with rests, dots and ties; the grand staff with both hands (ten pieces)</td></tr>\n<tr><td>Rhythm</td><td>Whole notes to sixteenths, rests, dots, ties, 2/4, 3/4 and 4/4; rhythm dictation</td></tr>\n<tr><td>Ear training</td><td>Notes, intervals and chords by ear</td></tr>\n<tr><td>Theory</td><td>Intervals, major and minor scales (natural, harmonic, melodic), scale degrees, key signatures, triads (major, minor, diminished, augmented) and their inversions</td></tr>\n<tr><td>Keyboard</td><td>Finding notes on the keyboard; playing on a digital piano over MIDI</td></tr></table>\n<p>Each game climbs in small levels, from the white keys up to busy key signatures. 69 short lessons explain each idea before playing.</p>'), ('Between lessons', "\n<ul>\n<li><strong>Five minutes a day</strong>: a round takes a minute, and five rounds won make the daily goal.</li>\n<li><strong>The daily session</strong> lines up three steps picked for the student, in about five minutes.</li>\n<li><strong>Your tricky notes</strong>: Zebra remembers the notes the student misses most and has them play those again. It's free.</li>\n<li><strong>The daily challenge</strong> is the same for everyone: the whole class can play it, and each student can send their score by link.</li>\n<li><strong>Every Monday</strong>, Zebra shows the student what they played that week and what's improving: they can show you in class.</li>\n<li><strong>C D E or Do Re Mi</strong>, the student's choice, in five languages.</li>\n</ul>"), ('Send a specific exercise', '\n<p>Pick a game and a level to get a link for your students. On an iPhone or iPad with Zebra installed (version 1.24 or later), it opens that game at that level if the student has already reached it, otherwise where they are: a link never skips progress. Without the app, it leads to the App Store.</p>\n[[teacher_links]]')], 'faq': [("Can I track my students' progress?", "<p>Not yet: Zebra has no accounts, and the student's progress stays on their device. They can show you their Monday review or send you their challenge score.</p>"), ('Does it fit graded theory exams?', "<p>It covers the foundations of the early grades: treble and bass clef reading, rhythm, intervals, scales, key signatures, chords and ear training. It's not a full course: it's the practice between lessons.</p>"), ('My students use Android.', '<p>Zebra is only on iPhone and iPad for now.</p>'), ("I'd like to give feedback.", '<p>Please do: write to <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>. Teachers\' feedback shapes Zebra.</p>')]}
+# L'outil des profs (page « Pour les professeurs ») et la ligne qui y mène.
+C["teacher_tool"] = {
+    "band": ("Are you a teacher?", "Send your students an exercise."),
+    "label": "What they should practice",
+    "copy": "Copy link",
+    "copied": "Copied!",
+    "send": "Send",
+    "note": "A student who isn't there yet carries on from where they are. If they don't have Zebra, the link takes them to the App Store.",
+}
+
+P["teachers"] = {
+    "slug": "for-teachers",
+    "nav": "For teachers",
+    "card": "Pick a topic and send the exercise to your students with a link.",
+    "title": "Zebra for music teachers: a free theory app for your students",
+    "description": "Pick a music theory topic and send your students an exercise with a link: bass clef, rhythm, intervals, chords, ear training. They practice by playing on iPhone and iPad. It's free, with no ads and no account.",
+    "h1": "Send your students a music theory exercise",
+    "lead": "Pick a topic and send the link. Your students practice by playing, on iPhone or iPad. It's free, with no ads and no account.",
+    "sections": [
+        ("What you see of their work", """
+<p><strong>Every Monday, Zebra looks back at their week.</strong> They can send you that review as an image.</p>
+<p><strong>The daily challenge is the same for the whole class.</strong> Each student can send you their score.</p>
+<p>Zebra doesn't report to you: your students choose what they share.</p>""", ("enfants-08_bilan", "A student's weekly review in Zebra")),
+    ],
+    "faq": [
+        ("What can my students practice?", """<ul>
+<li><strong>Reading</strong>: treble clef, bass clef, accidentals, key signatures, sight reading, the grand staff with both hands.</li>
+<li><strong>Rhythm</strong>: whole notes to sixteenths, rests, dots, ties, rhythm dictation.</li>
+<li><strong>Ear training</strong>: notes, intervals and chords.</li>
+<li><strong>Theory</strong>: intervals, major and minor scales, scale degrees, triads and inversions.</li>
+</ul>
+<p>69 short lessons explain each topic.</p>"""),
+        ("Does it fit graded theory exams?", "<p>It covers the foundations of the early grades. Zebra doesn't replace your lessons: it keeps your students practicing in between.</p>"),
+        ("Why doesn't the link open the exercise I picked?", "<p>A link never skips ahead. If your student hasn't reached that topic yet, Zebra opens the game where they left off. If they haven't unlocked that game yet, Zebra opens without starting the exercise.</p> <p>Do they already know the basics? They can start further along by changing “Your starting point” in Settings. Check that their version of Zebra is up to date, too.</p>"),
+        ("What about Android?", "<p>Zebra is only on iPhone and iPad for now.</p>"),
+        ("How can I give feedback?", '<p>Write to <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>. Feedback from teachers helps make Zebra better.</p>'),
+    ],
+    "final_title": "Try Zebra before you tell your students",
+    "final_text": "A round takes one minute.",
+}
 
 P["piano"] = {
     "slug": "piano-sheet-music",
