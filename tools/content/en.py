@@ -438,6 +438,7 @@ P["faq"] = {
 C["teacher_tool"] = {
     "band": ("Are you a teacher?", "Send your students an exercise."),
     "label": "What they should practice",
+    "level": "Level",
     "copy": "Copy link",
     "copied": "Copied!",
     "send": "Send",

@@ -22,8 +22,8 @@ music-theory trainer.
   extraits en tracés dans `tools/glyphs.json` : aucune police à charger.
   Dans le contenu, un dessin s'insère par `[[fig:nom]]`.
 - `tools/notions.json` — les notions de l'outil des profs (`/fr/professeurs/`) :
-  les paliers de chaque groupe de l'app, leur premier niveau
-  (`ExerciseGroup+Tiers.swift`) et leur nom dans les cinq langues
+  les paliers de chaque groupe de l'app, leurs premier et dernier
+  niveaux (`ExerciseGroup+Tiers.swift`) et leur nom dans les cinq langues
   (`group_tier_<groupe>_<n>` du String Catalog). Un palier ajouté dans l'app se
   recopie ici. Une page peut ouvrir l'outil sur une notion :
   `/fr/professeurs/#note_reading-28` (`TEACHER_NOTION` dans `build.py`).

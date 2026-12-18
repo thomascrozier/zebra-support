@@ -1,82 +1,82 @@
 {
   "keyboard": [
-    {"level": 1, "fr": "Les touches blanches", "en": "White keys", "de": "Die weißen Tasten", "es": "Las teclas blancas", "it": "I tasti bianchi"},
-    {"level": 11, "fr": "Les touches noires", "en": "Black keys", "de": "Die schwarzen Tasten", "es": "Las teclas negras", "it": "I tasti neri"},
-    {"level": 21, "fr": "Deux octaves, plus vite", "en": "Two octaves, faster", "de": "Zwei Oktaven, schneller", "es": "Dos octavas, más rápido", "it": "Due ottave, più veloce"}
+    {"level": 1, "last": 10, "fr": "Les touches blanches", "en": "White keys", "de": "Die weißen Tasten", "es": "Las teclas blancas", "it": "I tasti bianchi"},
+    {"level": 11, "last": 20, "fr": "Les touches noires", "en": "Black keys", "de": "Die schwarzen Tasten", "es": "Las teclas negras", "it": "I tasti neri"},
+    {"level": 21, "last": 100, "fr": "Deux octaves, plus vite", "en": "Two octaves, faster", "de": "Zwei Oktaven, schneller", "es": "Dos octavas, más rápido", "it": "Due ottave, più veloce"}
   ],
   "melodies": [
-    {"level": 1, "fr": "Avec le nom des notes", "en": "With the note names", "de": "Mit Notennamen", "es": "Con el nombre de las notas", "it": "Con il nome delle note"},
-    {"level": 5, "fr": "La portée seule", "en": "From the staff alone", "de": "Nur nach Noten", "es": "Solo con el pentagrama", "it": "Solo con il pentagramma"},
-    {"level": 9, "fr": "Avec le rythme", "en": "With the rhythm", "de": "Mit Rhythmus", "es": "Con el ritmo", "it": "Con il ritmo"},
-    {"level": 17, "fr": "À deux mains", "en": "Both hands", "de": "Mit beiden Händen", "es": "A dos manos", "it": "A due mani"}
+    {"level": 1, "last": 4, "fr": "Avec le nom des notes", "en": "With the note names", "de": "Mit Notennamen", "es": "Con el nombre de las notas", "it": "Con il nome delle note"},
+    {"level": 5, "last": 8, "fr": "La portée seule", "en": "From the staff alone", "de": "Nur nach Noten", "es": "Solo con el pentagrama", "it": "Solo con il pentagramma"},
+    {"level": 9, "last": 16, "fr": "Avec le rythme", "en": "With the rhythm", "de": "Mit Rhythmus", "es": "Con el ritmo", "it": "Con il ritmo"},
+    {"level": 17, "last": 26, "fr": "À deux mains", "en": "Both hands", "de": "Mit beiden Händen", "es": "A dos manos", "it": "A due mani"}
   ],
   "note_reading": [
-    {"level": 1, "fr": "La clé de sol", "en": "Treble clef", "de": "Der Violinschlüssel", "es": "La clave de sol", "it": "La chiave di violino"},
-    {"level": 17, "fr": "Dièses et bémols", "en": "Sharps and flats", "de": "Kreuze und Bs", "es": "Sostenidos y bemoles", "it": "Diesis e bemolle"},
-    {"level": 28, "fr": "La clé de fa", "en": "Bass clef", "de": "Der Bassschlüssel", "es": "La clave de fa", "it": "La chiave di basso"},
-    {"level": 34, "fr": "Les deux clés", "en": "Both clefs", "de": "Beide Schlüssel", "es": "Las dos claves", "it": "Le due chiavi"},
-    {"level": 101, "fr": "Armures de Do, Sol et Fa", "en": "Key signatures of C, G and F", "de": "Vorzeichnungen von C, G und F", "es": "Armaduras de Do, Sol y Fa", "it": "Armature di Do, Sol e Fa"},
-    {"level": 121, "fr": "Armures jusqu'à Ré et Si♭", "en": "Key signatures up to D and B♭", "de": "Vorzeichnungen bis D und B", "es": "Armaduras hasta Re y Si♭", "it": "Armature fino a Re e Si♭"},
-    {"level": 141, "fr": "Armures jusqu'à La et Mi♭", "en": "Key signatures up to A and E♭", "de": "Vorzeichnungen bis A und Es", "es": "Armaduras hasta La y Mi♭", "it": "Armature fino a La e Mi♭"},
-    {"level": 161, "fr": "Armures jusqu'à Mi et La♭", "en": "Key signatures up to E and A♭", "de": "Vorzeichnungen bis E und As", "es": "Armaduras hasta Mi y La♭", "it": "Armature fino a Mi e La♭"},
-    {"level": 181, "fr": "Armures jusqu'à Si et Ré♭", "en": "Key signatures up to B and D♭", "de": "Vorzeichnungen bis H und Des", "es": "Armaduras hasta Si y Re♭", "it": "Armature fino a Si e Re♭"}
+    {"level": 1, "last": 16, "fr": "La clé de sol", "en": "Treble clef", "de": "Der Violinschlüssel", "es": "La clave de sol", "it": "La chiave di violino"},
+    {"level": 17, "last": 27, "fr": "Dièses et bémols", "en": "Sharps and flats", "de": "Kreuze und Bs", "es": "Sostenidos y bemoles", "it": "Diesis e bemolle"},
+    {"level": 28, "last": 33, "fr": "La clé de fa", "en": "Bass clef", "de": "Der Bassschlüssel", "es": "La clave de fa", "it": "La chiave di basso"},
+    {"level": 34, "last": 100, "fr": "Les deux clés", "en": "Both clefs", "de": "Beide Schlüssel", "es": "Las dos claves", "it": "Le due chiavi"},
+    {"level": 101, "last": 120, "fr": "Armures de Do, Sol et Fa", "en": "Key signatures of C, G and F", "de": "Vorzeichnungen von C, G und F", "es": "Armaduras de Do, Sol y Fa", "it": "Armature di Do, Sol e Fa"},
+    {"level": 121, "last": 140, "fr": "Armures jusqu'à Ré et Si♭", "en": "Key signatures up to D and B♭", "de": "Vorzeichnungen bis D und B", "es": "Armaduras hasta Re y Si♭", "it": "Armature fino a Re e Si♭"},
+    {"level": 141, "last": 160, "fr": "Armures jusqu'à La et Mi♭", "en": "Key signatures up to A and E♭", "de": "Vorzeichnungen bis A und Es", "es": "Armaduras hasta La y Mi♭", "it": "Armature fino a La e Mi♭"},
+    {"level": 161, "last": 180, "fr": "Armures jusqu'à Mi et La♭", "en": "Key signatures up to E and A♭", "de": "Vorzeichnungen bis E und As", "es": "Armaduras hasta Mi y La♭", "it": "Armature fino a Mi e La♭"},
+    {"level": 181, "last": 200, "fr": "Armures jusqu'à Si et Ré♭", "en": "Key signatures up to B and D♭", "de": "Vorzeichnungen bis H und Des", "es": "Armaduras hasta Si y Re♭", "it": "Armature fino a Si e Re♭"}
   ],
   "rhythm": [
-    {"level": 1, "fr": "Noires, blanches et rondes", "en": "Quarter, half and whole notes", "de": "Viertel, Halbe und Ganze", "es": "Negras, blancas y redondas", "it": "Semiminime, minime e semibrevi"},
-    {"level": 6, "fr": "Les croches", "en": "Eighth notes", "de": "Achtelnoten", "es": "Las corcheas", "it": "Le crome"},
-    {"level": 14, "fr": "Tenir les notes, la main gauche", "en": "Holding notes, left hand", "de": "Töne halten, linke Hand", "es": "Notas tenidas, mano izquierda", "it": "Note tenute, mano sinistra"},
-    {"level": 20, "fr": "Les doubles croches", "en": "Sixteenth notes", "de": "Sechzehntelnoten", "es": "Las semicorcheas", "it": "Le semicrome"},
-    {"level": 26, "fr": "Sans aide, à deux mains", "en": "No help, both hands", "de": "Ohne Hilfe, beidhändig", "es": "Sin ayuda, a dos manos", "it": "Senza aiuto, a due mani"},
-    {"level": 31, "fr": "Plus vite", "en": "Faster", "de": "Schneller", "es": "Más rápido", "it": "Più veloce"}
+    {"level": 1, "last": 5, "fr": "Noires, blanches et rondes", "en": "Quarter, half and whole notes", "de": "Viertel, Halbe und Ganze", "es": "Negras, blancas y redondas", "it": "Semiminime, minime e semibrevi"},
+    {"level": 6, "last": 13, "fr": "Les croches", "en": "Eighth notes", "de": "Achtelnoten", "es": "Las corcheas", "it": "Le crome"},
+    {"level": 14, "last": 19, "fr": "Tenir les notes, la main gauche", "en": "Holding notes, left hand", "de": "Töne halten, linke Hand", "es": "Notas tenidas, mano izquierda", "it": "Note tenute, mano sinistra"},
+    {"level": 20, "last": 25, "fr": "Les doubles croches", "en": "Sixteenth notes", "de": "Sechzehntelnoten", "es": "Las semicorcheas", "it": "Le semicrome"},
+    {"level": 26, "last": 30, "fr": "Sans aide, à deux mains", "en": "No help, both hands", "de": "Ohne Hilfe, beidhändig", "es": "Sin ayuda, a dos manos", "it": "Senza aiuto, a due mani"},
+    {"level": 31, "last": 40, "fr": "Plus vite", "en": "Faster", "de": "Schneller", "es": "Más rápido", "it": "Più veloce"}
   ],
   "rhythm_by_ear": [
-    {"level": 1, "fr": "Noires, blanches et croches", "en": "Quarter, half and eighth notes", "de": "Viertel, Halbe und Achtel", "es": "Negras, blancas y corcheas", "it": "Semiminime, minime e crome"},
-    {"level": 11, "fr": "Les silences", "en": "Rests", "de": "Pausen", "es": "Los silencios", "it": "Le pause"},
-    {"level": 21, "fr": "La ronde, les notes tenues", "en": "Whole notes, held notes", "de": "Ganze Noten, gehaltene Töne", "es": "La redonda, notas tenidas", "it": "La semibreve, note tenute"},
-    {"level": 31, "fr": "Les doubles croches", "en": "Sixteenth notes", "de": "Sechzehntelnoten", "es": "Las semicorcheas", "it": "Le semicrome"}
+    {"level": 1, "last": 10, "fr": "Noires, blanches et croches", "en": "Quarter, half and eighth notes", "de": "Viertel, Halbe und Achtel", "es": "Negras, blancas y corcheas", "it": "Semiminime, minime e crome"},
+    {"level": 11, "last": 20, "fr": "Les silences", "en": "Rests", "de": "Pausen", "es": "Los silencios", "it": "Le pause"},
+    {"level": 21, "last": 30, "fr": "La ronde, les notes tenues", "en": "Whole notes, held notes", "de": "Ganze Noten, gehaltene Töne", "es": "La redonda, notas tenidas", "it": "La semibreve, note tenute"},
+    {"level": 31, "last": 40, "fr": "Les doubles croches", "en": "Sixteenth notes", "de": "Sechzehntelnoten", "es": "Las semicorcheas", "it": "Le semicrome"}
   ],
   "intervals": [
-    {"level": 1, "fr": "Quinte, octave, tierce majeure, quarte", "en": "Fifth, octave, major third, fourth", "de": "Quinte, Oktave, große Terz, Quarte", "es": "Quinta, octava, tercera mayor, cuarta", "it": "Quinta, ottava, terza maggiore, quarta"},
-    {"level": 7, "fr": "Tierce mineure, seconde majeure", "en": "Minor third, major second", "de": "Kleine Terz, große Sekunde", "es": "Tercera menor, segunda mayor", "it": "Terza minore, seconda maggiore"},
-    {"level": 11, "fr": "Seconde mineure et sixtes", "en": "Minor second and sixths", "de": "Kleine Sekunde und Sexten", "es": "Segunda menor y sextas", "it": "Seconda minore e seste"},
-    {"level": 13, "fr": "Depuis une note altérée", "en": "From a sharp or a flat", "de": "Von einem alterierten Ton aus", "es": "Desde una nota alterada", "it": "Da una nota alterata"},
-    {"level": 16, "fr": "Seconde mineure et sixtes, partout", "en": "Minor second and sixths, anywhere", "de": "Kleine Sekunde und Sexten, überall", "es": "Segunda menor y sextas, en cualquier nota", "it": "Seconda minore e seste, ovunque"},
-    {"level": 21, "fr": "Les douze intervalles", "en": "All twelve intervals", "de": "Alle zwölf Intervalle", "es": "Los doce intervalos", "it": "I dodici intervalli"},
-    {"level": 41, "fr": "Les premiers intervalles à l'oreille", "en": "The first intervals by ear", "de": "Die ersten Intervalle nach Gehör", "es": "Los primeros intervalos de oído", "it": "I primi intervalli a orecchio"}
+    {"level": 1, "last": 6, "fr": "Quinte, octave, tierce majeure, quarte", "en": "Fifth, octave, major third, fourth", "de": "Quinte, Oktave, große Terz, Quarte", "es": "Quinta, octava, tercera mayor, cuarta", "it": "Quinta, ottava, terza maggiore, quarta"},
+    {"level": 7, "last": 10, "fr": "Tierce mineure, seconde majeure", "en": "Minor third, major second", "de": "Kleine Terz, große Sekunde", "es": "Tercera menor, segunda mayor", "it": "Terza minore, seconda maggiore"},
+    {"level": 11, "last": 12, "fr": "Seconde mineure et sixtes", "en": "Minor second and sixths", "de": "Kleine Sekunde und Sexten", "es": "Segunda menor y sextas", "it": "Seconda minore e seste"},
+    {"level": 13, "last": 15, "fr": "Depuis une note altérée", "en": "From a sharp or a flat", "de": "Von einem alterierten Ton aus", "es": "Desde una nota alterada", "it": "Da una nota alterata"},
+    {"level": 16, "last": 20, "fr": "Seconde mineure et sixtes, partout", "en": "Minor second and sixths, anywhere", "de": "Kleine Sekunde und Sexten, überall", "es": "Segunda menor y sextas, en cualquier nota", "it": "Seconda minore e seste, ovunque"},
+    {"level": 21, "last": 40, "fr": "Les douze intervalles", "en": "All twelve intervals", "de": "Alle zwölf Intervalle", "es": "Los doce intervalos", "it": "I dodici intervalli"},
+    {"level": 41, "last": 44, "fr": "Les premiers intervalles à l'oreille", "en": "The first intervals by ear", "de": "Die ersten Intervalle nach Gehör", "es": "Los primeros intervalos de oído", "it": "I primi intervalli a orecchio"}
   ],
   "scales": [
-    {"level": 1, "fr": "Do, Sol et Fa majeur", "en": "C, G and F major", "de": "C-, G- und F-Dur", "es": "Do, Sol y Fa mayor", "it": "Do, Sol e Fa maggiore"},
-    {"level": 2, "fr": "Jusqu'à deux altérations", "en": "Up to two sharps or flats", "de": "Bis zu zwei Vorzeichen", "es": "Hasta dos alteraciones", "it": "Fino a due alterazioni"},
-    {"level": 10, "fr": "Majeures sur les touches blanches", "en": "Major scales on the white keys", "de": "Dur auf den weißen Tasten", "es": "Mayores en las teclas blancas", "it": "Maggiori sui tasti bianchi"},
-    {"level": 17, "fr": "Majeures sur un dièse", "en": "Major scales on a sharp", "de": "Dur auf einem Kreuz-Ton", "es": "Mayores sobre un sostenido", "it": "Maggiori su un diesis"},
-    {"level": 30, "fr": "Majeures sur un bémol", "en": "Major scales on a flat", "de": "Dur auf einem B-Ton", "es": "Mayores sobre un bemol", "it": "Maggiori su un bemolle"},
-    {"level": 44, "fr": "Toutes les majeures", "en": "Every major scale", "de": "Alle Dur-Tonleitern", "es": "Todas las mayores", "it": "Tutte le maggiori"},
-    {"level": 57, "fr": "La, Mi et Ré mineur", "en": "A, E and D minor", "de": "A-, E- und D-Moll", "es": "La, Mi y Re menor", "it": "La, Mi e Re minore"},
-    {"level": 60, "fr": "Toutes les mineures", "en": "Every minor scale", "de": "Alle Moll-Tonleitern", "es": "Todas las menores", "it": "Tutte le minori"},
-    {"level": 75, "fr": "Mineures harmonique et mélodique", "en": "Harmonic and melodic minor", "de": "Harmonisches und melodisches Moll", "es": "Menores armónica y melódica", "it": "Minori armonica e melodica"},
-    {"level": 96, "fr": "Parmi toutes les notes", "en": "Among all the notes", "de": "Aus allen Tönen", "es": "Entre todas las notas", "it": "Tra tutte le note"},
-    {"level": 106, "fr": "De tête, sans voir la gamme", "en": "By heart, without seeing the scale", "de": "Auswendig, ohne die Tonleiter", "es": "De memoria, sin ver la escala", "it": "A memoria, senza vedere la scala"},
-    {"level": 116, "fr": "Harmonique et mélodique, plus vite", "en": "Harmonic and melodic, faster", "de": "Harmonisch und melodisch, schneller", "es": "Armónica y melódica, más rápido", "it": "Armonica e melodica, più veloce"},
-    {"level": 122, "fr": "Les degrés par leur nom", "en": "Degrees by name", "de": "Die Stufen beim Namen", "es": "Los grados por su nombre", "it": "I gradi per nome"}
+    {"level": 1, "last": 1, "fr": "Do, Sol et Fa majeur", "en": "C, G and F major", "de": "C-, G- und F-Dur", "es": "Do, Sol y Fa mayor", "it": "Do, Sol e Fa maggiore"},
+    {"level": 2, "last": 9, "fr": "Jusqu'à deux altérations", "en": "Up to two sharps or flats", "de": "Bis zu zwei Vorzeichen", "es": "Hasta dos alteraciones", "it": "Fino a due alterazioni"},
+    {"level": 10, "last": 16, "fr": "Majeures sur les touches blanches", "en": "Major scales on the white keys", "de": "Dur auf den weißen Tasten", "es": "Mayores en las teclas blancas", "it": "Maggiori sui tasti bianchi"},
+    {"level": 17, "last": 29, "fr": "Majeures sur un dièse", "en": "Major scales on a sharp", "de": "Dur auf einem Kreuz-Ton", "es": "Mayores sobre un sostenido", "it": "Maggiori su un diesis"},
+    {"level": 30, "last": 43, "fr": "Majeures sur un bémol", "en": "Major scales on a flat", "de": "Dur auf einem B-Ton", "es": "Mayores sobre un bemol", "it": "Maggiori su un bemolle"},
+    {"level": 44, "last": 56, "fr": "Toutes les majeures", "en": "Every major scale", "de": "Alle Dur-Tonleitern", "es": "Todas las mayores", "it": "Tutte le maggiori"},
+    {"level": 57, "last": 59, "fr": "La, Mi et Ré mineur", "en": "A, E and D minor", "de": "A-, E- und D-Moll", "es": "La, Mi y Re menor", "it": "La, Mi e Re minore"},
+    {"level": 60, "last": 74, "fr": "Toutes les mineures", "en": "Every minor scale", "de": "Alle Moll-Tonleitern", "es": "Todas las menores", "it": "Tutte le minori"},
+    {"level": 75, "last": 95, "fr": "Mineures harmonique et mélodique", "en": "Harmonic and melodic minor", "de": "Harmonisches und melodisches Moll", "es": "Menores armónica y melódica", "it": "Minori armonica e melodica"},
+    {"level": 96, "last": 105, "fr": "Parmi toutes les notes", "en": "Among all the notes", "de": "Aus allen Tönen", "es": "Entre todas las notas", "it": "Tra tutte le note"},
+    {"level": 106, "last": 115, "fr": "De tête, sans voir la gamme", "en": "By heart, without seeing the scale", "de": "Auswendig, ohne die Tonleiter", "es": "De memoria, sin ver la escala", "it": "A memoria, senza vedere la scala"},
+    {"level": 116, "last": 121, "fr": "Harmonique et mélodique, plus vite", "en": "Harmonic and melodic, faster", "de": "Harmonisch und melodisch, schneller", "es": "Armónica y melódica, más rápido", "it": "Armonica e melodica, più veloce"},
+    {"level": 122, "last": 131, "fr": "Les degrés par leur nom", "en": "Degrees by name", "de": "Die Stufen beim Namen", "es": "Los grados por su nombre", "it": "I gradi per nome"}
   ],
   "chords": [
-    {"level": 1, "fr": "L'accord majeur", "en": "The major chord", "de": "Der Durakkord", "es": "El acorde mayor", "it": "L'accordo maggiore"},
-    {"level": 9, "fr": "Majeur et mineur", "en": "Major and minor", "de": "Dur und Moll", "es": "Mayor y menor", "it": "Maggiore e minore"},
-    {"level": 11, "fr": "Majeurs et mineurs, plus vite", "en": "Major and minor, faster", "de": "Dur und Moll, schneller", "es": "Mayores y menores, más rápido", "it": "Maggiori e minori, più veloce"},
-    {"level": 29, "fr": "Augmentés et diminués", "en": "Augmented and diminished", "de": "Übermäßig und vermindert", "es": "Aumentados y disminuidos", "it": "Aumentati e diminuiti"},
-    {"level": 41, "fr": "Les renversements", "en": "Inversions", "de": "Umkehrungen", "es": "Las inversiones", "it": "I rivolti"},
-    {"level": 53, "fr": "Renversements dans toutes les tonalités", "en": "Inversions in every key", "de": "Umkehrungen in allen Tonarten", "es": "Inversiones en todas las tonalidades", "it": "Rivolti in tutte le tonalità"}
+    {"level": 1, "last": 8, "fr": "L'accord majeur", "en": "The major chord", "de": "Der Durakkord", "es": "El acorde mayor", "it": "L'accordo maggiore"},
+    {"level": 9, "last": 10, "fr": "Majeur et mineur", "en": "Major and minor", "de": "Dur und Moll", "es": "Mayor y menor", "it": "Maggiore e minore"},
+    {"level": 11, "last": 28, "fr": "Majeurs et mineurs, plus vite", "en": "Major and minor, faster", "de": "Dur und Moll, schneller", "es": "Mayores y menores, más rápido", "it": "Maggiori e minori, più veloce"},
+    {"level": 29, "last": 40, "fr": "Augmentés et diminués", "en": "Augmented and diminished", "de": "Übermäßig und vermindert", "es": "Aumentados y disminuidos", "it": "Aumentati e diminuiti"},
+    {"level": 41, "last": 52, "fr": "Les renversements", "en": "Inversions", "de": "Umkehrungen", "es": "Las inversiones", "it": "I rivolti"},
+    {"level": 53, "last": 60, "fr": "Renversements dans toutes les tonalités", "en": "Inversions in every key", "de": "Umkehrungen in allen Tonarten", "es": "Inversiones en todas las tonalidades", "it": "Rivolti in tutte le tonalità"}
   ],
   "ear": [
-    {"level": 1, "fr": "Touches blanches, majeur ou mineur", "en": "White keys, major or minor", "de": "Weiße Tasten, Dur oder Moll", "es": "Teclas blancas, mayor o menor", "it": "Tasti bianchi, maggiore o minore"},
-    {"level": 11, "fr": "Toutes les notes, plus d'accords", "en": "Every note, more chords", "de": "Alle Töne, mehr Akkorde", "es": "Todas las notas, más acordes", "it": "Tutte le note, più accordi"},
-    {"level": 31, "fr": "Septièmes et neuvièmes", "en": "Sevenths and ninths", "de": "Septimen und Nonen", "es": "Séptimas y novenas", "it": "Settime e none"}
+    {"level": 1, "last": 10, "fr": "Touches blanches, majeur ou mineur", "en": "White keys, major or minor", "de": "Weiße Tasten, Dur oder Moll", "es": "Teclas blancas, mayor o menor", "it": "Tasti bianchi, maggiore o minore"},
+    {"level": 11, "last": 30, "fr": "Toutes les notes, plus d'accords", "en": "Every note, more chords", "de": "Alle Töne, mehr Akkorde", "es": "Todas las notas, más acordes", "it": "Tutte le note, più accordi"},
+    {"level": 31, "last": 40, "fr": "Septièmes et neuvièmes", "en": "Sevenths and ninths", "de": "Septimen und Nonen", "es": "Séptimas y novenas", "it": "Settime e none"}
   ],
   "sight_reading": [
-    {"level": 1, "fr": "En Do majeur", "en": "In C major", "de": "In C-Dur", "es": "En Do mayor", "it": "In Do maggiore"},
-    {"level": 8, "fr": "En Sol et Fa majeur", "en": "In G and F major", "de": "In G- und F-Dur", "es": "En Sol y Fa mayor", "it": "In Sol e Fa maggiore"},
-    {"level": 16, "fr": "En Ré et Si♭ majeur", "en": "In D and B♭ major", "de": "In D- und B-Dur", "es": "En Re y Si♭ mayor", "it": "In Re e Si♭ maggiore"},
-    {"level": 25, "fr": "En La et Mi♭ majeur", "en": "In A and E♭ major", "de": "In A- und Es-Dur", "es": "En La y Mi♭ mayor", "it": "In La e Mi♭ maggiore"},
-    {"level": 35, "fr": "Jusqu'à cinq dièses ou bémols", "en": "Up to five sharps or flats", "de": "Bis zu fünf Vorzeichen", "es": "Hasta cinco sostenidos o bemoles", "it": "Fino a cinque diesis o bemolle"}
+    {"level": 1, "last": 7, "fr": "En Do majeur", "en": "In C major", "de": "In C-Dur", "es": "En Do mayor", "it": "In Do maggiore"},
+    {"level": 8, "last": 15, "fr": "En Sol et Fa majeur", "en": "In G and F major", "de": "In G- und F-Dur", "es": "En Sol y Fa mayor", "it": "In Sol e Fa maggiore"},
+    {"level": 16, "last": 24, "fr": "En Ré et Si♭ majeur", "en": "In D and B♭ major", "de": "In D- und B-Dur", "es": "En Re y Si♭ mayor", "it": "In Re e Si♭ maggiore"},
+    {"level": 25, "last": 34, "fr": "En La et Mi♭ majeur", "en": "In A and E♭ major", "de": "In A- und Es-Dur", "es": "En La y Mi♭ mayor", "it": "In La e Mi♭ maggiore"},
+    {"level": 35, "last": 50, "fr": "Jusqu'à cinq dièses ou bémols", "en": "Up to five sharps or flats", "de": "Bis zu fünf Vorzeichen", "es": "Hasta cinco sostenidos o bemoles", "it": "Fino a cinque diesis o bemolle"}
   ]
 }

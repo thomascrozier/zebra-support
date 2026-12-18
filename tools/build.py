@@ -361,7 +361,7 @@ def with_figures(text, lang):
 # Un jeu encore fermé chez l'élève ne s'ouvre pas.
 # Les noms des groupes sont lus dans assets/link.js (recopiés du String Catalog),
 # les notions dans tools/notions.json : les paliers de l'app, avec leur premier
-# niveau (GroupTier.firstLevel, figé) et leur nom (group_tier_<groupe>_<n>).
+# et leur dernier niveau (GroupTier.levels, figés) et leur nom (group_tier_<groupe>_<n>).
 def group_names():
     import re
     src = open(os.path.join(ROOT, "assets", "link.js"), encoding="utf-8").read()
@@ -382,22 +382,29 @@ def teacher_links_html(lang, C):
         sys.exit("notions.json et link.js n'ont pas les mêmes groupes")
     options = "".join('<optgroup label="%s">%s</optgroup>' % (
         esc(names[gid][lang]),
-        "".join('<option value="%s-%d">%s</option>' % (gid, n["level"], esc(n[lang])) for n in tiers))
+        "".join('<option value="%s-%d" data-last="%d">%s</option>' % (
+            gid, n["level"], n["last"], esc(n[lang])) for n in tiers))
         for gid, tiers in notions.items())
-    return ('<div class="linkmaker" data-copied="%s"><label>%s<select name="notion">%s</select></label>'
+    return ('<div class="linkmaker" data-copied="%s"><div class="pick"><label>%s<select name="notion">%s</select></label>'
+            '<label>%s<select name="level"></select></label></div>'
             '<output><strong></strong><span></span></output>'
             '<div class="actions"><button type="button" class="contact-btn copy">%s</button>'
             '<button type="button" class="contact-btn send" hidden>%s</button></div><p>%s</p></div>%s') % (
-        esc(ui["copied"]), esc(ui["label"]), options, esc(ui["copy"]), esc(ui["send"]), ui["note"], TEACHER_JS)
+        esc(ui["copied"]), esc(ui["label"]), options, esc(ui["level"]), esc(ui["copy"]), esc(ui["send"]), ui["note"], TEACHER_JS)
 
 
 # Une adresse « …/professeurs/#note_reading-28 » arrive avec sa notion choisie.
+# On se place sur l'outil une fois la page chargée : plus tôt, sa hauteur n'est
+# pas encore connue et l'on pouvait tomber en bas.
 TEACHER_JS = """<script>(function(){var b=document.currentScript.previousElementSibling;
-var s=b.querySelector("select"),n=b.querySelector("output strong"),a=b.querySelector("output span"),c=b.querySelector(".copy"),p=b.querySelector(".send");
-function show(){var o=s.options[s.selectedIndex],v=s.value.split("-");n.textContent=o.parentNode.label+" · "+o.textContent;
-a.textContent="https://zebra-musicapp.com/group/?id="+v[0]+"&level="+v[1];}
-function fromHash(){var h=location.hash.slice(1);for(var i=0;i<s.options.length;i++)if(s.options[i].value===h){s.selectedIndex=i;show();b.scrollIntoView({block:"center"});return;}}
-s.addEventListener("change",show);show();fromHash();window.addEventListener("hashchange",fromHash);
+var s=b.querySelector("[name=notion]"),l=b.querySelector("[name=level]"),w=l.parentNode.firstChild.textContent,w=document.documentElement.lang==="de"?w:w.toLowerCase(),n=b.querySelector("output strong"),a=b.querySelector("output span"),c=b.querySelector(".copy"),p=b.querySelector(".send");
+function show(){var o=s.options[s.selectedIndex];n.textContent=o.parentNode.label+" · "+o.textContent+" · "+w+" "+l.value;
+a.textContent="https://zebra-musicapp.com/group/?id="+s.value.split("-")[0]+"&level="+l.value;}
+function levels(){var i=+s.value.split("-")[1],z=+s.options[s.selectedIndex].dataset.last;l.textContent="";for(;i<=z;i++)l.add(new Option(i,i));show();}
+function fromHash(){var h=location.hash.slice(1);for(var i=0;i<s.options.length;i++)if(s.options[i].value===h){s.selectedIndex=i;levels();return true;}}
+function place(){b.scrollIntoView({block:"center"});}
+s.addEventListener("change",levels);l.addEventListener("change",show);levels();
+if(fromHash())window.addEventListener("load",place);window.addEventListener("hashchange",function(){if(fromHash())place();});
 function select(){var r=document.createRange();r.selectNodeContents(a);var g=getSelection();g.removeAllRanges();g.addRange(r);}
 var label=c.textContent;
 c.addEventListener("click",function(){if(!navigator.clipboard){select();return;}
@@ -576,6 +583,7 @@ section{padding:36px 16px}
 .lesson-fig svg.is-now{box-shadow:0 0 0 2px var(--accent);background:#FFF1E4}
 .hero-tool{grid-template-columns:1fr 1fr}
 .linkmaker{display:grid;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;min-width:0}
+.linkmaker .pick{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:12px;align-items:end}
 .linkmaker label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:17px;min-width:0}
 .linkmaker select{font:inherit;font-weight:400;font-size:17px;width:100%;min-width:0;padding:11px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text)}
 .linkmaker output{display:block;background:var(--bg-2);border-radius:10px;padding:10px 12px;overflow-wrap:anywhere}
