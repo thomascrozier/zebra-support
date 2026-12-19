@@ -12,7 +12,7 @@ C["ui"] = {
     "cta": "Descargar",
     "badge_small": "Descárgalo en el",
     "price_pill": "Gratis · Sin anuncios · iPhone y iPad",
-    "updated": "Actualizado el 18 de diciembre de 2026",
+    "updated": "Actualizado el 19 de diciembre de 2026",
     "langs_label": "Idiomas",
     "topics_title": "Lo que puedes aprender con Zebra",
     "faq_title": "Preguntas frecuentes",
@@ -86,7 +86,7 @@ P["home"] = {
 <ul>
 <li><strong>69 lecciones cortas</strong> explican cada tema, y cada una termina con un juego.</li>
 <li><strong>Desde tu segundo día</strong>, tu sesión del día encadena tres etapas elegidas para ti. Empieza por tus notas difíciles cuando las hay.</li>
-<li><strong>Un reto diario</strong>, el mismo para todos, se abre desde tu primer lunes. Envíaselo a un amigo: ve tu puntuación e intenta superarla.</li>
+<li><strong>Un reto diario</strong>, el mismo para todos, se abre a partir de tu segundo día. Envíaselo a un amigo: ve tu puntuación e intenta superarla.</li>
 <li><strong>Cada lunes</strong>, Zebra repasa tu semana: lo que has jugado y lo que mejora.</li>
 <li><strong>A medida que subes de nivel</strong>, Zebra te dice con claridad lo que ya sabes hacer.</li>
 </ul>""", ("09_defi", "El reto diario en Zebra")),
@@ -468,7 +468,7 @@ P["teachers"] = {
 </ul>
 <p>69 lecciones cortas explican cada tema.</p>"""),
         ("¿Sirve para lenguaje musical?", "<p>Sí, para las bases de los primeros cursos. Zebra no sustituye tus clases: ayuda a tus alumnos a practicar entre una y otra.</p>"),
-        ("¿Por qué el enlace no abre el ejercicio que elegí?", "<p>Un enlace nunca se salta etapas. Si tu alumno aún no ha llegado a ese tema, Zebra abre el juego donde lo dejó. Si todavía no ha desbloqueado ese juego, Zebra se abre sin empezar el ejercicio.</p> <p>¿Ya conoce las bases? Puede empezar más adelante: en Ajustes, cambia «Tu punto de partida». Comprueba también que tiene Zebra actualizada.</p>"),
+        ("¿Por qué el enlace no abre el ejercicio que elegí?", "<p>Un enlace nunca se salta etapas. Si tu alumno aún no ha llegado a ese tema, Zebra abre el juego donde lo dejó. Si todavía no ha desbloqueado ese juego, Zebra abre la lección que lo prepara. En la lectura a primera vista, Zebra le dice qué aprender antes.</p> <p>¿Ya conoce las bases? Puede empezar más adelante: en Ajustes, cambia «Tu punto de partida». Comprueba también que tiene Zebra actualizada.</p>"),
         ("¿Y en Android?", "<p>Por ahora Zebra solo está en iPhone y iPad.</p>"),
         ("¿Cómo puedo dar mi opinión?", '<p>Escribe a <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>. Las opiniones de los profesores hacen avanzar Zebra.</p>'),
     ],

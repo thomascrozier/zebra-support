@@ -12,7 +12,7 @@ C["ui"] = {
     "cta": "Get the app",
     "badge_small": "Download on the",
     "price_pill": "Free · No ads · iPhone & iPad",
-    "updated": "Updated December 18, 2026",
+    "updated": "Updated December 19, 2026",
     "langs_label": "Languages",
     "topics_title": "What you can learn with Zebra",
     "faq_title": "Frequently asked questions",
@@ -86,7 +86,7 @@ P["home"] = {
 <ul>
 <li><strong>69 short lessons</strong> explain each idea, and each one ends with a game.</li>
 <li><strong>From your second day</strong>, your daily session lines up three steps picked for you. It starts with your tricky notes when you have some.</li>
-<li><strong>A daily challenge</strong>, the same for everyone, opens from your first Monday. Send it to a friend: they see your score and try to beat it.</li>
+<li><strong>A daily challenge</strong>, the same for everyone, opens on your second day. Send it to a friend: they see your score and try to beat it.</li>
 <li><strong>Every Monday</strong>, Zebra looks back at your week: what you played and what's improving.</li>
 <li><strong>As you level up</strong>, Zebra tells you in plain words what you can now do.</li>
 </ul>""", ("09_defi", "The daily challenge in Zebra")),
@@ -468,7 +468,7 @@ P["teachers"] = {
 </ul>
 <p>69 short lessons explain each topic.</p>"""),
         ("Does it fit graded theory exams?", "<p>It covers the foundations of the early grades. Zebra doesn't replace your lessons: it keeps your students practicing in between.</p>"),
-        ("Why doesn't the link open the exercise I picked?", "<p>A link never skips ahead. If your student hasn't reached that topic yet, Zebra opens the game where they left off. If they haven't unlocked that game yet, Zebra opens without starting the exercise.</p> <p>Do they already know the basics? They can start further along by changing “Your starting point” in Settings. Check that their version of Zebra is up to date, too.</p>"),
+        ("Why doesn't the link open the exercise I picked?", "<p>A link never skips ahead. If your student hasn't reached that topic yet, Zebra opens the game where they left off. If they haven't unlocked that game yet, Zebra opens the lesson that prepares them for it. For sight-reading, Zebra tells them what to learn first.</p> <p>Do they already know the basics? They can start further along by changing “Your starting point” in Settings. Check that their version of Zebra is up to date, too.</p>"),
         ("What about Android?", "<p>Zebra is only on iPhone and iPad for now.</p>"),
         ("How can I give feedback?", '<p>Write to <a href="mailto:zebra.music@outlook.fr">zebra.music@outlook.fr</a>. Feedback from teachers helps make Zebra better.</p>'),
     ],

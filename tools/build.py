@@ -36,12 +36,13 @@ PROVIDER_TOKEN = os.environ.get("ZEBRA_PT", "128360830")
 
 # Date de la dernière mise à jour du SITE (sitemap, données structurées) :
 # jamais une date à venir.
-UPDATED_ISO = "2026-12-18"
+UPDATED_ISO = "2026-12-19"
 # VERSION : celle dont on montre les captures. LIVE_VERSION : celle que
 # l'App Store sert vraiment (données structurées). La 1.25 a été servie depuis
-# le 14/12/2026, la 1.25.1 depuis le 16/12/2026.
+# le 14/12/2026, la 1.25.1 depuis le 16/12/2026, la 1.25.3 depuis le
+# 19/12/2026.
 VERSION = "1.25"
-LIVE_VERSION = "1.25.1"
+LIVE_VERSION = "1.25.3"
 MIN_IOS = "17.6"
 
 # Noël 2026 : à retirer après le 31/12/2026 (avec C["xmas"] dans chaque
