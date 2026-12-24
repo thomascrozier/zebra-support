@@ -34,6 +34,14 @@ APP_ID = "6756319231"
 # lien »), le nombre après pt=. Public : il figure en clair dans chaque lien.
 PROVIDER_TOKEN = os.environ.get("ZEBRA_PT", "128360830")
 
+# Pages produit personnalisées de l'App Store (docs/PAGES-PRODUIT.md du dépôt de
+# l'app) : page du site -> ppid. Les autres pages mènent à la fiche normale.
+# « kids » attend que la page Enfants soit approuvée.
+PPID_PIANO = "67399bd2-6539-44aa-a07e-83b07311e725"
+PPID_SOLFEGE = "e7af88fe-0518-4574-bc57-e16b77c01ed8"
+STORE_PAGE = {"piano": PPID_PIANO, "midi": PPID_PIANO,
+              "ear": PPID_SOLFEGE, "theory": PPID_SOLFEGE}
+
 # Date de la dernière mise à jour du SITE (sitemap, données structurées) :
 # jamais une date à venir.
 UPDATED_ISO = "2026-12-19"
@@ -111,6 +119,10 @@ def store_url(lang, campaign):
     url = "https://apps.apple.com/%s/app/zebra-read-music-theory/id%s" % (STORE_CC[lang], APP_ID)
     if PROVIDER_TOKEN:
         url += "?pt=%s&ct=%s&mt=8" % (PROVIDER_TOKEN, campaign)
+    # campaign = "site-<langue>-<page>[-menu|-bas|…]"
+    ppid = STORE_PAGE.get(campaign.split("-")[2])
+    if ppid:
+        url += ("&" if "?" in url else "?") + "ppid=" + ppid
     return url
 
 
